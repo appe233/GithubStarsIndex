@@ -1,10 +1,16 @@
 # ⭐ GitHub Stars Index
 
-> Updated: 2026-12-06 00:06 UTC · Total: 605
+> Updated: 2026-12-07 00:14 UTC · Total: 611
 
 ---
 
 ## 📑 Index
+- [[#sunrise-org/sunrise|sunrise-org/sunrise]]
+- [[#wasmerio/wasmer-sdk|wasmerio/wasmer-sdk]]
+- [[#tr4m0ryp/Minecraft-rust|tr4m0ryp/Minecraft-rust]]
+- [[#pithings/unkernel|pithings/unkernel]]
+- [[#tyr0nsur/Darner|tyr0nsur/Darner]]
+- [[#wrong-nebula/forma|wrong-nebula/forma]]
 - [[#HemantKArya/WSM|HemantKArya/WSM]]
 - [[#eunomia-bpf/ebpfos|eunomia-bpf/ebpfos]]
 - [[#fytkgi301/ishellpro|fytkgi301/ishellpro]]
@@ -613,10 +619,70 @@
 
 ---
 
+## sunrise-org/sunrise
+
+> [!info]
+> ⭐ 158 · Rust · 2026-12-06T14:51:03Z  
+> [GitHub](https://github.com/sunrise-org/sunrise) · [Website](https://playsunrise.net)  
+> `#Rust开发` `#开源游戏` `#性能优化` `#游戏引擎重写` 
+> Sunrise是用Rust重写的Minecraft: Java Edition，通过数百个差分测试验证与原版完全一致。无需Java即可原生运行，支持生存、创造、多人游戏及原版存档。性能优于原版，加载更快帧率更高，支持资源包、数据包和模组。开源免费，使用你自己的Java版拷贝。
+> <sub>Minecraft: Java Edition rewritten in Rust, checked against vanilla with differential harnesses. Sunrise: Forge and Fabric mods, older versions, and the launcher for them.</sub>
+
+---
+## wasmerio/wasmer-sdk
+
+> [!info]
+> ⭐ 1,278 · Rust · 2026-12-06T16:05:19Z  
+> [GitHub](https://github.com/wasmerio/wasmer-sdk) · [Website](https://wasmer.sh/)  
+> `#WebAssembly` `#沙箱运行时` `#跨平台` `#轻量级虚拟化` `#nodejs` `#npm-package` `#wasi` `#wasix` `#webassembly` 
+> Wasmer SDK 是一个基于 WebAssembly 的轻量级沙箱运行时，支持 JavaScript、Python、Swift、Rust 等多语言调用。通过 Wasmer registry 获取包并转换为可组合的沙箱，提供文件系统隔离、进程控制、网络端口管理等能力，可在任何环境安全运行 Python、PostgreSQL、PHP 等软件组件。
+> <sub>Wasmer SDK: Run anything, anywhere suing WebAssembly-based sandboxes</sub>
+
+---
+## tr4m0ryp/Minecraft-rust
+
+> [!info]
+> ⭐ 39 · Rust · 2026-12-06T14:34:21Z  
+> [GitHub](https://github.com/tr4m0ryp/Minecraft-rust)  
+> `#Rust开发` `#游戏客户端` `#跨平台兼容` 
+> Rust语言重写的Minecraft Java版26.3完整客户端，通过300+差分测试用例实现100%原版兼容性。跨平台支持Linux/macOS/Windows， launcher默认无需微软账号即可离线游玩，支持连接正版及离线服务器。完全开源，使用用户自有Minecraft文件运行。
+> <sub>Free Minecraft in Rust: Java Edition 26.3 rewritten from scratch in Rust, checked against vanilla with 281 differential harnesses.</sub>
+
+---
+## pithings/unkernel
+
+> [!info]
+> ⭐ 6,633 · TypeScript · 2026-12-07T00:13:49Z  
+> [GitHub](https://github.com/pithings/unkernel) · [Website](https://unkernel.dev)  
+> `#Linux内核` `#WebAssembly` `#浏览器虚拟化` `#跨平台运行` 
+> unkernel 将完整的 Linux 7.x 内核编译为单个 WebAssembly 模块，在浏览器中实现真正的 Linux 虚拟机。内核（系统调用、调度器、内存管理、ext4、TCP/IP）以编译代码运行而非模拟，用户空间通过 aarch64 模拟执行，可直接运行 Alpine/Debian 原生程序。启动仅需 70ms，系统调用延迟接近原生性能（170ns），支持完整 MMU、cgroups、网络栈等企业级特性。
+> <sub>A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.</sub>
+
+---
+## tyr0nsur/Darner
+
+> [!info]
+> ⭐ 1,986 · HLSL · 2026-12-07T00:06:33Z  
+> [GitHub](https://github.com/tyr0nsur/Darner) · [Website](https://discord.gg/P767J8X5Qd)  
+> `#主机模拟` `#帧生成技术` `#早期开发` `#游戏模拟器` 
+> Darner是Windows平台上的Xbox Series X|S游戏模拟器，处于早期开发阶段。它通过原生运行游戏代码并模拟主机系统与图形硬件来实现游戏运行。用户需提供从自己主机提取的合法游戏文件。支持NVIDIA DLSS和AMD FSR 3帧生成技术，需配合相应显卡使用。
+> <sub>Darner: an emulator for Xbox Series X|S games on Windows PCs. Mirror synced every minute. Please report issues and submit PRs to the official repository.</sub>
+
+---
+## wrong-nebula/forma
+
+> [!info]
+> ⭐ 11,196 · Rust · 2026-12-07T00:13:43Z  
+> [GitHub](https://github.com/wrong-nebula/forma)  
+> `#3D建模引擎` `#AI智能体` `#Rust语言` `#轻量化` `#3d` `#3mf` `#ai-agents` `#cad` `#gltf` `#mcp` `#rust` `#step` 
+> Forma是用纯Rust重写的轻量级headless 3D建模引擎，专为AI agents优化。提供声明式Forma-Pipe建模语言、双精度B-rep内核、BVH加速的流形布尔运算、零GPU工作室渲染器及MCP服务器。相比headless Blender快77-89倍，体积缩小530倍（仅1.7MB），内存占用降低16-36倍，通过率从79.1%提升至95.5-100%。
+> <sub>A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server</sub>
+
+---
 ## HemantKArya/WSM
 
 > [!info]
-> ⭐ 68 · Rust · 2026-12-06T00:03:10Z  
+> ⭐ 98 · Rust · 2026-12-06T23:52:25Z  
 > [GitHub](https://github.com/HemantKArya/WSM)  
 > `#GPU硬件加速` `#操作系统模拟` `#跨平台虚拟化` `#macos` `#qemu` `#virtualization` `#whpx` `#windows` `#windows-11` `#wsl` `#wsl-terminal` `#wsl2` `#wsm` 
 > WSM 是一个实验性项目，在 Windows 上实现类似 WSL2 的 macOS 运行体验。用户一条命令即可进入 shell，VM 状态保存后约 2 秒即可恢复，无需传统虚拟机管理界面。基于 QEMU + WHPX 虚拟化，通过 Vulkan 实现 GPU 硬件加速（Metal 调用由 reims-vgpu 转换），支持完整的 macOS 桌面窗口化运行。
@@ -626,7 +692,7 @@
 ## eunomia-bpf/ebpfos
 
 > [!info]
-> ⭐ 332 · Python · 2026-12-05T21:51:06Z  
+> ⭐ 352 · Python · 2026-12-06T20:00:03Z  
 > [GitHub](https://github.com/eunomia-bpf/ebpfos)  
 > `#eBPF技术` `#内核热更新` `#形式化验证` `#操作系统` 
 > eBPFOS 将整个 Linux 内核 C 源码编译为 eBPF 组件，实现内核函数的动态热替换。无需预置 hook，91.5%–91.8% 的函数可实时替换与回滚，支持按机器、进程树、cgroup 或单个对象粒度发布版本。内置 Lean 形式化验证框架证明四大安全保证，DNS 等服务实测吞吐量提升 11–14 倍。
@@ -646,7 +712,7 @@
 ## LloydAsp/NodeQuality
 
 > [!info]
-> ⭐ 2,488 · Shell · 2026-12-05T16:00:02Z  
+> ⭐ 2,491 · Shell · 2026-12-06T17:25:07Z  
 > [GitHub](https://github.com/LloydAsp/NodeQuality) · [Website](https://www.nodeseek.com/post-297125-1)  
 > `#VPS测试` `#沙箱隔离` `#脚本工具` `#运维自动化` 
 > NodeQuality是一个VPS测试工具，通过chroot沙箱环境运行测试脚本，实现无痕测试。整合Yabs、IP质量、网络质量等脚本，自动排版Markdown结果并截图上传图床。测试在临时准系统BenchOS内执行，使用后自动清理，不占用VPS空间。
@@ -666,7 +732,7 @@
 ## elementalsouls/Claude-BugHunter
 
 > [!info]
-> ⭐ 35,573 · Python · 2026-12-06T00:01:42Z  
+> ⭐ 35,898 · Python · 2026-12-07T00:13:46Z  
 > [GitHub](https://github.com/elementalsouls/Claude-BugHunter) · [Website](https://elementalsouls.github.io/Claude-BugHunter/)  
 > `#AI辅助渗透` `#安全测试` `#漏洞挖掘` `#红队工具` `#ai-security` `#anthropic` `#application-security` `#bug-bounty` `#bugbounty` `#bugcrowd` `#claude` `#claude-code` `#claude-skills` `#ethical-hacking` `#hackerone` `#offensive-security` `#pentesting` `#red-team` `#security-tools` `#web-security` 
 > Claude-BugHunter 是一款面向 Claude Code 的安全测试技能包，集成85项技能与16条斜杠命令，涵盖681个已披露漏洞报告模式，覆盖24个核心漏洞类别。内置企业身份与基础设施攻击矩阵，支持 M365/Entra、Okta、vCenter 等平台的 CVE 链式利用，提供 Burp MCP 集成与 VRT 感知报告生成，显著提升漏洞挖掘与红队作业效率。
@@ -686,7 +752,7 @@
 ## mizorewww/Rayon
 
 > [!info]
-> ⭐ 2,425 · Swift · 2026-12-06T00:02:01Z  
+> ⭐ 2,425 · Swift · 2026-12-06T07:30:01Z  
 > [GitHub](https://github.com/mizorewww/Rayon) · [Website](https://github.com/mizorewww/Rayon#readme)  
 > `#SSH终端` `#文件传输` `#服务器运维` `#系统监控` `#ghostty` `#macos` `#server-monitor` `#sftp` `#ssh` `#swift` `#terminal` 
 > Rayon 是一款基于 Ghostty 的原生 macOS SSH 终端，集成了 SFTP 文件传输和实时服务器监控。支持 CPU、内存、磁盘、网络及 NVIDIA GPU 监控，提供身份管理、代码片段、端口转发和菜单栏监控等运维特性。支持 Cloudflare Access 和 iCloud 同步，兼容 macOS 13+，并提供 iOS/iPadOS 配套应用。
@@ -696,7 +762,7 @@
 ## Reukix/Reloc
 
 > [!info]
-> ⭐ 4,910 · Swift · 2026-12-05T23:59:31Z  
+> ⭐ 4,986 · Swift · 2026-12-07T00:13:27Z  
 > [GitHub](https://github.com/Reukix/Reloc)  
 > `#iOS开发工具` `#定位模拟` `#自动化工具` `#虚拟外设` 
 > Reloc 是一款 iOS/iPadOS 本机虚拟外设定位模拟工具，通过 CoreAccessories 创建虚拟 iAP2 连接与 NMEA-0183 协议流实现外设级 GPS 注入。无需实体外设、电脑或 VPN，支持定格定位、贴路/手绘轨迹模拟、虚拟摇杆漫游及 GPX 导入导出。内置 GCJ-02/WGS-84 双向纠偏与多源地图，提供 Apple 快捷指令自动化，适合应用测试与位置相关开发场景。
@@ -716,7 +782,7 @@
 ## egoist/mygo
 
 > [!info]
-> ⭐ 7,573 · Go · 2026-12-06T00:03:56Z  
+> ⭐ 7,640 · Go · 2026-12-06T23:16:27Z  
 > [GitHub](https://github.com/egoist/mygo) · [Website](https://mygo.run)  
 > `#Go` `#原生 UI` `#桌面应用` `#跨平台` 
 > MyGo 是一个纯 Go 编写的跨平台桌面/移动应用开发框架，同时支持 Web 前端和原生 UI 两种渲染模式。采用无 cgo 设计，可编译为单文件二进制。提供类型安全的 IPC 通信、内置 Go UI 工具包（flexbox 布局、虚拟列表等）及完整桌面 API（窗口、菜单、通知等），支持代码签名和应用商店分发。
@@ -726,7 +792,7 @@
 ## jhaizhou-ops/S2Arm
 
 > [!info]
-> ⭐ 4,431 · C# · 2026-12-05T23:52:02Z  
+> ⭐ 4,577 · C# · 2026-12-06T23:59:22Z  
 > [GitHub](https://github.com/jhaizhou-ops/S2Arm) · [Website](https://s2arm.com)  
 > `#ARM64原生` `#Metal图形` `#游戏模拟器` `#跨平台移植` `#android` `#apple-silicon` `#arm64` `#game-porting` `#ios` `#ipados` `#macos` `#metal` `#s2arm` `#static-recompilation` `#switch` `#vulkan` 
 > S2Arm 是一款开源的 Nintendo Switch 游戏原生移植工具，将游戏代码重写为 ARM64 架构并直接调用 Metal 图形 API，实现 Switch 游戏在 iPhone、iPad 和 Mac 上的原生运行。支持快照保存、跨设备传输和着色器预编译，需要用户自行提供游戏文件与密钥。
@@ -736,7 +802,7 @@
 ## iebb/NekokoLPA2
 
 > [!info]
-> ⭐ 533 · Dart · 2026-12-05T09:23:39Z  
+> ⭐ 534 · Dart · 2026-12-06T10:28:32Z  
 > [GitHub](https://github.com/iebb/NekokoLPA2) · [Website](https://n.lpa.ee/)  
 > `#eSIM管理` `#硬件集成` `#跨平台应用` `#通信工具` `#esim` `#euicc` `#lpa` `#lpac` 
 > NekokoLPA2 是一款跨平台 eSIM 管理应用，支持 Android、iOS、macOS、Linux、Windows 及 Chrome 浏览器。兼容 BLE 读卡器、USB CCID、OMAPI、远程读卡器等多种连接方式，提供自定义图标、笔记、标签和定时通知等配置文件管理功能。在 Root 设备上通过 OTBridge 可绕过 OMAPI 限制，适合需要深度控制 eSIM 配置的高级用户。
@@ -756,7 +822,7 @@
 ## paipiange/nvzhuang
 
 > [!info]
-> ⭐ 3,190 · Go · 2026-12-05T23:19:42Z  
+> ⭐ 3,198 · Go · 2026-12-06T16:28:34Z  
 > [GitHub](https://github.com/paipiange/nvzhuang) · [Website](https://paipiange.github.io/nvzhuang/)  
 > `#AI服装设计` `#图像生成` `#虚拟试穿` `#跨平台` 
 > AI服装参考图集网站，收录2727套高质量服装图像（写实1407套+动漫1320套），支持中英双语检索与多维筛选。内置1499位AI模特库，可搭配AI虚拟换装功能实现一键试穿。采用纯前端静态架构，兼容OpenAI/Gemini/豆包等主流AI模型接口，MIT协议完全开源。
@@ -766,7 +832,7 @@
 ## memvid/memvid
 
 > [!info]
-> ⭐ 17,452 · Rust · 2026-12-05T19:46:35Z  
+> ⭐ 17,456 · Rust · 2026-12-06T20:12:33Z  
 > [GitHub](https://github.com/memvid/memvid) · [Website](https://www.memvid.com)  
 > `#AI智能体` `#Rust` `#即时检索` `#记忆系统` `#ai` `#context` `#embedded` `#faiss` `#knowledge-base` `#knowledge-graph` `#llm` `#machine-learning` `#memory` `#memvid` `#mv2` `#nlp` `#offline-first` `#opencv` `#python` `#rag` `#retrieval-augmented-generation` `#semantic-search` `#vector-database` `#video-processing` 
 > Memvid是一个为AI智能体设计的单文件记忆层，采用"智能帧"架构（灵感来自视频编码），将数据、嵌入向量和索引打包为可移植文件。无需数据库或复杂RAG管道，即可实现0.025ms P50的极速检索，在LoCoMo基准上比SOTA高35%准确率。支持多跳推理和时间查询，具备追加写入、崩溃安全等特性。
@@ -776,7 +842,7 @@
 ## guohuiyuan/go-music-dl
 
 > [!info]
-> ⭐ 7,122 · Go · 2026-12-05T22:19:44Z  
+> ⭐ 7,163 · Go · 2026-12-06T23:30:52Z  
 > [GitHub](https://github.com/guohuiyuan/go-music-dl) · [Website](https://music.zkkp.nyc.mn)  
 > `#AI智能体` `#Go语言` `#多媒体工具` `#跨平台` `#ai-agent` `#apple-music` `#bilibili` `#cli` `#cross-platform` `#desktop-app` `#go` `#golang` `#kugou` `#kuwo` `#migu` `#music` `#music-downloader` `#music-player` `#music-search` `#netease-music` `#qq-music` `#spotify` `#tui` `#web` 
 > 基于 Go 语言开发的多平台音乐搜索下载工具，支持 Web、TUI 和桌面端，覆盖网易云、QQ、酷狗等 10+ 主流平台。具备多源并发搜索、无损音质解析和 AI Agent 调用接口，可通过 AI 控制网页播放器点歌、切歌。提供 Docker 部署和全平台安装包。
@@ -786,7 +852,7 @@
 ## LiteLDev/Arke
 
 > [!info]
-> ⭐ 120 · N/A · 2026-12-05T17:20:38Z  
+> ⭐ 122 · N/A · 2026-12-06T17:36:38Z  
 > [GitHub](https://github.com/LiteLDev/Arke)  
 > `#游戏模组` `#着色器翻译` `#跨版本兼容` 
 > Arke 是一款 Minecraft 基岩版模组，通过 SPIRV-Cross 和 DirectX Shader Compiler 将 Java 版 Iris/OptiFine 着色器包转换为 Direct3D 12 格式，实现零性能损失运行。兼容 Java 版着色器生态，大幅降低开发者移植成本。
@@ -796,7 +862,7 @@
 ## 1265578519/ShanaEncoder
 
 > [!info]
-> ⭐ 2,681 · N/A · 2026-12-05T09:37:47Z  
+> ⭐ 2,682 · N/A · 2026-12-06T06:30:36Z  
 > [GitHub](https://github.com/1265578519/ShanaEncoder) · [Website](http://bbs.itzmx.com/thread-7413-1-1.html)  
 > `#多媒体处理` `#硬件加速` `#编码工具` `#视频处理` 
 > ShanaEncoder是一款专业级视频压制工具，支持CPU和GPU协同加速编码，显著提升压制速度同时保证画质。作为B站指定压制工具，它提供丰富的编码参数设置和批量处理功能，适用于视频压缩、转码、优化及各类多媒体处理场景。
@@ -806,7 +872,7 @@
 ## conorbronsdon/avoid-ai-writing
 
 > [!info]
-> ⭐ 6,543 · JavaScript · 2026-12-05T23:53:47Z  
+> ⭐ 6,567 · JavaScript · 2026-12-06T21:53:48Z  
 > [GitHub](https://github.com/conorbronsdon/avoid-ai-writing) · [Website](https://chainofthought.show/go/avoid-ai-writing/)  
 > `#AI智能体` `#内容创作` `#文本处理` `#ai-writing` `#claude` `#claude-code` `#llm` `#prompt-engineering` `#skill` `#writing` 
 > 一个可移植的写作技能工具，检测并重写内容以消除AI写作模式。支持重写、检测、原地编辑三种模式，兼容Claude Code、OpenClaw、Codex、Hermes等主流AI代理。内置规则引擎可识别13类AI写作模式，提供五种语音配置文件控制语气风格，适用于内容审核与自然化改写。
@@ -816,7 +882,7 @@
 ## anefzaoui/misterdownloadmanager
 
 > [!info]
-> ⭐ 21,613 · Rust · 2026-12-06T00:03:06Z  
+> ⭐ 21,912 · Rust · 2026-12-07T00:10:30Z  
 > [GitHub](https://github.com/anefzaoui/misterdownloadmanager) · [Website](https://misterdownloadmanager.com)  
 > `#Rust开发` `#下载管理器` `#桌面应用` `#跨平台` `#bittorrent-client` `#debrid` `#download-accelerator` `#download-manager` `#downloadmanager` `#egui` `#file-downloader` `#gallery-dl` `#idm` `#idm-alternative` `#internet-download-manager` `#m3u8-downloader` `#magnet` `#playlist-downloader` `#real-debrid` `#rust` `#torrent-client` `#video-downloader` `#youtube-downloader` `#yt-dlp` 
 > Mister Download Manager 是一款完全使用 Rust 从零编写的开源下载管理器，支持 Windows、macOS、Linux 三大平台。具备浏览器扩展集成、87种语言支持、断点续传、多线程加速等功能，声称比 IDM 快 5 倍，且完全免费无广告。
@@ -836,7 +902,7 @@
 ## LunarXuan/image-prompt-reverse
 
 > [!info]
-> ⭐ 1,330 · N/A · 2026-12-05T23:57:29Z  
+> ⭐ 1,354 · N/A · 2026-12-07T00:05:57Z  
 > [GitHub](https://github.com/LunarXuan/image-prompt-reverse)  
 > `#AI生图` `#创意工具` `#图像分析` `#提示词工程` `#agent-skills` `#ai-art` `#claude-code` `#codex` `#image-to-prompt` `#prompt-engineering` `#skill` `#skill-md` `#skills` 
 > 这是一个专为Codex设计的AI图片提示词反向工程工具。通过分析参考图片的构图、光影、色彩、材质、镜头语言等视觉要素，生成高还原度的中英文AI绘图提示词。支持摄影、插画、3D、平面设计等多种类型，并提供参考画风、参考构图及成图修复等高级功能，帮助用户精准复现目标图像风格。
@@ -846,7 +912,7 @@
 ## XiaoYouChR/Ghost-Downloader-3
 
 > [!info]
-> ⭐ 24,842 · Python · 2026-12-05T22:55:01Z  
+> ⭐ 24,956 · Python · 2026-12-07T00:07:24Z  
 > [GitHub](https://github.com/XiaoYouChR/Ghost-Downloader-3) · [Website](https://gd.xychr.com/)  
 > `#多协议下载` `#流媒体下载` `#浏览器插件` `#跨平台` `#async` `#asyncio` `#bittorent` `#bt` `#cross-platform` `#download-manager` `#downloader` `#fluent-design` `#ftp` `#http3` `#magnet` `#pyqt` `#pyside6` `#python` `#qt` `#quic` `#react` `#software` `#streaming` 
 > Ghost-Downloader-3是一款跨平台全能下载器，支持HTTP、BT、FTP、M3U8、MPEG-DASH等全协议，集成YouTube、Bilibili等平台直连下载与浏览器扩展嗅探功能。采用智能分块与真实TLS指纹技术，适配四平台并提供aria2兼容API，实现下载中途灵活调控。
@@ -856,7 +922,7 @@
 ## Oleafly/Oleafly
 
 > [!info]
-> ⭐ 1,366 · TypeScript · 2026-12-06T00:02:30Z  
+> ⭐ 1,369 · TypeScript · 2026-12-06T23:17:26Z  
 > [GitHub](https://github.com/Oleafly/Oleafly) · [Website](https://oleafly.com)  
 > `#AI智能体` `#实时协作` `#科研写作工具` `#跨平台桌面应用` `#academic-writing` `#ai` `#desktop-app` `#latex` `#latex-editor` `#latex-ide` `#latex-template` `#latex-tools` `#local-first` `#markdown` `#open-source` `#openai-prism` `#overleaf-alternative` `#research` `#research-paper` `#scientific-writing` `#synctex` `#typst` `#typst-editor` `#typst-ide` 
 > Oleafly 是一款开源的 LaTeX、Typst 和 Markdown 编辑器，支持 macOS、Windows 和 Linux 跨平台运行。作为 Overleaf 的开源替代方案，它提供实时协作编辑、共享光标、评论聊天和离线合并功能，并集成 Claude Code、Codex 等 13+ AI 代理辅助科研写作。内置 1700+ 模板，支持 Zotero 集成、学术数据库搜索（arXiv、PubMed 等）和盲审泄露检查，编译零配置，每个项目自动 Git 管理。
@@ -866,7 +932,7 @@
 ## indexable-inc/blaze
 
 > [!info]
-> ⭐ 3,149 · Rust · 2026-12-05T23:46:33Z  
+> ⭐ 3,171 · Rust · 2026-12-06T23:24:55Z  
 > [GitHub](https://github.com/indexable-inc/blaze) · [Website](https://ix.dev/blaze)  
 > `#Rust开发` `#增量编译` `#开发者工具` `#构建加速` `#cargo` `#compiler` `#developer-tools` `#hot-reload` `#incremental-compilation` `#jit` `#live-coding` `#rust` 
 > Blaze 是一款 Rust 构建加速工具，通过增量编译和守护进程技术，将 Rust 项目的增量构建速度提升 10-24 倍（部分场景达 92 倍）。兼容 cargo 命令接口，支持热更新（live edits），修改代码后约 20ms 即可运行新程序。Y Combinator 支持，已在 ripgrep、nushell、helix、bun 等大型项目中验证。
@@ -876,7 +942,7 @@
 ## Wow-CaiCai/Coda
 
 > [!info]
-> ⭐ 1,365 · Swift · 2026-12-05T23:42:48Z  
+> ⭐ 1,458 · Swift · 2026-12-06T23:47:39Z  
 > [GitHub](https://github.com/Wow-CaiCai/Coda) · [Website](https://wow-caicai.github.io/Coda/)  
 > `#Apple生态` `#SwiftUI开发` `#跨平台应用` `#音乐播放器` 
 > Coda是一款面向Apple设备的原生SwiftUI音乐客户端，聚合网易云音乐、QQ音乐、酷狗音乐和汽水音乐四大平台，实现统一搜索、收藏与播放。通过扫码或凭证导入登录，支持账号一键导出导入。特色功能包括封面取色动态背景、逐行/逐字同步歌词及多语言注音、每日推荐与排行榜等，为用户打造无"围墙"的跨平台音乐体验。
@@ -886,7 +952,7 @@
 ## FiloSottile/awesome-age
 
 > [!info]
-> ⭐ 635 · N/A · 2026-12-05T10:04:14Z  
+> ⭐ 637 · N/A · 2026-12-06T08:27:00Z  
 > [GitHub](https://github.com/FiloSottile/awesome-age)  
 > `#多语言实现` `#密码学工具` `#文件加密` `#硬件安全` `#age-encryption` `#awesome` 
 > age加密生态的精选资源列表，汇集多语言实现（Go/Rust/TypeScript等）、硬件插件（YubiKey/TPM/FIDO2）、GUI工具及开发文档，覆盖文件加密全场景。
@@ -896,7 +962,7 @@
 ## GoogleChrome/modern-web-guidance-src
 
 > [!info]
-> ⭐ 12,676 · TypeScript · 2026-12-05T23:56:22Z  
+> ⭐ 12,715 · TypeScript · 2026-12-07T00:03:11Z  
 > [GitHub](https://github.com/GoogleChrome/modern-web-guidance-src) · [Website](https://goo.gle/modern-web-guidance)  
 > `#AI智能体` `#Web开发` `#浏览器API` `#现代化工具` `#编码辅助` 
 > GoogleChrome维护的现代化Web开发指南项目，通过CLI工具将最新浏览器API、最佳实践和兼容性数据直接嵌入AI编码代理的上下文窗口，帮助AI生成更现代、性能更高、可访问性更好的Web代码，同时扫描并替换代码库中的遗留模式。由Chrome、Edge、Firefox和MDN团队联合支持。
@@ -906,7 +972,7 @@
 ## os6/nospeaker
 
 > [!info]
-> ⭐ 2,238 · Swift · 2026-12-05T21:45:40Z  
+> ⭐ 2,253 · Swift · 2026-12-06T22:25:52Z  
 > [GitHub](https://github.com/os6/nospeaker) · [Website](https://x.com/codycollier)  
 > `#硬件Hack` `#触觉反馈` `#音频合成` `#haptics` `#macos` `#swift` `#trackpad` 
 > 利用MacBook触控板触觉马达发声的创新工具。通过私有MultitouchSupport框架驱动马达每秒4000次振动，将声音编码为共振峰频率（F1+F2），使触控板能够说话、唱歌或作为乐器。无需扬声器，一行命令即可运行，兼容Force Touch触控板与macOS 12+。
@@ -916,7 +982,7 @@
 ## sun168567/cc-desk-tunnel
 
 > [!info]
-> ⭐ 1,584 · TypeScript · 2026-12-05T15:46:08Z  
+> ⭐ 1,596 · TypeScript · 2026-12-06T17:07:04Z  
 > [GitHub](https://github.com/sun168567/cc-desk-tunnel) · [Website](https://github.com/sun168567/cc-desk-tunnel/releases/latest)  
 > `#AI编程助手` `#反向隧道` `#跨平台` `#远程开发` 
 > CC Desk Tunnel 通过反向 SSH 隧道将云端 Claude Code 与本地 Windows 开发环境桥接。项目代码、编译器和工具链留在本机执行，仅 AI 推理运行在云端 Linux 服务器，降低服务器配置需求。支持图形客户端和终端客户端 ccdt，提供会话管理、流式回复、工具调用追踪和定时任务等功能，适合希望兼顾本地开发体验与云端 AI 算力的开发者。
@@ -926,7 +992,7 @@
 ## 68hctmzzjf-svg/TVPort
 
 > [!info]
-> ⭐ 520 · N/A · 2026-12-05T21:48:07Z  
+> ⭐ 543 · N/A · 2026-12-06T23:43:44Z  
 > [GitHub](https://github.com/68hctmzzjf-svg/TVPort)  
 > `#Apple TV` `#Metal图形` `#游戏移植` `#跨平台` `#apple-tv` `#macos` `#metal` `#nintendo-switch` `#tvos` 
 > TVPort 是 nxnative 的 fork，专为 Apple TV 4K 设计。它利用 Apple Silicon 原生运行 Switch 游戏代码，图形通过 Metal 重建。提供 Mac 客户端应用，支持一键构建安装游戏到 Apple TV，具备持久化存档、多玩家独立存档、内存优化等功能。需配合自己 dump 的 NSP/XCI 游戏文件使用。
@@ -936,7 +1002,7 @@
 ## cloudflare/kitesurf
 
 > [!info]
-> ⭐ 2,790 · TypeScript · 2026-12-05T23:50:04Z  
+> ⭐ 2,807 · TypeScript · 2026-12-07T00:12:16Z  
 > [GitHub](https://github.com/cloudflare/kitesurf) · [Website](https://kitesurf.dev/)  
 > `#WebAssembly` `#无服务器浏览器` `#浏览器自动化` `#边缘计算` `#agents` `#browser-automation` 
 > Kitesurf 是 Cloudflare 开发的实验性浏览器引擎，基于 Rust 和 WebAssembly 构建，直接运行在 Cloudflare Workers 边缘网络上。无需 Chrome 即可解析 HTML、应用 CSS、执行 JavaScript 并生成页面截图。通过 Chrome DevTools Protocol 接口，支持与 Puppeteer 等主流工具无缝集成，为无服务器浏览器自动化提供了轻量级解决方案。
@@ -946,7 +1012,7 @@
 ## starsrc/Bowl
 
 > [!info]
-> ⭐ 73 · Go · 2026-12-05T16:40:45Z  
+> ⭐ 75 · Go · 2026-12-06T13:49:44Z  
 > [GitHub](https://github.com/starsrc/Bowl)  
 > `#AI 智能体` `#云原生存储` `#分布式文件系统` `#版本分支管理` 
 > Bowl 是面向云原生沙箱与 AI Agent 开发环境的远程 POSIX 虚拟磁盘系统。基于 Linux FUSE 提供完整远程 POSIX 语义，支持盘级零拷贝 Fork、分支 Diff 与三路 Merge。底层采用 Pebble KV + Append-Only .pack 容器，通过 PostgreSQL 18 元数据与 WriterEpoch 栅栏实现单写多读隔离，适用于 AI 沙箱快速派生、CI 多分支并行构建与数据分发场景。
@@ -956,7 +1022,7 @@
 ## toon-format/toon
 
 > [!info]
-> ⭐ 25,685 · TypeScript · 2026-12-05T19:36:51Z  
+> ⭐ 25,686 · TypeScript · 2026-12-06T16:06:10Z  
 > [GitHub](https://github.com/toon-format/toon) · [Website](https://toonformat.dev)  
 > `#AI提示工程` `#数据序列化` `#高效压缩` `#data-format` `#llm` `#serialization` `#tokenization` 
 > TOON是一种专为LLM提示优化的紧凑型序列化格式，融合YAML缩进结构与CSV表格形式，将JSON数据转换为更少的token消耗。提供TypeScript SDK和CLI工具，支持inline、tabular和keyed tabular三种编码形式，实现JSON到TOON的无损转换。Benchmark显示可节省约44%的token，非常适合uniform objects（统一结构数据）。
@@ -966,7 +1032,7 @@
 ## lewislulu/html-ppt-skill
 
 > [!info]
-> ⭐ 9,342 · HTML · 2026-12-05T16:43:38Z  
+> ⭐ 9,346 · HTML · 2026-12-06T14:46:26Z  
 > [GitHub](https://github.com/lewislulu/html-ppt-skill)  
 > `#AI Agent集成` `#HTML前端` `#动画效果` `#演示文稿工具` 
 > 纯静态 HTML/CSS/JS 演示文稿生成 AgentSkill，提供 36 主题、36 布局、47 种动画及 15 套完整模板。创新演示者模式采用磁力卡片设计，支持像素级预览、演讲稿与计时器。通过 BroadcastChannel 实现双窗口同步，一行命令即可集成至 Claude Code、Cursor 等主流 AI Agent。
@@ -976,7 +1042,7 @@
 ## sourcegit-org/sourcegit
 
 > [!info]
-> ⭐ 6,657 · C# · 2026-12-06T00:02:04Z  
+> ⭐ 6,661 · C# · 2026-12-06T16:51:30Z  
 > [GitHub](https://github.com/sourcegit-org/sourcegit)  
 > `#Git GUI` `#可视化工具` `#版本控制` `#跨平台` `#cross-platform` `#git` `#git-gui` `#gui` 
 > SourceGit 是一款开源跨平台 Git GUI 客户端，支持 Windows/macOS/Linux，以视觉化提交图直观展示分支历史与合并流程。功能覆盖 Clone/Push/Merge/Rebase/Amend 等全部 Git 操作，支持多语言、SSH 远程、主题定制、AI 生成提交信息及 GitHub/GitLab PR 创建，兼容 GitFlow/LFS/Bisect 等高级特性。
@@ -986,7 +1052,7 @@
 ## jacobaraujo7/remote_pi
 
 > [!info]
-> ⭐ 515 · Dart · 2026-12-05T17:29:16Z  
+> ⭐ 514 · Dart · 2026-12-06T13:31:32Z  
 > [GitHub](https://github.com/jacobaraujo7/remote_pi) · [Website](https://cockpit.jacobmoura.work)  
 > `#AI编程助手` `#多智能体协作` `#跨平台移动端` `#远程控制工具` `#agent` `#agents` `#flutter` `#ia` `#pi` `#picode` `#rust` 
 > Remote Pi 让你用手机远程控制本地 AI 编程助手 Pi。通过一次性 QR 码配对，手机可通过 WebSocket 中继与桌面 Pi 交互。采用 Ed25519 认证和 Unix Domain Socket 代理，支持同一机器上多 Agent 通过 leader 选举发现彼此并互相通信。Flutter 构建跨平台移动端，Rust 中继负责流量路由，Node 扩展暴露 LLM 工具集。
@@ -996,7 +1062,7 @@
 ## zhlynn/zsign
 
 > [!info]
-> ⭐ 1,981 · C++ · 2026-12-05T16:55:27Z  
+> ⭐ 1,983 · C++ · 2026-12-06T17:07:25Z  
 > [GitHub](https://github.com/zhlynn/zsign)  
 > `#IPA打包` `#iOS开发` `#代码签名` `#跨平台` 
 > zsign 是一款高效开源的跨平台 iOS 代码签名工具，支持 macOS、Linux、Windows、Android 及 FreeBSD 系统。无需 Xcode 即可对 IPA 包、Mach-O 二进制文件和 .app bundle 进行签名或重新签名，兼容自定义证书和配置文件。具备 Dylib 注入、Bundle 元数据编辑、证书 OCSP 检查等丰富功能，采用 C++11 开发并内置缓存机制显著提升重签名速度，适用于 iOS 应用分发与 CI/CD 流水线。
@@ -1006,7 +1072,7 @@
 ## frs0n/GestaltEdit
 
 > [!info]
-> ⭐ 1,360 · Swift · 2026-12-05T13:19:45Z  
+> ⭐ 1,364 · Swift · 2026-12-06T23:02:24Z  
 > [GitHub](https://github.com/frs0n/GestaltEdit)  
 > `#私有API` `#系统定制` `#越狱工具` 
 > GestaltEdit是一款iOS设备上的MobileGestalt配置编辑器，支持预设管理和自定义字段编辑。内含动态岛、充电限制、设备型号名、启动声音等20多种预设，一键应用。系统自动备份所有修改，支持导入导出和恢复功能。该工具利用私有API直接修改系统缓存，需侧载安装，适用于iOS/iPadOS 26+越狱设备。
@@ -1016,7 +1082,7 @@
 ## huami1314/GestaltX
 
 > [!info]
-> ⭐ 9,348 · Swift · 2026-12-05T22:52:04Z  
+> ⭐ 9,382 · Swift · 2026-12-06T21:02:30Z  
 > [GitHub](https://github.com/huami1314/GestaltX)  
 > `#Apple Intelligence` `#iOS定制工具` `#区域代码` `#越狱工具` 
 > GestaltX是一款iOS设备MobileGestalt配置编辑器，兼容iOS 27.x的iPhone和iPad。提供区域代码调整、设备预设管理、字段编辑和备份恢复功能。支持尝试启用Apple Intelligence、动态岛、Always-On Display等隐藏特性，采用SwiftUI开发，具备操作日志和respring功能。
@@ -1026,7 +1092,7 @@
 ## jailbreakdotparty/Erosion
 
 > [!info]
-> ⭐ 978 · Swift · 2026-12-05T21:30:35Z  
+> ⭐ 982 · Swift · 2026-12-06T14:03:37Z  
 > [GitHub](https://github.com/jailbreakdotparty/Erosion) · [Website](https://jailbreak.party/erosion)  
 > `#iOS定制` `#沙盒逃逸` `#系统修改` `#越狱工具` `#customization` `#ios` `#tweaking` 
 > Erosion是基于worse_query沙盒逃逸漏洞的iOS系统定制工具箱，支持iOS 26.0-27.3beta1版本。提供自定义壁纸、拨号器主题、MobileGestalt调整等功能，让用户无需完整越狱即可实现系统级定制。该工具利用未修补的安全漏洞实现沙箱突破，属于前沿的iOS系统修改方案。
@@ -1036,7 +1102,7 @@
 ## Kianuni/Erosion-CN
 
 > [!info]
-> ⭐ 3,254 · Swift · 2026-12-05T15:15:42Z  
+> ⭐ 3,270 · Swift · 2026-12-06T23:32:54Z  
 > [GitHub](https://github.com/Kianuni/Erosion-CN)  
 > `#MobileGestalt研究` `#iOS越狱工具` `#安全加固` `#系统配置` `#apple-intelligence` `#esim` `#facetime-audio` `#ios` `#ios-tweaks` `#ipados` `#mobilegestalt` `#sandbox-escape` `#sideloading` `#swift` `#swiftui` `#system-customization` 
 > iOS/iPadOS 系统配置与 MobileGestalt 缓存研究工具箱，提供完整简体中文界面。该分支修复了原版重启后配置自动还原、Plist 编辑器破坏布尔值导致相机黑屏等严重 Bug，采用零字节窗口原位写入、F_FULLFSYNC 强制刷新实现持久化。配备双重原厂金库备份、一键恢复、SHA-256 校验与自动回滚机制。支持 iOS 26.x - 27.x 系统。
@@ -1066,7 +1132,7 @@
 ## AkaraChen/cc-remote
 
 > [!info]
-> ⭐ 436 · TypeScript · 2026-12-03T20:50:49Z  
+> ⭐ 437 · TypeScript · 2026-12-06T08:22:01Z  
 > [GitHub](https://github.com/AkaraChen/cc-remote)  
 > `#ACP协议` `#AI编程助手` `#跨平台` `#远程开发` 
 > cc-remote 是一个创新的 Claude Code 远程代理方案，通过 SSH 将 AI 模型运行在远程服务器，同时保留文件读写、编辑、Shell 命令等工具在本地执行。本地操作保护隐私、响应更快，远程模型处理推理，两者通过 ACP 协议协作，支持 Zed、paseo 等编辑器，跨 macOS/Linux/Windows 运行。
@@ -1076,7 +1142,7 @@
 ## JenkinWoo/sheeridVerify
 
 > [!info]
-> ⭐ 4,970 · JavaScript · 2026-12-05T20:12:39Z  
+> ⭐ 4,990 · JavaScript · 2026-12-06T22:48:26Z  
 > [GitHub](https://github.com/JenkinWoo/sheeridVerify)  
 > `#Web工作台` `#任务队列` `#教学工具` `#浏览器自动化` 
 > 基于 Node.js 的验证流程教学项目，提供本地 Web 工作台、任务队列与浏览器自动化交互能力。集成 Camoufox 实现表单自动填写，支持并发控制、文件上传及 HTTP 状态查询，适用于学校教学、学术研究及获得授权的流程测试场景。内置安全机制保护工作台接口。
@@ -1085,7 +1151,7 @@
 ## govijr/terminal-mac
 
 > [!info]
-> ⭐ 3,051 · Swift · 2026-12-05T09:15:50Z  
+> ⭐ 3,059 · Swift · 2026-12-06T19:14:08Z  
 > [GitHub](https://github.com/govijr/terminal-mac)  
 > `#AI智能体` `#macOS虚拟化` `#终端工具` `#虚拟机` `#cli` `#gui` `#macos` `#shell` `#swift` `#terminal` `#tui` 
 > 在终端中运行的独立 macOS 虚拟机，基于 Apple Virtualization 框架在 Apple Silicon 上虚拟化真实 macOS 客户机。通过 Kitty/iTerm2 图形协议流式传输屏幕画面，提供 MCP 工具供 AI 代理执行截图、点击、输入等计算机操作。虚拟机拥有独立的应用程序、文件系统和权限，与宿主机完全隔离，适合 AI 代理自动化和安全测试场景。
@@ -1095,7 +1161,7 @@
 ## JiaFeiMiao-K-Cat/DiscImageStudio
 
 > [!info]
-> ⭐ 11,347 · C# · 2026-12-05T23:56:14Z  
+> ⭐ 11,446 · C# · 2026-12-07T00:01:03Z  
 > [GitHub](https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio)  
 > `#光盘刻录` `#创意工具` `#图形处理` `#跨平台` 
 > DiscImageStudio 是一款跨平台光盘盘面图像生成与刻录工具，可将图片转换为符合 CD/DVD/BD 物理层约束的数据，刻录后呈现肉眼可见的盘面图案。支持多层标定校准、灰度抖动处理和多格式导出，适配 Windows/macOS/Linux。
@@ -1114,7 +1180,7 @@
 ## storytold/craft-anything
 
 > [!info]
-> ⭐ 49,135 · Rust · 2026-12-06T00:06:09Z  
+> ⭐ 49,567 · Rust · 2026-12-06T23:52:41Z  
 > [GitHub](https://github.com/storytold/craft-anything)  
 > `#AI编码代理` `#Rust` `#自动化工具` `#逆向工程` 
 > Craft Anything 是一款纯 Rust 编写的开源逆向工程工具，通过 AI 自动分析任意软件（网站、应用、游戏）的内部结构与运行逻辑，然后根据分析结果在指定技术栈中重建功能，并持续对比原版进行迭代优化直至达到相似度要求。适用于开发者学习与复刻软件实现。
@@ -1134,7 +1200,7 @@
 ## anhao/ai-pose-gallery-zh
 
 > [!info]
-> ⭐ 10,209 · TypeScript · 2026-12-05T23:46:30Z  
+> ⭐ 10,245 · TypeScript · 2026-12-06T20:33:17Z  
 > [GitHub](https://github.com/anhao/ai-pose-gallery-zh) · [Website](https://ai-pose-gallery.anhao.app)  
 > `#AI绘画创作` `#ComfyUI插件` `#多模型AI集成` `#角色参考图库` `#ai-art` `#chinese` `#cloudflare-pages` `#gallery` `#i18n` `#pose` `#reference-images` `#static-site` 
 > AI 角色参考与合成工作台中文版，聚合姿势库（2878张）、服装库（2814套）、人像库（2998位）共8690张高清图，支持12种画风预设与纯中文结构化提示词。内置5大AI图像协议直连（Gemini/ GPT Image/ Qwen/ Doubao/ ComfyUI），提供ComfyUI原生自定义节点插件，三库100%中文化零日文残留，适配PC/平板/手机全平台。
@@ -1163,7 +1229,7 @@
 ## xpzouying/xiaohongshu-mcp
 
 > [!info]
-> ⭐ 17,488 · Go · 2026-12-05T22:03:30Z  
+> ⭐ 17,502 · Go · 2026-12-06T16:17:54Z  
 > [GitHub](https://github.com/xpzouying/xiaohongshu-mcp) · [Website](https://www.haha.ai/xiaohongshu-mcp)  
 > `#AI智能体` `#内容发布` `#社交媒体运营` `#自动化工具` `#mcp` `#mcp-server` `#xiaohongshu-mcp` 
 > 基于 Model Context Protocol (MCP) 的小红书自动化工具，让 AI 助手直接访问和操作小红书平台。支持登录检查、发布图文/视频内容、搜索内容、获取推荐列表及帖子详情（含互动数据和评论）。提供 Docker 部署和浏览器插件两种方式，适合社交媒体运营和内容自动化管理。
@@ -1173,7 +1239,7 @@
 ## zvec-ai/zvec-grep
 
 > [!info]
-> ⭐ 4,399 · Rust · 2026-12-05T00:00:56Z  
+> ⭐ 4,398 · Rust · 2026-12-06T18:47:10Z  
 > [GitHub](https://github.com/zvec-ai/zvec-grep)  
 > `#AI智能体` `#开发者工具` `#本地优先` `#语义搜索` `#ai-agents` `#bm25` `#cli` `#code-search` `#full-text-search` `#local-first` `#mcp` `#ripgrep` `#semantic-search` `#vector-search` 
 > zg 是基于阿里巴巴 zvec 的本地优先混合搜索引擎，融合 ripgrep 精确匹配、BM25 关键词检索与向量语义搜索，为开发者和 AI Agent 提供统一工作区搜索接口。支持跨平台部署，索引与模型本地运行，数据不外流，显著减少 Agent 工具调用次数与上下文 token 消耗。
@@ -1183,7 +1249,7 @@
 ## majd/ipatool
 
 > [!info]
-> ⭐ 12,595 · Go · 2026-12-05T21:48:04Z  
+> ⭐ 12,605 · Go · 2026-12-06T18:29:56Z  
 > [GitHub](https://github.com/majd/ipatool) · [Website](https://ipatool.dev)  
 > `#Apple生态` `#命令行工具` `#应用下载` `#跨平台` `#apple` `#appstore` `#cli` `#command-line` `#command-line-tool` `#go` `#golang` `#golang-library` `#ios` `#ipa` `#itunes` `#macos` `#research` `#reverse-engineering` `#security` `#swift` `#tool` `#visionos` 
 > ipatool 是用 Go 语言编写的跨平台命令行工具，支持在 App Store 搜索和下载 iOS、iPadOS、tvOS、watchOS、visionOS 及 macOS 应用。可获取 .ipa 或 .pkg 安装包，提供认证、搜索、下载、购买、列出已购应用等完整功能，并支持 MCP 协议与 AI 工具集成。
@@ -1193,7 +1259,7 @@
 ## wanghongenpin/proxypin
 
 > [!info]
-> ⭐ 14,571 · Dart · 2026-12-05T15:58:49Z  
+> ⭐ 14,575 · Dart · 2026-12-06T18:34:56Z  
 > [GitHub](https://github.com/wanghongenpin/proxypin)  
 > `#流量抓包` `#网络调试` `#自动化工具` `#跨平台` `#capture-traffic` `#charles` `#fiddler` `#proxy` `#proxypin` `#zhuabao` 
 > ProxyPin是一款开源免费的HTTP(S)流量抓包工具，基于Flutter开发，支持Windows、Mac、Android、iOS、Linux全平台。具备扫码连接、域名过滤、JavaScript脚本、请求重写/解密/拦截等功能，支持Flutter应用流量捕获，可导出HAR格式记录，适合网络调试、API测试与安全审计。
@@ -1203,7 +1269,7 @@
 ## xepes0/wloc
 
 > [!info]
-> ⭐ 789 · JavaScript · 2026-12-05T18:42:24Z  
+> ⭐ 789 · JavaScript · 2026-12-06T17:08:12Z  
 > [GitHub](https://github.com/xepes0/wloc)  
 > `#iOS 工具` `#代理客户端` `#位置修改` `#自动化工具` 
 > WLOC 社区维护版是一款 iOS 网络定位修改工具，通过 Surge、Quantumult X、Loon、Stash、Shadowrocket 等代理客户端拦截 Apple 定位请求，配合网页选点和快捷指令实现位置模拟。依赖 MITM/HTTPS 解密和 CA 证书信任，支持多平台模块部署和 Cloudflare Workers 自建。
@@ -1213,7 +1279,7 @@
 ## yetone/magpie
 
 > [!info]
-> ⭐ 45,987 · Go · 2026-12-06T00:06:35Z  
+> ⭐ 46,214 · Go · 2026-12-07T00:13:02Z  
 > [GitHub](https://github.com/yetone/magpie) · [Website](https://usemagpie.ai)  
 > `#AI智能体` `#自动化工具` `#跨平台` `#运维自动化` `#ai-agents` `#chatgpt` `#claude` `#claude-code` `#codex` `#deepseek` `#gemini-cli` `#github-copilot` `#glm` `#kimi` `#linux` `#llm` `#llm-gateway` `#macos` `#windows` 
 > Magpie 是一款本地 AI 网关工具，统一管理 Claude Code、Kimi、DeepSeek Codex 等主流 AI agent 的模型配置。支持多平台运行（macOS、Windows、Linux），提供菜单栏应用和 CLI 界面。核心价值在于：一处配置多 agent 共用、配额耗尽时自动切换账户或模型，以及跨平台统一管理的便捷性。
@@ -1223,7 +1289,7 @@
 ## metasequoiaime/chinese-ime-lm
 
 > [!info]
-> ⭐ 927 · Python · 2026-12-05T15:19:48Z  
+> ⭐ 926 · Python · 2026-12-06T13:55:58Z  
 > [GitHub](https://github.com/metasequoiaime/chinese-ime-lm) · [Website](https://msime.app/model)  
 > `#中文输入法` `#拼音解码` `#模型压缩` `#语言模型` `#chinese` `#corpus` `#ime` `#input-method` `#language-model` `#n-gram` `#nlp` `#pinyin` 
 > 面向中文输入法的语言模型工具包，包含n-gram统计模型与字级Transformer神经模型两条并行路线。项目提供完整语料处理流程、训练脚本和评测数据集，发布4.5MB与25.5MB两个规模的预训练权重。核心发现：4.5MB小模型排序质量与0.6B/0.8B Qwen打平，体积却缩小140-380倍，延迟低一个数量级。评测集含25,119条词级用例和60条整句用例，Rust推理实现无unsafe依赖。
@@ -1233,7 +1299,7 @@
 ## withmarbleapp/os-taxonomy
 
 > [!info]
-> ⭐ 7,826 · HTML · 2026-12-05T20:27:22Z  
+> ⭐ 7,828 · HTML · 2026-12-06T14:05:44Z  
 > [GitHub](https://github.com/withmarbleapp/os-taxonomy)  
 > `#学习路径规划` `#教育科技` `#知识图谱` `#课程标准` 
 > Marble开源的小学阶段学习知识图谱，涵盖8个学科的1,590个微主题，通过3,221条先决条件边构成有向无环图。每个主题包含描述、评估标准、年龄范围及课程对齐信息，对齐NGSS、Common Core等标准。可用于学习路径规划、课程设计、自适应教育应用开发。
@@ -1242,7 +1308,7 @@
 ## ai-job-search-dev/ai-job-search
 
 > [!info]
-> ⭐ 74,676 · Python · 2026-12-06T00:06:26Z  
+> ⭐ 74,802 · Python · 2026-12-07T00:05:21Z  
 > [GitHub](https://github.com/ai-job-search-dev/ai-job-search)  
 > `#AI智能体` `#求职辅助` `#职业发展` `#自动化工具` `#ai` `#ai-agents` `#career` `#claude-code` `#cover-letter` `#cv` `#interview-preparation` `#job-application` `#job-hunting` `#job-search` `#latex` `#resume` 
 > 基于 Claude Code 的本地 AI 求职框架，提供职位筛选、简历定制、求职信撰写、面试准备全流程。采用编写者-审核者双代理模式确保输出质量，核心工作流语言和国家无关丹麦职位门户爬虫示例。开源项目，创始人自述用此框架从地球物理学家成功转型为 AI 工程师。
@@ -1252,7 +1318,7 @@
 ## rizsotto/Bear
 
 > [!info]
-> ⭐ 6,551 · Rust · 2026-12-05T08:53:27Z  
+> ⭐ 6,552 · Rust · 2026-12-06T22:33:16Z  
 > [GitHub](https://github.com/rizsotto/Bear)  
 > `#C/C++开发工具` `#构建系统集成` `#编译数据库生成` `#跨平台` `#build-systems` `#build-tool` `#clang` `#compilation-database` `#compile-commands-json` 
 > Bear 是一个 C/C++ 编译数据库生成工具，通过拦截构建过程自动生成 compile_commands.json。无需修改构建系统配置，即可为 clangd、clang-tidy 等 Clang 工具提供代码理解能力。支持 Make、autotools、自定义脚本等多种构建系统，以及 ARM、CUDA、ccache 等特殊工具链。跨平台运行（Linux/macOS/BSD/Windows）。
@@ -1291,7 +1357,7 @@
 ## capyatelier/capycanvas
 
 > [!info]
-> ⭐ 77 · Rust · 2026-12-05T15:36:51Z  
+> ⭐ 78 · Rust · 2026-12-07T00:12:27Z  
 > [GitHub](https://github.com/capyatelier/capycanvas) · [Website](https://capycanvas.art/)  
 > `#GPU加速` `#开源软件` `#数字绘画` `#跨平台` `#cross-platform` `#digital-painting` `#illustration` `#open-source` `#photo-editor` `#rust` `#webgpu` 
 > Capy Canvas 是一款免费开源的 GPU 加速数字绘画与照片编辑软件，支持 Sketch（素描）、Paint（绘画）、Photo（照片）三大工作区，涵盖 Linux、Windows、macOS、iPad、Android 及 Web 六大平台。其核心亮点在于模拟物理媒介的真实画笔引擎与宽色域 HDR 支持，旨在为艺术家提供可自定义工具的创作平台。
@@ -1301,7 +1367,7 @@
 ## zhaoxuya520/reverse-skill
 
 > [!info]
-> ⭐ 45,814 · PowerShell · 2026-12-06T00:00:42Z  
+> ⭐ 45,846 · PowerShell · 2026-12-06T23:52:46Z  
 > [GitHub](https://github.com/zhaoxuya520/reverse-skill)  
 > `#AI智能体` `#网络安全` `#自动化工具` `#逆向工程` 
 > AI驱动的网络安全技能路由系统，专注于逆向工程、渗透测试和安全研究。自动识别任务类型并路由至对应技能模块，支持Claude Code、Kiro、Cursor、Cline等主流AI编码客户端。具备按需自举工具链、自动进化知识库和多平台部署能力，兼容Windows、Kali Linux、Ubuntu、macOS等操作系统。
@@ -1311,7 +1377,7 @@
 ## fxgl/steamac
 
 > [!info]
-> ⭐ 3,555 · Swift · 2026-12-05T22:44:59Z  
+> ⭐ 3,584 · Swift · 2026-12-06T23:56:53Z  
 > [GitHub](https://github.com/fxgl/steamac) · [Website](https://fxgl.github.io/steamac/)  
 > `#GPU加速` `#Steam平台` `#游戏主机` `#虚拟化技术` `#apple-silicon` `#libkrun` `#macos` `#moltenvk` `#proton` `#steamos` 
 > 在Apple Silicon Mac上通过Hypervisor.framework (libkrun)虚拟化技术运行Valve官方的ARM64 SteamOS（Steam Frame镜像）。利用Venus virtio-gpu和MoltenVK实现GPU加速，游戏通过Proton/DXVK将DirectX转为Vulkan再转为Metal运行。支持Steam着色器预缓存、控制器输入和CoreAudio音频。
@@ -1331,7 +1397,7 @@
 ## morluto/rea
 
 > [!info]
-> ⭐ 490,492 · TypeScript · 2026-12-06T00:05:56Z  
+> ⭐ 491,416 · TypeScript · 2026-12-07T00:11:50Z  
 > [GitHub](https://github.com/morluto/rea) · [Website](https://rea.tools)  
 > `#AI智能体` `#MCP协议` `#二进制分析` `#逆向工程` `#agent-skills` `#ai` `#android` `#claude-code` `#cli` `#cpp` `#dsh-plugin` `#html` `#java` `#javascript` `#linux` `#mcp` `#nodejs` `#python` `#rea` `#react` `#rust` `#security` `#touhou` `#typescript` 
 > REA是基于MCP协议的AI逆向工程代理，支持分析原生二进制、JavaScript/Electron应用、.NET程序集和网站。通过集成Hopper、Ghidra、IDA等主流逆向工具，开发者无需源码即可洞察应用功能实现原理，适用于竞品研究和应用行为分析。
@@ -1341,7 +1407,7 @@
 ## chaunsin/netease-cloud-music
 
 > [!info]
-> ⭐ 429 · Go · 2026-12-05T11:13:20Z  
+> ⭐ 430 · Go · 2026-12-06T02:02:47Z  
 > [GitHub](https://github.com/chaunsin/netease-cloud-music)  
 > `#API工具` `#自动化工具` `#音乐下载` `#音乐流媒体` `#api` `#cmd` `#command-line-tool` `#go` `#golang` `#music` `#ncm` `#netease-cloud-music` `#qinglong` `#reverse-engineering` `#sdk-go` `#tools` 
 > 基于Golang开发的网易云音乐非官方工具集，提供命令行工具(ncmctl)和SDK API接口。支持多种登录方式（扫码/Cookie/CookieCloud），自动化执行每日签到、刷歌、推歌等任务。具备云盘上传、.ncm格式解密、Hi-Res无损音乐下载、API调试工具等核心功能。支持Docker部署和青龙面板集成，适合二次开发。
@@ -1351,7 +1417,7 @@
 ## NeteaseCloudMusicApiEnhanced/api-enhanced
 
 > [!info]
-> ⭐ 2,362 · JavaScript · 2026-12-05T17:45:32Z  
+> ⭐ 2,368 · JavaScript · 2026-12-06T12:26:36Z  
 > [GitHub](https://github.com/NeteaseCloudMusicApiEnhanced/api-enhanced) · [Website](http://docs-neteasecloudmusicapi.focalors.ltd/)  
 > `#API接口` `#Node.js后端` `#音乐服务` `#api` `#apis` `#cloudmusic` `#netease-cloud-music` `#neteasecloud` `#neteasecloudmusicapi` `#neteasecloudmusicapi-node` `#neteasemusic` `#typescript` 
 > 网易云音乐第三方 Node.js API 服务，支持搜索、播放、评论、歌单等丰富接口。采用 TypeScript 重构增强，提供 Docker 一键部署和 NPM 包分发。适合自建音乐服务、第三方应用开发和跨平台部署，支持代理配置和敏感信息环境变量管理。
@@ -1381,7 +1447,7 @@
 ## IdreesInc/Miracode
 
 > [!info]
-> ⭐ 1,415 · Python · 2026-12-05T13:14:59Z  
+> ⭐ 1,416 · Python · 2026-12-06T18:06:47Z  
 > [GitHub](https://github.com/IdreesInc/Miracode) · [Website](https://discord.gg/6yxE9prcNc)  
 > `#Minecraft 主题` `#字体设计` `#矢量图形` `#编程字体` `#font` `#fonts` `#ligatures` `#minecraft` `#typeface` 
 > Miracode 是一款基于 Minecraft UI 字体的可读性编程字体，由 Monocraft 衍生而来。通过算法将像素转换为矢量线条与曲线，保留像素风美学的同时大幅提升可读性。支持 1500+ 字形和编程连字功能（箭头、比较运算符、TODO/NOTE 等），兼容 Windows/macOS/Linux。
@@ -1391,7 +1457,7 @@
 ## aquamarine5/ChaoxingSignFaker
 
 > [!info]
-> ⭐ 1,335 · Kotlin · 2026-12-05T06:10:00Z  
+> ⭐ 1,344 · Kotlin · 2026-12-06T23:34:57Z  
 > [GitHub](https://github.com/aquamarine5/ChaoxingSignFaker) · [Website](http://cdn.aquamarine5.fun)  
 > `#位置伪造` `#安卓应用` `#教育工具` `#自动化工具` `#android` `#chaoxing` `#chaoxingmooc` `#compose` `#faker` `#kotlin` `#signer` `#xuexitong` 
 > 随地大小签是一款针对超星学习通平台的Android签到辅助应用，支持位置伪造、拍照签到、二维码签到、人脸识别及滑动验证码等多种签到形式的自动绕过。具备多账号代签、群聊签到和签退功能，适用于教育场景下的签到管理需求，采用AGPLv3.0开源协议。
@@ -1401,7 +1467,7 @@
 ## MrTangLuyao/Bilibili-thread-ripper
 
 > [!info]
-> ⭐ 1,761 · JavaScript · 2026-12-05T06:12:36Z  
+> ⭐ 1,764 · JavaScript · 2026-12-06T16:28:10Z  
 > [GitHub](https://github.com/MrTangLuyao/Bilibili-thread-ripper)  
 > `#CDN调度` `#多线程下载` `#浏览器插件` `#视频加速` `#bilibili` `#bilibili-api` 
 > 解决B站海外用户视频卡顿的Chrome插件和油猴脚本。它将视频分段切成多个字节块，通过多条连接和多个CDN节点并发下载，下载完成后按原顺序交给播放器。内置智能调度系统，实时测速各CDN节点性能，动态调整线程数和分块大小，支持断点续传和直播加速。
@@ -1441,7 +1507,7 @@
 ## Mak5er/AirCard
 
 > [!info]
-> ⭐ 7,292 · Swift · 2026-12-05T19:44:29Z  
+> ⭐ 7,294 · Swift · 2026-12-06T22:10:23Z  
 > [GitHub](https://github.com/Mak5er/AirCard)  
 > `#iOS定制工具` `#无需越狱` `#钱包卡片美化` `#锁屏主题` 
 > AirCard 是一款无需越狱的 iOS 18+ 钱包卡定制工具，支持自定义 Apple Pay 卡片图案和锁屏密码键盘主题。通过 `airlift` 漏洞与 iOS 设备通信，提供可视化编辑器，可逐个或批量自定义卡片外观、创建 .passthm 密码主题包，支持 42+ 语言和粗体文本适配，兼容 Apple Silicon 与 Intel Mac，零依赖开箱即用。
@@ -1461,7 +1527,7 @@
 ## luolangaga/tubatools
 
 > [!info]
-> ⭐ 6,766 · C# · 2026-12-05T20:50:13Z  
+> ⭐ 6,792 · C# · 2026-12-07T00:12:27Z  
 > [GitHub](https://github.com/luolangaga/tubatools) · [Website](https://tubawinui3.cn/)  
 > `#WinUI 3` `#游戏监控` `#硬件工具集` `#系统诊断` 
 > 图吧工具箱CE是图吧工具箱的社区重构版，基于WinUI 3/.NET 10全新打造。集成82款收录工具+45款内置工具，支持一键启动硬件检测、AI助手诊断、格式转换及游戏FPS监控等核心功能，面向PC硬件爱好者提供全面的硬件工具集与实时监测能力。
@@ -1480,7 +1546,7 @@
 ## yeqown/go-qrcode
 
 > [!info]
-> ⭐ 868 · Go · 2026-12-03T05:26:01Z  
+> ⭐ 869 · Go · 2026-12-06T07:38:33Z  
 > [GitHub](https://github.com/yeqown/go-qrcode)  
 > `#Go语言` `#QR码生成` `#WebAssembly` `#图像处理` `#adjustable` `#cli` `#colorful` `#golang` `#halftone-qr-code` `#highly-customizable` `#library` `#qrcode` `#wasm` 
 > go-qrcode是一个纯Go语言编写的QR码生成库，支持版本1-40的自适应生成。可自定义二维码的颜色、前景背景色、单元格形状（矩形/圆形）、边框宽度及中心Logo图标。提供WebAssembly支持，可用于浏览器端生成QR码，同时支持半色调（Halftone）风格输出。
@@ -1490,7 +1556,7 @@
 ## BennyThink/NFCX
 
 > [!info]
-> ⭐ 303 · Go · 2026-12-04T16:37:41Z  
+> ⭐ 304 · Go · 2026-12-06T04:43:57Z  
 > [GitHub](https://github.com/BennyThink/NFCX) · [Website](https://nfcx.tools/)  
 > `#MIFARE Classic` `#NFC通信` `#密钥恢复` `#智能卡工具` 
 > NFCX是一款跨平台开源NFC桌面工作台，专注于MIFARE Classic卡片的安全操作。支持读卡器发现、卡片信息检测、密钥扫描管理、原始数据dump导入导出及完整恢复攻击（Darkside/Nested/Hardnested）。集成PN532 UART连接，图形界面替代命令行工具，专为授权NFC测试场景设计。
@@ -1510,7 +1576,7 @@
 ## davekats/canvas-student-data-export
 
 > [!info]
-> ⭐ 277 · Python · 2026-11-28T02:16:23Z  
+> ⭐ 278 · Python · 2026-12-06T23:10:09Z  
 > [GitHub](https://github.com/davekats/canvas-student-data-export)  
 > `#API集成` `#教育科技` `#数据备份` `#自动化工具` 
 > Canvas学生数据导出工具，帮助学生从Canvas LMS备份全部学习数据。适用于毕业或离校前的个人数据归档，支持导出课程作业、提交记录、公告、讨论区、页面、文件和模块等。输出JSON格式文件，按学期和课程分类组织。可选生成HTML静态页面快照，便于离线浏览。
@@ -1550,7 +1616,7 @@
 ## K-Dense-AI/scientific-agent-skills
 
 > [!info]
-> ⭐ 59,662 · Python · 2026-12-05T23:46:28Z  
+> ⭐ 59,747 · Python · 2026-12-07T00:13:30Z  
 > [GitHub](https://github.com/K-Dense-AI/scientific-agent-skills) · [Website](https://arxiv.org/abs/2609.00065)  
 > `#AI智能体` `#科学研究` `#科研自动化` `#药物发现` `#agent-skills` `#ai-scientist` `#bioinformatics` `#chemoinformatics` `#claude` `#claude-skills` `#claudecode` `#clinical-research` `#computational-biology` `#data-analysis` `#drug-discovery` `#genomics` `#materials-science` `#metabolomics` `#proteomics` `#scientific-computing` `#scientific-visualization` 
 > 面向AI智能体的163个科研技能库，覆盖癌症基因组学、药物靶点结合、PK/PD建模、病原体监测及100+科学数据库检索。支持Cursor、Claude Code、Codex等多平台，已被175,000+科学家采用。遵循开放Agent Skills标准，实现科研工作流的智能化自动化。
@@ -1560,7 +1626,7 @@
 ## concord-net/FlClash
 
 > [!info]
-> ⭐ 67,610 · Dart · 2026-12-06T00:00:34Z  
+> ⭐ 67,796 · Dart · 2026-12-06T22:39:16Z  
 > [GitHub](https://github.com/concord-net/FlClash) · [Website](https://concord-net.github.io/FlClash/)  
 > `#代理工具` `#网络代理` `#跨平台` `#隐私保护` `#clash` `#clash-meta` `#flutter` `#hysteria` `#multi-platform` `#proxy` `#v2ray` `#vless` `#vpn` 
 > FlClash 是一款基于 ClashMeta (mihomo) 的跨平台代理客户端，支持 Android、Windows、macOS 和 Linux。提供规则路由、代理组管理、延迟测试、TUN 模式等核心功能，采用 Material You 设计语言，支持订阅导入、实时连接监控和 WebDAV 备份，完全开源免费。
@@ -1570,7 +1636,7 @@
 ## Panniantong/Agent-Reach
 
 > [!info]
-> ⭐ 117,403 · Python · 2026-12-06T00:01:56Z  
+> ⭐ 117,643 · Python · 2026-12-06T23:59:52Z  
 > [GitHub](https://github.com/Panniantong/Agent-Reach)  
 > `#AI智能体` `#网页爬虫` `#自动化工具` `#跨平台` `#agent-infrastructure` `#ai-agent` `#ai-search` `#automation` `#bilibili` `#claude-code` `#cli` `#cursor` `#free-api` `#llm-tools` `#mcp` `#python` `#reddit-scraper` `#twitter-scraper` `#web-scraper` `#xiaohongshu` `#youtube-transcript` 
 > Agent Reach 是一款开源的 AI Agent 互联网增强工具，通过单一 CLI 让 AI 直接读取 Twitter、Reddit、YouTube、GitHub、B站、小红书等平台内容，完全免费。它解决了 AI Agent 无法访问实时网络信息的核心痛点，自动处理各平台的访问限制与数据清洗，使 AI 真正具备「看见」互联网的能力。
@@ -1589,7 +1655,7 @@
 ## YTwsy/OpenSurge-for-Mac
 
 > [!info]
-> ⭐ 3,043 · Go · 2026-12-05T22:37:35Z  
+> ⭐ 3,046 · Go · 2026-12-06T15:54:49Z  
 > [GitHub](https://github.com/YTwsy/OpenSurge-for-Mac) · [Website](https://opensurge.pages.dev)  
 > `#全屋网关` `#网络代理` `#设备分流` `#透明代理` `#bypass-router` `#dhcp` `#dns` `#dnsmasq` `#gateway` `#harness-engineering` `#home-network` `#loop-engineering` `#macos` `#macos-app` `#mihomo` `#policy-routing` `#proxy` `#surge` `#transparent-proxy` `#tun` 
 > OpenSurge for Mac 将 Mac 转变为 Surge 风格的全屋透明代理网关，支持 mihomo TUN 透明代理、dnsmasq DHCP/DNS 接管和每设备独立策略分流。通过菜单栏 App 和 Web GUI 可视化监控设备流量与节点状态，采用 macOS pf 和 IPv4 forwarding 提供原生网关路径，同时设计了 AI Agent 友好的验证工作区。
@@ -1608,7 +1674,7 @@
 ## emilkowalski/skills
 
 > [!info]
-> ⭐ 63,014 · Markdown · 2026-12-05T23:50:36Z  
+> ⭐ 63,279 · Markdown · 2026-12-07T00:10:01Z  
 > [GitHub](https://github.com/emilkowalski/skills) · [Website](https://aiforui.dev/skills)  
 > `#AI智能体` `#UI设计` `#动画设计` `#设计最佳实践` `#agent-skills` `#animation` `#claude-code` `#codex` `#cursor` `#design-engineering` 
 > 专为设计工程师打造的技能库，基于作者在 Vercel 和 Linear 的实战经验。提供动画审查、改进建议、机会发现等工具，帮助 AI 代理避免常见设计陷阱（如错误的 ease 曲线、糟糕的阴影实现），弥补 AI 在「设计品味」上的短板，产出更优质的界面。
@@ -1618,7 +1684,7 @@
 ## t8y2/dbx
 
 > [!info]
-> ⭐ 32,486 · Rust · 2026-12-05T23:52:26Z  
+> ⭐ 32,529 · Rust · 2026-12-06T23:58:13Z  
 > [GitHub](https://github.com/t8y2/dbx) · [Website](https://dbxio.com)  
 > `#AI助手` `#数据库管理` `#跨平台` `#轻量级工具` `#ai` `#cli` `#clickhouse` `#database` `#database-client` `#database-management` `#docker` `#gui` `#mcp` `#mongodb` `#mysql` `#postgresql` `#redis` `#rust` `#sql-server` `#sqlite` `#tauri` `#vue` 
 > 20MB 轻量级跨平台数据库客户端，支持60+数据库类型（MySQL、PostgreSQL、Redis、MongoDB等）。提供桌面端和Docker部署，内置AI助手实现智能查询优化和SQL生成。适合开发者快速管理多类型数据库，降低运维成本。
@@ -1628,7 +1694,7 @@
 ## langchain-ai/openwiki
 
 > [!info]
-> ⭐ 18,270 · TypeScript · 2026-12-05T14:59:12Z  
+> ⭐ 18,274 · TypeScript · 2026-12-07T00:03:28Z  
 > [GitHub](https://github.com/langchain-ai/openwiki)  
 > `#AI智能体` `#开发者工具` `#文档自动化` `#自动化工具` 
 > OpenWiki是由LangChain团队开发的CLI工具，专门为AI编程代理自动生成和维护代码库文档。支持多种主流LLM提供商，可交互式或批量生成文档，并自动更新AGENTS.md和CLAUDE.md文件。通过GitHub Action可实现每日自动PR更新文档，极大提升代理对项目的理解效率。
@@ -1688,7 +1754,7 @@
 ## Fission-AI/OpenSpec
 
 > [!info]
-> ⭐ 76,477 · TypeScript · 2026-12-05T23:55:25Z  
+> ⭐ 76,542 · TypeScript · 2026-12-06T23:53:48Z  
 > [GitHub](https://github.com/Fission-AI/OpenSpec) · [Website](https://openspec.dev/)  
 > `#AI开发工具` `#CLI工具` `#敏捷开发` `#规范驱动开发` `#ai` `#context-engineering` `#engineering` `#planning` `#prd` `#sdd` `#sdlc` `#spec` `#spec-driven-development` `#specification` 
 > OpenSpec是一款面向AI编码助手的规范驱动开发框架，通过/opsx:propose、/opsx:explore等自然语言命令实现从需求探索、规范编写到任务执行的全流程管理。强调流体迭代而非瀑布式流程，简单灵活，适用于棕地与绿地项目，可从个人项目扩展至企业级开发。
@@ -1698,7 +1764,7 @@
 ## Yu9191/wloc
 
 > [!info]
-> ⭐ 11,007 · JavaScript · 2026-12-05T13:28:32Z  
+> ⭐ 11,003 · JavaScript · 2026-12-06T18:47:05Z  
 > [GitHub](https://github.com/Yu9191/wloc) · [Website](https://wloc-pages.pages.dev/)  
 > `#iOS虚拟定位` `#代理工具模块` `#坐标转换` `#网络定位修改` 
 > Apple网络定位修改工具，通过拦截并修改gs-loc.apple.com的WLOC响应实现iOS虚拟定位。兼容Surge/Quantumult X/Loon/Stash等主流代理工具，支持快捷指令一键设置/清除定位，自动处理GCJ-02与WGS84坐标转换，适用于应用签到、地区限制绕过等场景。
@@ -1708,7 +1774,7 @@
 ## colbymchenry/codegraph
 
 > [!info]
-> ⭐ 79,603 · TypeScript · 2026-12-05T23:41:59Z  
+> ⭐ 79,676 · TypeScript · 2026-12-06T23:39:28Z  
 > [GitHub](https://github.com/colbymchenry/codegraph) · [Website](https://colbymchenry.github.io/codegraph/)  
 > `#AI智能体` `#代码知识图谱` `#编程效率提升` 
 > CodeGraph 为 Claude Code、Cursor、Codex 等 AI 编程助手提供预索引代码知识图谱，通过符号关系和调用图替代文件扫描，将工具调用减少约 62%，Token 消耗降低约 25%，100% 本地运行。
@@ -1718,7 +1784,7 @@
 ## DeusData/codebase-memory-mcp
 
 > [!info]
-> ⭐ 49,656 · C · 2026-12-05T23:57:37Z  
+> ⭐ 49,706 · C · 2026-12-06T23:59:18Z  
 > [GitHub](https://github.com/DeusData/codebase-memory-mcp) · [Website](https://deusdata.github.io/codebase-memory-mcp/)  
 > `#AI智能体` `#代码分析` `#极速索引` `#知识图谱` `#aider` `#ast` `#claude-code` `#code-analysis` `#code-intelligence` `#codex` `#cursor` `#cypher` `#developer-tools` `#gemini-cli` `#graph-visualization` `#kilocode` `#knowledge-graph` `#mcp` `#mcp-server` `#model-context-protocol` `#opencode` `#sqlite` `#tree-sitter` `#windsurf` 
 > 为AI编码代理打造的高性能代码智能引擎，将代码库索引为持久知识图谱。平均代码库毫秒级索引，Linux内核(28M LOC)仅需3分钟。支持158种语言和Hybrid LSP语义解析，查询响应低于1毫秒，token消耗减少99%。单静态二进制、零依赖，兼容11个编码代理。
@@ -1758,7 +1824,7 @@
 ## simplex-chat/simplex-chat
 
 > [!info]
-> ⭐ 19,845 · Haskell · 2026-12-05T20:07:41Z  
+> ⭐ 19,848 · Haskell · 2026-12-06T23:29:12Z  
 > [GitHub](https://github.com/simplex-chat/simplex-chat) · [Website](https://simplex.chat)  
 > `#元数据保护` `#端到端加密` `#跨平台` `#隐私通讯` `#chat` `#double-ratchet` `#e2ee` `#encryption` `#haskell` `#messaging` `#privacy` `#protocol` `#security` 
 > SimpleX 是首个完全摒弃用户标识符的私密通讯平台，采用双棘轮端到端加密与额外加密层保护消息与元数据。提供 iOS、Android 及终端跨平台应用，已通过 Trail of Bits 安全审计，被 Privacy Guides、Whonix 等权威隐私网站推荐。
@@ -1768,7 +1834,7 @@
 ## ThisSeanZhang/landscape
 
 > [!info]
-> ⭐ 1,612 · Rust · 2026-12-05T10:17:37Z  
+> ⭐ 1,613 · Rust · 2026-12-06T20:57:55Z  
 > [GitHub](https://github.com/ThisSeanZhang/landscape) · [Website](https://landscape.whileaway.dev)  
 > `#Linux` `#eBPF` `#流量控制` `#网络路由` `#dns-server` `#ebpf` `#ebpf-rust` `#ebpf-tc` `#landscape-router` `#linux` `#network-programming` `#networking-tools` `#router` `#rust` `#tproxy` 
 > Landscape是基于Rust和eBPF技术构建的Linux路由器平台，实现零侵入式流量引导与精细化策略控制。支持基于SIP-CIDR、MAC的源匹配和DIP、域名、Geo规则的 destination匹配，提供每流DNS配置缓存、NAT4级别严格控制及Docker容器流量重定向。单目录部署，跨发行版运行，适合家庭及企业网络场景。
@@ -1778,7 +1844,7 @@
 ## Lakr233/AssppWeb
 
 > [!info]
-> ⭐ 4,146 · TypeScript · 2026-12-05T15:28:24Z  
+> ⭐ 4,147 · TypeScript · 2026-12-06T17:23:27Z  
 > [GitHub](https://github.com/Lakr233/AssppWeb)  
 > `#WebAssembly` `#iOS应用侧载` `#自动化工具` `#零信任架构` 
 > AssppWeb 是一个零信任架构的 Web 工具，允许用户在不通过 App Store 的情况下获取和安装 iOS 应用。通过 WebAssembly 在浏览器端直接与 Apple API 通信，服务器仅作为盲 TCP 中继，不接触用户凭证。支持 Cloudflare Workers 和 Docker 部署，强调安全风险需用户自担。
@@ -1807,7 +1873,7 @@
 ## mattpocock/skills
 
 > [!info]
-> ⭐ 340,463 · Shell · 2026-12-06T00:06:40Z  
+> ⭐ 341,239 · Shell · 2026-12-07T00:09:14Z  
 > [GitHub](https://github.com/mattpocock/skills) · [Website](https://aihero.dev/skills)  
 > `#AI智能体` `#提示工程` `#自动化工具` `#软件开发` 
 > 面向真实工程师的AI编码智能体技能库，解决Claude Code、Codex等工具的常见失败模式。提供对齐调试、共享语言文档等实用技能，通过skills.sh 30秒快速安装。强调小而精、可组合的工程化方法，避免"感觉编程"，基于数十年工程经验设计。
@@ -1817,7 +1883,7 @@
 ## OthmanAdi/planning-with-files
 
 > [!info]
-> ⭐ 28,372 · Shell · 2026-12-05T23:49:38Z  
+> ⭐ 28,400 · Shell · 2026-12-06T23:48:26Z  
 > [GitHub](https://github.com/OthmanAdi/planning-with-files) · [Website](https://planningwithfiles.tech/)  
 > `#AI智能体` `#多代理协作` `#文件持久化` `#自动化工具` `#agent-skills` `#autonomous-agents` `#claude` `#claude-code` `#claude-code-skills` `#claude-skills` `#codex` `#coding-agent` `#context-engineering` `#context-rot` `#cursor` `#github-copilot` `#hermes-plugin` `#hermes-skill` `#llm-agents` `#long-running-agents` `#manus` `#multi-agent-systems` `#planning` `#session-recovery` 
 > 为 AI 编码代理提供持久化文件规划能力，通过磁盘维护任务计划、发现和进度文件，确保代理在上下文丢失、/clear 或崩溃后仍能恢复工作。新增完成门控机制强制代理等待计划真正完成，通过 SKILL.md 标准支持 60+ 代理集成。
@@ -1827,7 +1893,7 @@
 ## oraios/serena
 
 > [!info]
-> ⭐ 31,991 · Python · 2026-12-05T19:45:54Z  
+> ⭐ 32,011 · Python · 2026-12-06T23:58:03Z  
 > [GitHub](https://github.com/oraios/serena) · [Website](https://oraios.github.io/serena)  
 > `#AI智能体` `#MCP协议` `#代码重构` `#语义分析` `#agent` `#ai` `#ai-coding` `#claude` `#claude-code` `#codex` `#ide` `#jetbrains` `#language-server` `#mcp-server` `#programming` `#vibe-coding` 
 > Serena 是一个面向 AI 编程智能体的 MCP 工具包，提供语义级代码检索、编辑、重构和调试能力。通过符号级抽象而非行号等底层概念实现高效可靠的操作，特别适用于大型复杂代码库。可通过 MCP 协议与任意 LLM 客户端集成，让 AI 智能体获得 IDE 级别的代码理解能力。
@@ -1847,7 +1913,7 @@
 ## Doubiiu/ToonCrafter
 
 > [!info]
-> ⭐ 6,076 · Python · 2026-12-05T12:23:22Z  
+> ⭐ 6,077 · Python · 2026-12-06T01:07:01Z  
 > [GitHub](https://github.com/Doubiiu/ToonCrafter) · [Website](https://doubiiu.github.io/projects/ToonCrafter/)  
 > `#AI视频生成` `#卡通动画` `#图像插值` `#扩散模型` 
 > ToonCrafter是一个基于预训练图像到视频扩散先验的生成式卡通插值框架，能够在两张卡通图像之间生成平滑过渡的动画序列。该研究发表于SIGGRAPH Asia 2024期刊track，支持稀疏草图引导控制，可应用于卡通动画创作与中间帧生成。
@@ -1857,7 +1923,7 @@
 ## zarazhangrui/frontend-slides
 
 > [!info]
-> ⭐ 33,852 · JavaScript · 2026-12-05T23:00:05Z  
+> ⭐ 33,928 · JavaScript · 2026-12-06T23:41:00Z  
 > [GitHub](https://github.com/zarazhangrui/frontend-slides)  
 > `#AI辅助工具` `#可视化设计` `#演示文稿` `#网页开发` `#ai-slides` `#anthropic` `#claude` `#claude-code` `#claude-skill` `#generative-ui` `#html` `#presentation` `#slides` `#vibe-coding` 
 > Frontend Slides 是一款基于 Claude Code 的网页演示文稿创建工具，支持从零创建或转换 PPT 文件。它采用"先展示后选择"的可视化流程，让非设计师也能生成精美的 HTML 演示。核心亮点包括零依赖（单文件内联）、多种精选防 AI 俗套风格、PPT 内容自动提取重建，以及生产级可访问性和响应式设计。
@@ -1867,7 +1933,7 @@
 ## Samueli924/chaoxing
 
 > [!info]
-> ⭐ 3,978 · Python · 2026-12-05T15:26:21Z  
+> ⭐ 3,985 · Python · 2026-12-06T21:33:43Z  
 > [GitHub](https://github.com/Samueli924/chaoxing)  
 > `#Python` `#在线教育自动化` `#学习平台辅助` `#自动化工具` 
 > 超星学习通自动化完成任务点工具，支持视频自动播放、章节检测答题、题库搜索答案等核心功能。提供源码运行、打包exe、Docker三种部署方式，可通过配置文件或命令行灵活定制任务行为。旨在开源消灭付费刷课平台，支持良性发展。
@@ -1877,7 +1943,7 @@
 ## Imbad0202/academic-research-skills-codex
 
 > [!info]
-> ⭐ 15,489 · Python · 2026-12-06T00:00:42Z  
+> ⭐ 15,531 · Python · 2026-12-06T23:42:18Z  
 > [GitHub](https://github.com/Imbad0202/academic-research-skills-codex) · [Website](https://github.com/Imbad0202/academic-research-skills)  
 > `#AI智能体` `#人机协作` `#学术研究` `#工作流自动化` `#academic-pipeline` `#academic-research` `#academic-writing` `#ai-research` `#codex` `#literature-review` `#openai-codex` `#peer-review` `#prompt-engineering` `#research-assistant` 
 > 面向Codex的学术研究技能套件，整合深度研究、学术论文写作、论文评审、实验代理等模块。采用人机协作模式，支持多智能体协同工作，提供格式配置、版本差异对比等高级功能。
@@ -1887,7 +1953,7 @@
 ## OpenMontageInc/OpenMontage
 
 > [!info]
-> ⭐ 85,734 · Python · 2026-12-05T23:43:25Z  
+> ⭐ 85,927 · Python · 2026-12-06T23:44:26Z  
 > [GitHub](https://github.com/OpenMontageInc/OpenMontage) · [Website](https://www.openmontage.video/)  
 > `#AI视频制作` `#开源框架` `#智能体系统` `#自动化工具` `#agent` `#agentic-ai` `#ai` `#claude` `#copilot` `#cursor` `#elevenlabs` `#ffmpeg` `#flux` `#image-generation` `#open-source` `#openai` `#python` `#remotion` `#stable-diffusion` `#text-to-speech` `#text-to-video` `#video-generation` `#video-production` 
 > 首个开源代理型视频制作系统，将AI编码助手升级为完整视频工作室。集成12条生产管道、100+工具和700+技能文件，支持从素材检索、脚本生成到视频合成的全流程自动化。区别于传统静态图像动画化方案，可从免费素材库获取真实视频片段并渲染成品。
@@ -1897,7 +1963,7 @@
 ## palmier-io/palmier-pro
 
 > [!info]
-> ⭐ 14,831 · Swift · 2026-12-05T20:12:28Z  
+> ⭐ 14,835 · Swift · 2026-12-06T19:43:17Z  
 > [GitHub](https://github.com/palmier-io/palmier-pro) · [Website](https://palmier.io)  
 > `#AI智能体` `#AI视频创作` `#Swift开发` `#视频编辑器` `#ai-video` `#claude` `#macos` `#mcp` `#seedance2` `#swift` `#video-editor` 
 > Palmier Pro是一款专为AI时代打造的macOS原生视频编辑器，采用Swift开发。支持在时间线中直接调用Seedance、Kling等顶级AI模型生成视频和图像。内置MCP服务器，可与Claude、Codex、Cursor等AI Agent协同工作，实现人机合作的全新视频创作流程。编辑器核心功能开源，生成式AI功能需订阅。
@@ -1917,7 +1983,7 @@
 ## DietrichGebert/ponytail
 
 > [!info]
-> ⭐ 205,414 · JavaScript · 2026-12-06T00:03:03Z  
+> ⭐ 205,947 · JavaScript · 2026-12-07T00:13:16Z  
 > [GitHub](https://github.com/DietrichGebert/ponytail) · [Website](https://ponytail.dev)  
 > `#AI智能体` `#代码最小化` `#成本优化` `#提示工程` `#agent-skills` `#ai-agents` `#claude` `#claude-code` `#claude-code-plugin` `#cursor-rules` `#developer-tools` `#llm` `#prompt-engineering` `#yagni` 
 > Ponytail 是一款 AI Agent 优化技能，通过引导大模型像资深「懒人开发者」一样思考，实现代码最小化。基准测试显示，使用后代码行数减少54%（最高94%），Token消耗降低22%，成本节省20%，执行速度提升27%，同时保持100%安全。适用于 Claude Code 等 AI 编程助手，减少过度工程化。
@@ -1927,7 +1993,7 @@
 ## getagentseal/codeburn
 
 > [!info]
-> ⭐ 12,013 · TypeScript · 2026-12-05T20:48:16Z  
+> ⭐ 12,019 · TypeScript · 2026-12-06T23:58:13Z  
 > [GitHub](https://github.com/getagentseal/codeburn) · [Website](https://codeburn.app/)  
 > `#AI成本分析` `#开发者工具` `#数据可视化` `#跨平台` `#ai-coding` `#claude-code` `#cli` `#codex` `#cost-tracking` `#cursor-ide` `#developer-tools` `#menubar` `#observability` `#terminal-ui` `#token-usage` `#web-dashboard` 
 > CodeBurn是一款AI编码工具的token使用追踪与成本可视化TUI仪表板，支持25种工具。它直接从磁盘读取会话数据，无需代理或API密钥，按任务类型、模型、项目等维度分解成本，提供优化建议和对比功能，帮助开发者精准掌控AI编码预算。
@@ -1947,7 +2013,7 @@
 ## hkdb/aerion
 
 > [!info]
-> ⭐ 1,079 · Go · 2026-12-05T20:16:08Z  
+> ⭐ 1,081 · Go · 2026-12-06T15:42:55Z  
 > [GitHub](https://github.com/hkdb/aerion) · [Website](https://aerion.3df.io)  
 > `#开源软件` `#跨平台` `#轻量级应用` `#邮件客户端` `#calendar` `#contacts` `#cross-platform` `#desktop-app` `#desktop-application` `#desktop-apps` `#e-mail` `#gui` `#imap-client` `#imaps-inbox` `#keyboard-warriors` `#linux-desktop` `#mail` `#mail-client` `#opinionated` `#smtp-client` `#wails-app` 
 > Aerion 是一款开源轻量级邮件客户端，采用 Wails + Svelte 构建，专注于资源高效与现代化体验。支持 Linux、macOS、Windows 跨平台运行，提供统一收件箱、多账户管理、对话线程、vim 风格快捷键及 PGP/S/MIME 加密。已通过 Google 验证和 CASA Tier 2 安全认证，是追求轻量化与安全性的理想邮件解决方案。
@@ -1967,7 +2033,7 @@
 ## EEliberto/Pastel-macOS
 
 > [!info]
-> ⭐ 2,060 · Go · 2026-12-05T15:14:29Z  
+> ⭐ 2,060 · Go · 2026-12-06T14:46:11Z  
 > [GitHub](https://github.com/EEliberto/Pastel-macOS)  
 > `#SwiftUI` `#iOS开发工具` `#历史版本下载` `#桌面应用` 
 > Pastel 是一款 macOS 原生 IPA 历史版本下载工具，支持搜索多地区 App Store、查询应用历史版本并下载 IPA 文件。通过 iCloud 钥匙串安全存储 Apple 账户，配合 AirDrop 可快速将旧版应用传输至 iPhone/iPad。完全支持 HTTP/HTTPS/SOCKS5 代理，采用 SwiftUI 构建，适配 macOS 26 Liquid Glass，真实 Mac 环境运行。
@@ -1977,7 +2043,7 @@
 ## SkyBlue997/enableMacosAI
 
 > [!info]
-> ⭐ 2,417 · Shell · 2026-12-04T22:03:33Z  
+> ⭐ 2,419 · Shell · 2026-12-06T14:07:13Z  
 > [GitHub](https://github.com/SkyBlue997/enableMacosAI)  
 > `#AppleIntelligence` `#macOS定制` `#内核扩展` `#系统破解` `#apple-intelligence` 
 > 一款针对国行 Mac 的内核扩展工具，通过 IORegistry 修改设备区域码（CH/A→LL/A），绕过 MobileGestalt 区域限制，在 macOS 27 的 Apple Silicon 设备上启用完整 Apple Intelligence（端侧模型+Private Cloud Compute 云端）。提供一键安装脚本，自动处理 SIP、kext 加载与开机自启配置。
@@ -2007,7 +2073,7 @@
 ## Leonxlnx/taste-skill
 
 > [!info]
-> ⭐ 125,979 · JavaScript · 2026-12-06T00:04:40Z  
+> ⭐ 126,411 · JavaScript · 2026-12-07T00:11:16Z  
 > [GitHub](https://github.com/Leonxlnx/taste-skill) · [Website](https://tasteskill.dev)  
 > `#AI智能体` `#Agent Skills` `#前端开发` `#设计品质提升` `#agent-skills` `#ai-agents` `#anti-slop` `#claude-code` `#codex` `#cursor` `#design-system` `#frontend` `#landing-page` `#ui-design` `#web-design` 
 > Taste-Skill 是一个面向 AI 编程代理的抗「敷衍」前端框架，通过可移植的 Agent Skills 提升 AI 生成界面的设计品质。专注于布局、字体排版、动效和间距的精细化调优，避免千篇一律的模板化输出。配套图像生成技能用于制作参考设计稿，可配合 Codex、Cursor、Claude Code 等主流 AI 编码工具使用。
@@ -2047,7 +2113,7 @@
 ## hugeBlack/GetMoreRam
 
 > [!info]
-> ⭐ 541 · Swift · 2026-12-05T06:11:38Z  
+> ⭐ 548 · Swift · 2026-12-06T17:19:00Z  
 > [GitHub](https://github.com/hugeBlack/GetMoreRam)  
 > `#AltSign/StosSign` `#iOS侧载工具` `#内存优化` `#越狱工具` 
 > GetMoreRam是一款StosSign包装工具，专为iOS侧载应用设计，可绕过Xcode直接启用"增加内存限制"功能。通过AltStore/StosSign签名后，用户可为一键为指定应用提升内存上限，有效解决侧载应用内存不足导致的闪退问题。
@@ -2067,7 +2133,7 @@
 ## chenyme/grok2api
 
 > [!info]
-> ⭐ 7,930 · Go · 2026-12-05T15:14:20Z  
+> ⭐ 7,931 · Go · 2026-12-06T22:04:57Z  
 > [GitHub](https://github.com/chenyme/grok2api)  
 > `#AI大模型` `#API网关` `#FastAPI` `#多模态生成` `#grok` `#grok-build` `#grok-console` `#grok-imagine` `#grok-video` `#grok-web` 
 > Grok2API是基于FastAPI构建的Grok网关，将Grok多模态能力转换为OpenAI兼容API。项目支持完整的OpenAI和Anthropic接口规范，涵盖聊天、文生图、图像编辑、文生视频等功能。提供多账号池管理、本地缓存机制及Admin后台、Web Chat等Web管理界面，开发者可无缝迁移现有OpenAI SDK应用。
@@ -2077,7 +2143,7 @@
 ## Graphify-Labs/graphify
 
 > [!info]
-> ⭐ 157,431 · Python · 2026-12-05T23:56:21Z  
+> ⭐ 157,810 · Python · 2026-12-07T00:07:27Z  
 > [GitHub](https://github.com/Graphify-Labs/graphify) · [Website](graphify.com)  
 > `#AI编程助手` `#代码智能` `#开发者工具` `#知识图谱` `#ai-agents` `#antigravity` `#ast` `#claude-code` `#code-analysis` `#code-search` `#codex` `#cursor` `#developer-tools` `#gemini` `#graphify` `#graphrag` `#knowledge-graph` `#leiden` `#llm` `#mcp` `#openclaw` `#rag` `#skills` `#tree-sitter` 
 > Graphify 将代码仓库（代码文件、SQL表结构、R脚本、Shell脚本、文档、图片、视频）转化为可查询的知识图谱。作为AI编程助手的技能插件，支持Claude Code、Codex、Cursor、Gemini CLI等主流工具。通过自然语言查询替代传统grep搜索，快速定位代码逻辑、数据库关系和基础设施配置。Y Combinator S26孵化项目。
@@ -2087,11 +2153,11 @@
 ## Rain-kl/OpenFlare
 
 > [!info]
-> ⭐ 310 · Go · 2026-12-05T14:52:20Z  
+> ⭐ 310 · Go · 2026-12-06T12:26:56Z  
 > [GitHub](https://github.com/Rain-kl/OpenFlare) · [Website](https://openflare.cc)  
 > `#CDN编排` `#WAF防护` `#内网穿透` `#反向代理` `#边缘安全` `#cdn` `#edge-computing` `#network` `#reverse-proxy` `#security` `#tunnel` `#turnstile` `#waf` 
 > OpenFlare 是开源 CDN 编排与边缘安全平台，支持反向代理集中配置管理、内网穿透（Tunnels）、动态 WAF 防护及 PoW 防 CC 挑战。通过 OpenResty 节点集群实现流量调度，集成 ACME 证书自动化、GeoIP 地域防护、Uptime Kuma 监控同步与 SSO 单点登录，提供统一的可观测性面板。
-> <sub>Distributed Reverse Proxy, Edge Security Gateway, and SmartDNS</sub>
+> <sub>Lightweight, Secure, High-Performance. Build Your Own Self-Hosted CDN.</sub>
 
 ---
 ## imcuttle/flipbook-app
@@ -2117,7 +2183,7 @@
 ## Pumpkin-MC/Pumpkin
 
 > [!info]
-> ⭐ 13,199 · Rust · 2026-12-06T00:05:51Z  
+> ⭐ 13,209 · Rust · 2026-12-06T22:39:36Z  
 > [GitHub](https://github.com/Pumpkin-MC/Pumpkin) · [Website](https://pumpkinmc.org/)  
 > `#Minecraft` `#Rust语言` `#插件系统` `#游戏服务器` `#高性能` `#docker` `#game-server` `#gamedev` `#minecraft` `#minecraft-bedrock-edition` `#minecraft-protocol` `#minecraft-server` `#networking` `#rust` `#server` 
 > Pumpkin是一个完全使用Rust编写的Minecraft服务器实现，专注于高性能与低内存占用。通过多线程架构优化，支持Java和Bedrock双版本，兼容Bungeecord/Velocity代理协议。提供红石系统、实体AI、插件API等完整功能，适合需要高效可定制服务器解决方案的用户。
@@ -2136,7 +2202,7 @@
 ## quoid/userscripts
 
 > [!info]
-> ⭐ 4,982 · Swift · 2026-12-05T21:54:26Z  
+> ⭐ 4,983 · Swift · 2026-12-06T22:07:49Z  
 > [GitHub](https://github.com/quoid/userscripts) · [Website](https://quoid.github.io/userscripts/)  
 > `#Safari 扩展` `#浏览器插件` `#自动化工具` `#跨平台` `#safari` `#safari-app-extension` `#safari-extension` `#swift` `#userscript` `#userscript-editor` `#web-extension` 
 > 一款专为 Safari 设计的开源用户脚本管理器，支持 iOS/iPadOS 和 macOS 双平台。采用 WebExtension API 实现，允许用户在 Safari 中加载运行 .user.js 脚本以定制网页功能。macOS 版本内置脚本编辑器，iOS 版本支持第三方编辑器。提供 App Store 安装，并支持通过 iCloud 同步脚本。
@@ -2146,7 +2212,7 @@
 ## headroomlabs-ai/headroom
 
 > [!info]
-> ⭐ 81,557 · Python · 2026-12-05T23:31:52Z  
+> ⭐ 81,640 · Python · 2026-12-07T00:04:39Z  
 > [GitHub](https://github.com/headroomlabs-ai/headroom) · [Website](https://docs.headroomlabs.ai/docs)  
 > `#AI智能体` `#Token优化` `#上下文压缩` `#本地优先` `#agent` `#ai` `#anthropic` `#claude-code` `#compression` `#context-engineering` `#context-window` `#cursor` `#fastapi` `#langchain` `#llm` `#mcp` `#openai` `#prompt-engineering` `#proxy` `#python` `#rag` `#token-optimization` `#tokens` `#typescript` 
 > Headroom是AI智能体上下文压缩层，通过6种算法将工具输出、日志、文件、RAG块等压缩60-95%，同时保持答案质量不变。支持Python/TypeScript库、代理模式、MCP服务器和主流AI编码工具包装器，具备可逆压缩（CCR）和跨智能体记忆功能，兼容Claude Code、Cursor、Codex等主流框架。
@@ -2166,7 +2232,7 @@
 ## GordenSun/GordenPPTSkill
 
 > [!info]
-> ⭐ 4,298 · Python · 2026-12-06T00:00:42Z  
+> ⭐ 4,314 · Python · 2026-12-06T23:34:37Z  
 > [GitHub](https://github.com/GordenSun/GordenPPTSkill)  
 > `#AI智能体` `#python-pptx` `#办公自动化` `#演示文稿` 
 > 基于python-pptx的AI友好PPT构建工具，提供17套精心设计的中文PPTX模板，支持非破坏性文本编辑。用户选择模板后编写edits.json配置文件即可生成保持原布局的.pptx文件。兼容DeepSeek、Claude、GPT等主流AI模型，支持LibreOffice渲染预览。适用于国企、互联网大厂等商务场景，仅供个人研究与学习使用。
@@ -2186,7 +2252,7 @@
 ## Lessica/TrollFools
 
 > [!info]
-> ⭐ 3,707 · Swift · 2026-12-05T15:41:38Z  
+> ⭐ 3,709 · Swift · 2026-12-06T13:12:55Z  
 > [GitHub](https://github.com/Lessica/TrollFools) · [Website](https://havoc.app/package/trollfools)  
 > `#SwiftUI开发` `#TrollStore工具` `#iOS越狱` `#动态库注入` `#dylib` `#dylib-injection` `#jailbreak` `#sideload` `#sideloading` `#sideloading-ipas` `#swiftui` `#trollstore` `#tweak` 
 > TrollFools是一款基于insert_dylib和ChOma的iOS tweak注入工具，采用SwiftUI开发，支持在原地对系统应用、App Store应用进行动态库注入。支持iOS 14.0-17.0版本的TrollStore环境，适用于越狱开发和应用篡改场景。
@@ -2216,7 +2282,7 @@
 ## fishjar/kiss-translator
 
 > [!info]
-> ⭐ 13,656 · JavaScript · 2026-12-06T00:04:39Z  
+> ⭐ 13,676 · JavaScript · 2026-12-06T23:11:09Z  
 > [GitHub](https://github.com/fishjar/kiss-translator) · [Website](https://kiss-translator.rayjar.com/)  
 > `#AI翻译服务` `#双语对照` `#浏览器插件` `#网页翻译` `#extension` `#translate` `#translation` `#translator` `#userscript` `#userscripts` 
 > 简约开源的双语对照翻译浏览器扩展与油猴脚本，支持网页翻译、划词翻译、输入框翻译、悬停翻译及YouTube字幕双语显示。集成OpenAI/Gemini/Claude/Deepl等20+翻译服务，支持流式输出、AI术语词典与自定义接口，跨Chrome/Firefox/Safari等多平台使用。
@@ -2226,7 +2292,7 @@
 ## FluentRead/FluentRead
 
 > [!info]
-> ⭐ 11,318 · TypeScript · 2026-12-05T13:19:46Z  
+> ⭐ 11,331 · TypeScript · 2026-12-06T15:50:30Z  
 > [GitHub](https://github.com/FluentRead/FluentRead) · [Website](https://read.thinkstu.com/)  
 > `#AI大模型` `#本地优先` `#浏览器插件` `#翻译工具` 
 > FluentRead 是一款开源浏览器翻译插件，支持网页双语对照阅读、全页/划词即时翻译及图片 OCR 功能。内置免费翻译兜底链，同时兼容 Microsoft/Google/DeepL 等传统引擎及 OpenAI/DeepSeek/Claude 等 AI 大模型接口，支持自定义 API、模型和提示词。采用 WXT + Manifest V3 构建本地优先架构，配置数据仅存储于浏览器本地。
@@ -2236,7 +2302,7 @@
 ## wiltodelta/remove-ai-watermarks
 
 > [!info]
-> ⭐ 6,655 · Python · 2026-12-05T20:41:03Z  
+> ⭐ 6,665 · Python · 2026-12-06T16:42:54Z  
 > [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [Website](https://raiw.cc)  
 > `#AI图像处理` `#扩散模型` `#水印去除` `#隐私保护` `#agent-skill` `#ai-watermark` `#audio-watermarking` `#c2pa` `#cli` `#comfyui` `#content-credentials` `#exif` `#gemini` `#gemini-watermark-remover` `#generative-ai` `#image-processing` `#metadata` `#nano-banana` `#provenance` `#stable-diffusion` `#synthid` `#veo` `#video-processing` `#watermark-removal` 
 > AI水印去除工具，支持去除Google Gemini的Nano Banana可见闪光标志和SynthID等不可见水印。采用Alpha反转和扩散模型技术，可快速清除EXIF、C2PA、XMP等AI元数据标签，防止Instagram等平台的AI识别。提供CLI和Python库两种接口，支持批量处理，单张图像处理仅需0.05秒，无需GPU。
@@ -2246,7 +2312,7 @@
 ## rohitg00/agentmemory
 
 > [!info]
-> ⭐ 30,777 · TypeScript · 2026-12-05T23:50:12Z  
+> ⭐ 30,794 · TypeScript · 2026-12-06T22:40:05Z  
 > [GitHub](https://github.com/rohitg00/agentmemory) · [Website](https://www.agent-memory.dev/docs)  
 > `#AI智能体` `#持久记忆` `#知识图谱` `#编码辅助` `#agentmemory` `#agents` `#ai` `#claude` `#claudecode` `#codex` `#copilot` `#cursor` `#dsh-plugin` `#genai` `#harness` `#hermes` `#memory` `#omp` `#openclaw` `#opencode` `#pi` 
 > 为AI编码代理提供持久记忆的TypeScript库，基于真实世界基准测试构建。支持Claude Code、Cursor等主流编码工具，通过知识图谱和混合搜索实现95.2%的检索准确率，同时减少92%的token消耗。无需外部数据库，集成53个MCP工具和12个自动钩子。
@@ -2256,7 +2322,7 @@
 ## Imbad0202/academic-research-skills
 
 > [!info]
-> ⭐ 59,733 · Python · 2026-12-06T00:00:39Z  
+> ⭐ 59,829 · Python · 2026-12-07T00:09:01Z  
 > [GitHub](https://github.com/Imbad0202/academic-research-skills) · [Website](https://buymeacoffee.com/crucify020v)  
 > `#AI大模型` `#写作辅助` `#学术研究` `#引用管理` `#academic-pipeline` `#academic-writing` `#ai-research` `#claude` `#claude-code` `#literature-review` `#peer-review` `#prompt-engineering` 
 > 基于Claude Code的学术研究技能套件，覆盖研究→写作→审稿→修订→定稿全流程。核心功能包括Socratic对话式论文规划、引用幻觉检测、三层引用锚点验证、风格校准及写作质量检查。强调人机协作理念，通过7模式完整性检查门防止AI自动化的常见失败模式。
@@ -2266,7 +2332,7 @@
 ## StikDebug/StikDebug
 
 > [!info]
-> ⭐ 3,410 · Swift · 2026-12-05T20:14:22Z  
+> ⭐ 3,428 · Swift · 2026-12-06T22:34:15Z  
 > [GitHub](https://github.com/StikDebug/StikDebug) · [Website](https://stikdebug.xyz/)  
 > `#JIT编译` `#iOS开发工具` `#侧载应用管理` `#移动端调试` `#debugger` `#idevice` `#ios` `#jit` `#just-in-time` `#location-simulation` `#location-simulator` `#stikdebug` `#stikjit` `#swiftui` 
 > StikDebug 是一款面向 iOS 17.4+ 的设备端调试工具，基于 idevice 库实现。核心功能包括：为侧载应用启用 JIT 编译、实时查看应用/系统日志、管理自动化脚本、模拟 GPS 定位、查看进程信息及设备元数据。无需电脑即可为 SideStore/AltStore 侧载应用开启 JIT，适用于 iOS 开发调试与性能分析场景。
@@ -2286,7 +2352,7 @@
 ## hardikpandya/stop-slop
 
 > [!info]
-> ⭐ 19,444 · N/A · 2026-12-05T22:44:22Z  
+> ⭐ 19,463 · N/A · 2026-12-06T23:58:11Z  
 > [GitHub](https://github.com/hardikpandya/stop-slop)  
 > `#AI写作优化` `#提示工程` `#文本润色` `#自动化工具` 
 > 一个用于消除AI写作痕迹的技能文件。通过词组黑名单、结构模板、句式规则三个维度识别AI写作特征，提供直接性、节奏感、信任度、真实感、密度五维评分体系（35/50分为修订阈值）。可集成至Claude Code、Projects或API调用，适用于AI文本润色与人工化改写。
@@ -2296,7 +2362,7 @@
 ## blader/humanizer
 
 > [!info]
-> ⭐ 77,362 · Python · 2026-12-06T00:03:20Z  
+> ⭐ 77,717 · Python · 2026-12-07T00:13:24Z  
 > [GitHub](https://github.com/blader/humanizer) · [Website](https://skills.sh/blader/humanizer)  
 > `#AI智能体` `#写作优化` `#提示工程` `#文本润色` `#agent-skills` `#ai-humanizer` `#ai-writing` `#chatgpt` `#claude` `#claude-code` `#codex` `#cursor` `#humanize-ai-text` `#humanizer` `#llm` `#prompt-engineering` `#writing-tools` 
 > 一款面向Claude Code和OpenCode的AI写作去痕工具，基于Wikipedia AI写作检测指南构建，可识别并消除29种常见AI写作模式（如显著性膨胀、AI词汇滥用、连词回避等），将机械化的AI文本转化为自然流畅的人类写作风格。支持个人语音校准功能，通过分析用户写作节奏和用词偏好定制输出，并采用二次重写审计机制彻底清除残留的AI痕迹。
@@ -2336,7 +2402,7 @@
 ## dexhunter/seedance2-skill
 
 > [!info]
-> ⭐ 4,641 · N/A · 2026-12-05T13:12:40Z  
+> ⭐ 4,647 · N/A · 2026-12-06T18:34:39Z  
 > [GitHub](https://github.com/dexhunter/seedance2-skill) · [Website](https://seedance2.help)  
 > `#AI智能体` `#AI视频生成` `#多模态AI` `#提示工程` `#prompt` `#seedance` `#seedance-2` `#video-prompt` 
 > Seedance 2.0 提示词编写技能库，为字节跳动即梦AI视频生成模型提供专业提示词模板。涵盖输入约束、@引用语法、镜头语言、提示结构模式，支持广告、剧情、MV、教育等内容创作场景，可与Claude Code、Cursor等AI智能体集成使用。
@@ -2346,7 +2412,7 @@
 ## dwzhu-pku/PaperBanana
 
 > [!info]
-> ⭐ 7,727 · Python · 2026-12-05T20:33:12Z  
+> ⭐ 7,731 · Python · 2026-12-06T20:45:09Z  
 > [GitHub](https://github.com/dwzhu-pku/PaperBanana) · [Website](https://dwzhu-pku.github.io/PaperBanana/)  
 > `#AI科研工具` `#图像生成` `#多智能体系统` `#学术图表生成` 
 > PaperBanana是一个参考驱动的多智能体框架，自动化生成学术论文级图表。通过Retriever、Planner、Stylist、Visualizer和Critic五个专业智能体协作，将科学内容转化为高质量出版图表。框架利用上下文学习和迭代优化机制，支持多种VLM和图像生成模型，适用于AI科研论文插图自动化制作。
@@ -2366,7 +2432,7 @@
 ## 89luca89/distrobox
 
 > [!info]
-> ⭐ 13,155 · Go · 2026-12-05T23:24:18Z  
+> ⭐ 13,158 · Go · 2026-12-06T17:43:58Z  
 > [GitHub](https://github.com/89luca89/distrobox) · [Website](https://distrobox.it/)  
 > `#容器化工具` `#开发环境隔离` `#跨平台` `#轻量级虚拟化` `#almalinux` `#alpine` `#archlinux` `#bash` `#centos` `#command-line` `#containers` `#debian` `#development` `#docker` `#fedora` `#linux` `#opensuse` `#podman` `#posix` `#posix-sh` `#rockylinux` `#suse` `#tools` `#ubuntu` 
 > Distrobox 是一款轻量级容器管理工具，允许用户在终端中运行任意 Linux 发行版。通过 Podman 或 Docker 实现容器化，支持与主机共享 HOME 目录、图形应用和音频，实现软件的前后向兼容。适用于开发环境隔离、跨发行版测试及多系统并存场景。
@@ -2376,7 +2442,7 @@
 ## meow-rs/meow-rs
 
 > [!info]
-> ⭐ 779 · Rust · 2026-12-04T02:04:17Z  
+> ⭐ 781 · Rust · 2026-12-06T05:12:36Z  
 > [GitHub](https://github.com/meow-rs/meow-rs) · [Website](https://meow-rs.github.io/meow-rs/)  
 > `#Rust语言` `#网络代理` `#规则引擎` `#隐私保护` 
 > meow-rs 是用 Rust 实现的高性能代理内核，兼容 mihomo/Clash Meta。支持 Shadowsocks、Trojan、VLESS、VMess、Hysteria2 等多种代理协议，集成 ECH 加密 Client Hello 和 uTLS 指纹伪造等隐私增强功能。提供基于域名、IP、GeoIP、ASN 等的规则引擎，支持负载均衡、自动测速等分组策略。
@@ -2386,7 +2452,7 @@
 ## RockinChaos/Shiru
 
 > [!info]
-> ⭐ 666 · JavaScript · 2026-12-05T17:55:04Z  
+> ⭐ 667 · JavaScript · 2026-12-06T02:37:07Z  
 > [GitHub](https://github.com/RockinChaos/Shiru) · [Website](https://shiru.app)  
 > `#动漫追踪` `#媒体库管理` `#本地播放` `#跨平台` 
 > Shiru 是一款跨平台动漫资源管理器，支持本地文件直接播放，无需转码即可获得原生性能体验。集成 AniList/MyAnimeList 实时追踪进度，支持字幕多格式（VTT/SSA/ASS），提供双语音偏好设置、离线访问及多用户配置。覆盖 Windows、macOS、Linux、Android 全平台。
@@ -2396,7 +2462,7 @@
 ## 666OS/ClashMac
 
 > [!info]
-> ⭐ 6,345 · N/A · 2026-12-05T23:33:17Z  
+> ⭐ 6,346 · N/A · 2026-12-06T03:01:42Z  
 > [GitHub](https://github.com/666OS/ClashMac) · [Website](https://clashmac.app)  
 > `#macOS原生应用` `#可视化工具` `#流量监控` `#网络代理` `#clash` `#clash-meta` `#macos` `#mihomo` `#network` `#proxy` `#swiftui` 
 > ClashMac 是一款专为 macOS 设计的原生代理客户端，采用 SwiftUI 构建，提供独特的航线地图可视化功能，将代理节点以航班飞行的方式呈现。支持系统代理和 TUN 双模式，具备实时流量统计、连接拓扑图、节点延迟测试等功能，菜单栏常驻运行，轻量高效。
@@ -2406,7 +2472,7 @@
 ## mihomo-party-org/clash-party
 
 > [!info]
-> ⭐ 27,467 · TypeScript · 2026-12-05T23:22:17Z  
+> ⭐ 27,474 · TypeScript · 2026-12-06T23:54:26Z  
 > [GitHub](https://github.com/mihomo-party-org/clash-party) · [Website](https://clashparty.org)  
 > `#AI智能体` `#Electron` `#桌面应用` `#网络代理` `#clash` `#clash-meta` `#electron` `#mihomo` 
 > 基于 Electron 开发的 Mihomo(Clash Meta) 图形化客户端，集成 AI 驱动的 Smart Core 智能规则覆写引擎，自动选择最优节点。提供一键 Tun 模式、多种主题、WebDAV 配置备份及 Sub-Store 订阅管理功能，开箱即用，适合追求高效网络代理配置的用户。
@@ -2426,7 +2492,7 @@
 ## xmoezzz/siglus_rs
 
 > [!info]
-> ⭐ 141 · Rust · 2026-12-03T19:14:55Z  
+> ⭐ 142 · Rust · 2026-12-06T14:59:34Z  
 > [GitHub](https://github.com/xmoezzz/siglus_rs)  
 > `#Rust开发` `#游戏引擎` `#跨平台` `#逆向工程` `#avg-game` `#avg32` `#engine` `#galgame` `#reallive-engine` `#reverse-engineering` `#siglusengine` `#visual-novel` `#visual-novel-engine` 
 > siglus_rs 是用 Rust 语言重写的 SiglusEngine 非官方实现，支持 Windows、Linux、macOS、iOS、Android 及 WebAssembly 多平台运行。项目包含资源解密机制，可运行受保护的游戏资源，适用于游戏引擎研究与跨平台移植学习。
@@ -2436,7 +2502,7 @@
 ## Lakr233/Asspp
 
 > [!info]
-> ⭐ 6,141 · Swift · 2026-12-05T15:28:24Z  
+> ⭐ 6,142 · Swift · 2026-12-06T21:05:28Z  
 > [GitHub](https://github.com/Lakr233/Asspp)  
 > `#Apple API集成` `#IPA下载工具` `#iOS应用管理` `#跨平台` 
 > Asspp是一款跨平台原生工具，支持iOS和macOS，可同时管理多个Apple ID实现多地区App Store浏览切换。内置IPA下载功能，可直接从Apple服务器获取签名包并备份，同时支持历史版本下载，无需登出设备即可管理应用库。
@@ -2446,7 +2512,7 @@
 ## Alishahryar1/free-claude-code
 
 > [!info]
-> ⭐ 77,253 · Python · 2026-12-06T00:05:19Z  
+> ⭐ 77,793 · Python · 2026-12-07T00:06:21Z  
 > [GitHub](https://github.com/Alishahryar1/free-claude-code)  
 > `#AI大模型` `#代理服务` `#开发者工具` `#跨平台` 
 > Free Claude Code 是一个本地代理工具，将 Claude Code 的 API 流量路由到 NVIDIA NIM、Kimi、OpenRouter 等后端，实现免费使用。支持 CLI、VS Code、JetBrains 等多客户端，内置 Discord/Telegram 机器人、语音转录和管理 UI，可按模型智能路由流量至不同提供商。
@@ -2456,7 +2522,7 @@
 ## alchaincyf/huashu-design
 
 > [!info]
-> ⭐ 31,700 · HTML · 2026-12-05T23:09:23Z  
+> ⭐ 31,745 · HTML · 2026-12-06T23:52:45Z  
 > [GitHub](https://github.com/alchaincyf/huashu-design) · [Website](https://www.huasheng.ai/skills/huashu-design/)  
 > `#AI智能体` `#动画制作` `#原型设计` `#自动化工具` `#agent-skills` `#ai-design` `#animation` `#claude-code` `#claude-code-skills` `#claude-skills` `#codex` `#cursor` `#deepseek-harness` `#design` `#dsh-plugin` `#html` `#huashu-skills` `#infographic` `#pptx` `#presentation` `#prototype` `#skills` `#slides` `#ui-design` 
 > Huashu Design 是一款 HTML 原生的 AI 设计 skill，兼容 Claude Code、Cursor 等多款 AI 代理。3-30 分钟内即可交付高保真 App 原型、可编辑 PPT、MP4 动画或印刷级信息图。内置 20 种设计哲学与 5 维评审机制，确保输出质量。无需 Figma 或 After Effects，一句话指令即可生成专业级设计作品。
@@ -2466,7 +2532,7 @@
 ## JCodesMore/ai-website-cloner-template
 
 > [!info]
-> ⭐ 40,702 · TypeScript · 2026-12-06T00:00:40Z  
+> ⭐ 40,785 · TypeScript · 2026-12-07T00:03:28Z  
 > [GitHub](https://github.com/JCodesMore/ai-website-cloner-template) · [Website](https://dsc.gg/jcodesmore)  
 > `#AI智能体` `#前端开发` `#网站克隆` `#逆向工程` `#ai` `#ai-agents` `#ai-tools` `#automation` `#boilerplate` `#claude` `#claude-code` `#clone` `#developer-tools` `#nextjs` `#react` `#reverse-engineering` `#shadcn-ui` `#skills` `#tailwindcss` `#template` `#typescript` `#web-scraping` `#website-clone` 
 > 基于AI编码代理的网站克隆工具模板，通过一条命令即可将任意网站逆向工程为干净的Next.js代码库。工具自动完成截图分析、设计令牌提取、资产下载、组件规范编写和并行构建等全流程，支持Claude Code、Cursor等主流AI代理。输出现代化React组件和Tailwind样式，适合快速原型开发和设计参考提取。
@@ -2515,7 +2581,7 @@
 ## ouch-org/ouch
 
 > [!info]
-> ⭐ 3,954 · Rust · 2026-12-05T23:26:39Z  
+> ⭐ 3,972 · Rust · 2026-12-06T23:48:48Z  
 > [GitHub](https://github.com/ouch-org/ouch) · [Website](https://crates.io/crates/ouch)  
 > `#Rust` `#压缩解压` `#命令行工具` `#文件处理` `#cli` `#compression` `#decompression` `#hacktoberfest` `#rust` 
 > ouch是一个用Rust编写的终端压缩/解压缩工具，支持tar、zip、7z、gz、zst、xz等20+种格式。支持格式链式组合（如.tar.gz.xz.zst）和文件签名自动检测格式。无运行时依赖，并行压缩速度快，错误提示友好，提供Shell补全和man页面。
@@ -2525,7 +2591,7 @@
 ## kepano/defuddle
 
 > [!info]
-> ⭐ 10,281 · TypeScript · 2026-12-05T19:20:03Z  
+> ⭐ 10,286 · TypeScript · 2026-12-06T18:05:24Z  
 > [GitHub](https://github.com/kepano/defuddle) · [Website](https://defuddle.md)  
 > `#Markdown转换` `#内容提取` `#网页爬虫` `#自动化工具` `#cli` `#defuddle` `#html` `#markdown` `#md` `#obsidian` `#readability` 
 > Defuddle是一款网页内容提取工具，可从任意URL或HTML中识别并提取主内容，自动移除广告、侧边栏、导航栏等干扰元素。支持浏览器和Node.js环境运行，提供CLI工具，可输出干净的HTML或Markdown格式。专为Obsidian Web Clipper设计，同时可作为Mozilla Readability的替代方案，具备更灵活的清理策略和更丰富的元数据提取能力。
@@ -2535,7 +2601,7 @@
 ## AmintaCCCP/GithubStarsManager
 
 > [!info]
-> ⭐ 4,012 · TypeScript · 2026-12-05T17:24:24Z  
+> ⭐ 4,016 · TypeScript · 2026-12-06T17:28:51Z  
 > [GitHub](https://github.com/AmintaCCCP/GithubStarsManager) · [Website](https://gsm.aminta.top)  
 > `#AI智能体` `#开发者工具` `#自动化工具` `#跨平台` `#ai-powered` `#bookmark-manager` `#cloudflare-workers` `#desktop-app` `#electron` `#fork-manager` `#gist-client` `#github-api` `#github-client` `#github-helper` `#github-stars` `#hacktoberfest` `#productivity` `#release-tracker` `#repo-manager` `#semantic-search` `#star-manager` `#trending-repositories` 
 > 一款GitHub星标仓库管理工具，支持AI自动同步、摘要生成与智能分类。通过语义搜索快速定位仓库，追踪发布更新并一键下载。提供Windows/macOS/Linux全平台桌面客户端，数据完全本地存储，隐私安全。
@@ -2545,7 +2611,7 @@
 ## Evolink-AI/awesome-gpt-image-2-API-Prompts
 
 > [!info]
-> ⭐ 17,446 · Python · 2026-12-05T18:58:29Z  
+> ⭐ 17,450 · Python · 2026-12-06T21:34:59Z  
 > [GitHub](https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts) · [Website](https://evolink.ai/gpt-image-2-prompts)  
 > `#AI图像生成` `#API集成` `#开发者资源` `#提示工程` `#ai-art` `#api` `#awesome-list` `#awesome-lists` `#chatgpt` `#creative-tools` `#generative-ai` `#gpt-image-2` `#gpt-image-2-api` `#gpt-image-2-prompts` `#gptimage2` `#image-generation` `#image-models` `#image-prompt` `#image-to-image` `#openai` `#prompt-collection` `#prompt-engineering` `#text-to-image` `#visual-ai` 
 > 该仓库汇集了 GPT-Image-2 API 调用指南与提示词模板，帮助开发者快速掌握 AI 图像生成技术。涵盖 API 接入、参数调优、提示词工程最佳实践等内容，是面向 OpenAI 图像生成模型的实用开发资源合集。
@@ -2555,7 +2621,7 @@
 ## cocoindex-io/cocoindex-code
 
 > [!info]
-> ⭐ 3,007 · Python · 2026-12-05T01:19:59Z  
+> ⭐ 3,008 · Python · 2026-12-06T05:13:26Z  
 > [GitHub](https://github.com/cocoindex-io/cocoindex-code) · [Website](https://cocoindex.io/)  
 > `#AI代码助手` `#AST语义搜索` `#Rust高性能引擎` `#代码检索引擎` `#agents` `#ast` `#claude-code` `#cocoindex` `#code-search` `#codex` `#coding-agent` `#context-engineering` `#context-window` `#context-window-optimization` `#indexing` `#mcp` `#open-code` `#python` `#rust` `#tree-sitter` 
 > 轻量级AST语义代码搜索引擎，基于Rust高性能数据转换引擎构建。支持CLI、MCP、Skill三种集成方式，可无缝对接Claude、Codex、Cursor等主流AI代码助手。通过智能代码上下文检索实现70% token节省，1分钟零配置启动，适用于代码智能搜索与开发效率提升场景。
@@ -2575,7 +2641,7 @@
 ## elder-plinius/CL4R1T4S
 
 > [!info]
-> ⭐ 53,981 · N/A · 2026-12-05T22:44:32Z  
+> ⭐ 53,996 · N/A · 2026-12-06T23:38:44Z  
 > [GitHub](https://github.com/elder-plinius/CL4R1T4S)  
 > `#AI可观测性` `#AI逆向分析` `#AI透明度` `#系统提示词` `#agents` `#ai` `#chatgpt` `#gemini` `#google` `#grok` `#hacking` `#leak` `#leaked` `#openai` `#prompt` `#prompt-engineering` `#prompts` `#red-team` `#red-teaming` `#system` `#system-info` `#system-prompts` `#tools` `#transparency` 
 > AI系统提示词开源档案库，收集ChatGPT、Claude、Gemini等主流AI模型的完整系统指令集。通过泄露/逆向方式获取提示词，帮助用户理解AI行为约束机制、边界定义及内容策略。旨在推动AI透明度，让用户认清AI并非中立实体，而是受隐含规则驱动的系统。
@@ -2585,7 +2651,7 @@
 ## getpaseo/paseo
 
 > [!info]
-> ⭐ 27,195 · TypeScript · 2026-12-05T23:43:07Z  
+> ⭐ 27,288 · TypeScript · 2026-12-06T23:38:35Z  
 > [GitHub](https://github.com/getpaseo/paseo) · [Website](https://paseo.sh)  
 > `#AI智能体` `#编程助手` `#自动化工具` `#跨平台` `#ade` `#agents` `#android` `#claude-code` `#codex` `#copilot` `#developer-tools` `#hermes` `#ios` `#linux` `#mobile` `#opencode` `#orchestration` `#pi` `#windows` 
 > Paseo 是一个自托管的 AI 编程智能体编排平台，支持 Claude Code、Codex、OpenCode 等多模型。通过本地守护进程架构，用户可在桌面、手机、网页、CLI 等跨设备场景远程控制编程智能体运行，并具备语音控制、隐私优先等特性。
@@ -2595,7 +2661,7 @@
 ## NatiCha/bunwv
 
 > [!info]
-> ⭐ 219 · TypeScript · 2026-11-05T00:45:15Z  
+> ⭐ 220 · TypeScript · 2026-12-06T15:53:07Z  
 > [GitHub](https://github.com/NatiCha/bunwv)  
 > `#AI智能体` `#Bun运行时` `#浏览器自动化` `#跨平台` 
 > bunwv是基于Bun.WebView的无头浏览器自动化CLI工具。采用持久守护进程设计，保持浏览器实例存活，支持DOM状态、模态框、表单、认证和Cookie跨命令持久化。macOS默认使用原生WebKit引擎（零依赖），Linux和Windows自动切换至Chrome/Chromium。专为AI编程助手设计：操作成功时静默输出，错误以JSON格式返回stderr，配合稳定退出码，便于Claude Code、Cursor等工具通过离散工具调用驱动浏览器执行复杂任务。
@@ -2604,7 +2670,7 @@
 ## alchaincyf/nuwa-skill
 
 > [!info]
-> ⭐ 39,821 · Python · 2026-12-06T00:00:41Z  
+> ⭐ 39,876 · Python · 2026-12-06T23:55:25Z  
 > [GitHub](https://github.com/alchaincyf/nuwa-skill) · [Website](https://www.huasheng.ai/skills/nuwa-skill/)  
 > `#AI智能体` `#心智模型` `#提示工程` `#认知蒸馏` `#agent-skills` `#ai-agents` `#claude-code` `#claude-code-skills` `#claude-skills` `#codex` `#cursor` `#decision-making` `#deepseek-harness` `#dsh-plugin` `#gemini-cli` `#hermes-agent` `#huashu-skills` `#mental-models` `#nuwa-skill` `#openclaw` `#opencode` `#persona` `#prompt-engineering` `#skills` 
 > 女娲是一个AI思维蒸馏工具，通过提取杰出人物的心智模型、决策启发式和表达DNA，让用户可以像咨询乔布斯、马斯克、芒格等人一样获得建议。它不同于角色扮演，而是蒸馏认知操作系统。工作流程包括自动化调研、提炼和验证，已蒸馏13位人物并提供独立安装包。
@@ -2614,7 +2680,7 @@
 ## lifedever/TaskTick
 
 > [!info]
-> ⭐ 495 · Swift · 2026-12-03T17:51:08Z  
+> ⭐ 494 · Swift · 2026-12-06T00:33:28Z  
 > [GitHub](https://github.com/lifedever/TaskTick) · [Website](http://www.lifedever.com/TaskTick/)  
 > `#SwiftUI` `#脚本执行` `#菜单栏应用` `#运维自动化` 
 > 原生 macOS 菜单栏应用，基于 SwiftUI + SwiftData 构建的任务调度工具。支持 cron 表达式、脚本执行（.sh/.py/.rb/.js）、内置模板库、日志追踪和系统通知。无需 crontab 或 launchd，一键导入现有 crontab 配置，适合开发者运维自动化和个人任务管理。
@@ -2624,7 +2690,7 @@
 ## k06a/macpow
 
 > [!info]
-> ⭐ 1,028 · Rust · 2026-12-05T13:21:24Z  
+> ⭐ 1,036 · Rust · 2026-12-06T19:48:10Z  
 > [GitHub](https://github.com/k06a/macpow)  
 > `#Apple Silicon` `#TUI 工具` `#功耗分析` `#硬件监控` 
 > macpow 是一款专为 Apple Silicon (M1-M5+) 设计的实时功耗监控 TUI 工具，通过直接读取 IOReport、SMC、IORegistry 等 macOS 硬件接口，无需 sudo 权限即可展示 CPU/GPU/ANE/内存等全组件功耗、温度、频率及利用率，并支持进程级能耗归因、树形折叠视图和火花线图表。
@@ -2634,7 +2700,7 @@
 ## linuxhsj/openclaw-zero-token
 
 > [!info]
-> ⭐ 5,213 · TypeScript · 2026-12-05T12:21:45Z  
+> ⭐ 5,213 · TypeScript · 2026-12-06T12:25:19Z  
 > [GitHub](https://github.com/linuxhsj/openclaw-zero-token)  
 > `#AI智能体` `#免费调用` `#浏览器自动化` `#统一网关` 
 > OpenClaw Zero Token 是一款无需 API Key 即可调用主流 AI 模型的统一网关工具。通过浏览器登录官方 Web UI，支持 DeepSeek、Qwen、Kimi、Claude、ChatGPT、Gemini、Grok、Doubao、GLM、Manus 等 13+ 平台，完全免费且无强制配额限制。本地存储凭证保障安全，并支持 web_search、exec 等本地工具调用功能。
@@ -2644,7 +2710,7 @@
 ## cormiertyshawn895/PixelPerfect
 
 > [!info]
-> ⭐ 1,221 · Swift · 2026-12-05T18:19:52Z  
+> ⭐ 1,223 · Swift · 2026-12-06T22:34:16Z  
 > [GitHub](https://github.com/cormiertyshawn895/PixelPerfect)  
 > `#macOS工具` `#分辨率优化` `#用户体验提升` `#跨平台兼容` 
 > PixelPerfect 是一款 macOS 工具，让用户在 Mac 上运行 iPhone 和 iPad 应用时获得更好的阅读体验。它通过将应用从默认的 77% 缩放提升至原生分辨率，解决小字体和模糊文字问题，实现像素完美的清晰显示。支持 Apple Silicon Mac 和 Mac App Store 下载的应用。
@@ -2654,7 +2720,7 @@
 ## productdevbook/port-killer
 
 > [!info]
-> ⭐ 5,184 · Swift · 2026-12-04T21:41:04Z  
+> ⭐ 5,185 · Swift · 2026-12-06T12:59:51Z  
 > [GitHub](https://github.com/productdevbook/port-killer)  
 > `#Kubernetes` `#开发者工具` `#端口管理` `#跨平台` `#developer-tools` `#kubernetes` `#macos` `#macos-app` `#menu-bar` `#port-killer` `#process-manager` `#swift` `#swiftui` `#windows` 
 > PortKiller 是一款面向开发者的跨平台端口管理工具，支持 macOS 和 Windows 双平台运行。核心功能包括：自动扫描监听端口、一键终止进程、Kubernetes 端口转发会话管理、Cloudflare Tunnels 状态监控，以及智能端口分类与收藏。集成菜单栏（macOS）和系统托盘（Windows），提供原生 UI 体验，显著提升开发者调试效率。
@@ -2694,7 +2760,7 @@
 ## multica-ai/andrej-karpathy-skills
 
 > [!info]
-> ⭐ 238,777 · N/A · 2026-12-06T00:00:39Z  
+> ⭐ 238,994 · N/A · 2026-12-07T00:05:23Z  
 > [GitHub](https://github.com/multica-ai/andrej-karpathy-skills)  
 > `#AI智能体` `#LLM编程规范` `#提示工程` `#自动化工具` 
 > 一个针对Claude Code的CLAUDE.md配置文件，源自Andrej Karpathy关于LLM编码陷阱的观察。提供四大原则：先思考（显式假设而非隐藏困惑）、简单性优先（避免过度工程）、精准修改（只改必要代码）、目标驱动执行（测试先行+可验证成功标准）。作为Claude Code插件安装，直接改善AI编程助手的编码质量。
@@ -2734,7 +2800,7 @@
 ## AyuGram/AyuGramDesktop
 
 > [!info]
-> ⭐ 7,629 · C++ · 2026-12-05T20:42:17Z  
+> ⭐ 7,639 · C++ · 2026-12-07T00:02:55Z  
 > [GitHub](https://github.com/AyuGram/AyuGramDesktop) · [Website](https://t.me/ayugram)  
 > `#即时通讯` `#桌面应用` `#跨平台` `#隐私工具` `#anti-recall` `#anti-revoke` `#ghost-mode` `#telegram` `#telegram-client` 
 > AyuGramDesktop 是一款基于 Telegram Desktop 的增强型桌面客户端，核心亮点包括灵活的 Ghost Mode（隐身模式）、消息防撤回、本地 Telegram Premium 功能、字体定制等隐私增强特性。支持 Windows、macOS、Linux 多平台，兼容 Winget、Scoop、Homebrew、AUR 等多种安装方式，为用户提供高度可定制的 Telegram 体验。
@@ -2744,7 +2810,7 @@
 ## HKUDS/CLI-Anything
 
 > [!info]
-> ⭐ 71,269 · Python · 2026-12-06T00:01:46Z  
+> ⭐ 71,481 · Python · 2026-12-07T00:13:00Z  
 > [GitHub](https://github.com/HKUDS/CLI-Anything) · [Website](https://clianything.cc/)  
 > `#AI智能体` `#命令行工具` `#自动化工具` `#跨平台集成` 
 > CLI-Anything 是香港大学开发的开源项目，旨在将任何软件转换为 AI Agent 可操控的 CLI 接口。通过统一的命令行层，让 Cursor、Claude Code、Pi 等主流 Agent 框架能无缝调用 CAD、3D建模、图表生成等各类专业软件，提供 CLI-Hub 社区平台管理所有生成的命令行工具。
@@ -2754,7 +2820,7 @@
 ## NousResearch/hermes-agent
 
 > [!info]
-> ⭐ 268,557 · Python · 2026-12-06T00:06:10Z  
+> ⭐ 268,775 · Python · 2026-12-06T23:51:09Z  
 > [GitHub](https://github.com/NousResearch/hermes-agent) · [Website](https://hermes-agent.nousresearch.com)  
 > `#AI智能体` `#多平台集成` `#自动化工具` `#自学习系统` `#ai` `#ai-agent` `#ai-agents` `#anthropic` `#chatgpt` `#claude` `#claude-code` `#codex` `#hermes` `#hermes-agent` `#llm` `#nous-research` `#openai` 
 > Nous Research打造的自进化AI智能体，具备内置学习循环，能从经验中创建技能并持续自我改进。支持Telegram、Discord等多平台接入，兼容OpenRouter等200+模型。内置FTS5会话搜索、自动化调度、子智能体并行执行等功能，支持本地、Docker、Modal等多种后端部署。
@@ -2764,7 +2830,7 @@
 ## YUCLing/open-orpheus
 
 > [!info]
-> ⭐ 385 · TypeScript · 2026-12-05T11:03:20Z  
+> ⭐ 386 · TypeScript · 2026-12-06T14:36:58Z  
 > [GitHub](https://github.com/YUCLing/open-orpheus)  
 > `#开源实现` `#浏览器宿主` `#跨平台桌面应用` `#音乐播放器` `#cloudmusic` `#cross-platform` `#electron` `#music-player` `#ncm` `#netease` `#netease-cloud-music` `#open-source` `#orpheus` `#svelte` `#typescript` `#wayland` 
 > Open Orpheus 是网易云音乐 Orpheus 浏览器宿主的开源跨平台实现，支持 Linux、macOS、Windows。通过 Flathub、Fedora Copr、AUR 等多渠道分发，首次启动自动从网易 CDN 下载必要资源文件。项目以互操作性为目的，不包含网易资产代码，明确抵制任何绕过付费或 DRM 的行为。
@@ -2784,7 +2850,7 @@
 ## shitagaki-lab/see-through
 
 > [!info]
-> ⭐ 6,060 · Python · 2026-12-05T22:10:50Z  
+> ⭐ 6,073 · Python · 2026-12-06T23:06:59Z  
 > [GitHub](https://github.com/shitagaki-lab/see-through)  
 > `#2.5D建模` `#AI图像处理` `#动漫生成` `#扩散模型` 
 > 该项目提出一种将单张动漫插画自动分解为多层语义图层的框架（最多23层），包括头发、面部、服装等元素，并推断绘制顺序。结合扩散模型和深度估计技术，可将静态图像转换为可操纵的2.5D模型，应用于动漫创作和数字内容制作。
@@ -2794,7 +2860,7 @@
 ## datalab-to/chandra
 
 > [!info]
-> ⭐ 12,801 · Python · 2026-12-05T19:57:26Z  
+> ⭐ 12,814 · Python · 2026-12-06T21:16:51Z  
 > [GitHub](https://github.com/datalab-to/chandra) · [Website](https://www.datalab.to)  
 > `#OCR识别` `#多语言支持` `#文档智能` `#表格解析` `#ai` `#document-ai` `#document-parsing` `#form-extraction` `#handwriting-recognition` `#layout-analysis` `#math-ocr` `#multilingual-ocr` `#ocr` `#pdf-to-markdown` `#python` `#table-extraction` `#vision-language-model` `#vllm` 
 > Chandra OCR 2是Datalab推出的先进文档智能模型，专注于复杂文档识别。支持90+语言，精准处理表格、数学公式、手写内容和多栏布局。输出结构化HTML/Markdown/JSON，保留完整布局信息。在olmocr基准测试中达到SOTA性能，适用于文档数字化、表单处理等企业级应用。
@@ -2824,7 +2890,7 @@
 ## MrGeDiao/shuorenhua
 
 > [!info]
-> ⭐ 2,935 · Python · 2026-12-05T22:07:58Z  
+> ⭐ 2,946 · Python · 2026-12-06T16:24:49Z  
 > [GitHub](https://github.com/MrGeDiao/shuorenhua) · [Website](https://github.com/MrGeDiao/shuorenhua#readme)  
 > `#AI写作优化` `#中文自然语言处理` `#提示工程` `#自动化工具` `#agent-skill` `#ai-writing` `#anti-slop` `#chatgpt` `#chinese` `#claude-code` `#codex` `#cursor` `#developer-tools` `#openclaw` `#prompt` `#prompt-engineering` `#rewriting` `#skill` `#text-quality` `#writing` 
 > 中文AI味清理工具，通过210+短语规则和19类结构反模式识别，去除AI生成文本中的过度承接、工程师腔、翻译腔等表演感。保留事实、数字、版本、命令等关键信息，按聊天、状态同步、技术文档、公开写作四档场景自适应处理。适用于Codex、Claude Code、Cursor等AI助手输出优化。
@@ -2864,7 +2930,7 @@
 ## vercel-labs/agent-browser
 
 > [!info]
-> ⭐ 55,652 · Rust · 2026-12-05T23:56:53Z  
+> ⭐ 55,745 · Rust · 2026-12-06T23:59:30Z  
 > [GitHub](https://github.com/vercel-labs/agent-browser) · [Website](https://agent-browser.dev)  
 > `#AI智能体` `#Rust开发` `#浏览器自动化` `#网页任务执行` 
 > Vercel Labs推出的AI代理浏览器自动化CLI工具，采用Rust原生实现以获得卓越性能。提供基于可访问性树ref的智能操作（点击、填写等）及传统选择器支持，可执行截图、滚动等浏览器控制。无需Playwright或Node.js运行守护进程，适合AI智能体执行复杂网页任务。
@@ -2874,7 +2940,7 @@
 ## lightpanda-io/browser
 
 > [!info]
-> ⭐ 42,910 · Zig · 2026-12-05T23:53:09Z  
+> ⭐ 42,931 · Zig · 2026-12-07T00:10:26Z  
 > [GitHub](https://github.com/lightpanda-io/browser) · [Website](https://lightpanda.io)  
 > `#AI智能体` `#Zig语言` `#无头浏览器` `#浏览器自动化` `#browser` `#browser-automation` `#cdp` `#headless` `#lightpanda` `#playwright` `#puppeteer` `#zig` 
 > Lightpanda 是一款从零编写的无头浏览器，采用 Zig 语言开发，非 Chromium 或 WebKit 分支。专为 AI 代理和自动化场景优化，性能显著优于传统方案：内存占用减少约 16 倍，执行速度快约 9 倍。支持 CDP 协议，可与 Puppeteer、Playwright 等主流自动化工具无缝集成。
@@ -2884,7 +2950,7 @@
 ## abhixdd/ghgrab
 
 > [!info]
-> ⭐ 1,641 · Rust · 2026-12-05T19:15:31Z  
+> ⭐ 1,641 · Rust · 2026-12-06T14:20:15Z  
 > [GitHub](https://github.com/abhixdd/ghgrab) · [Website](https://ghgrab.readthedocs.io)  
 > `#GitHub集成` `#开发者工具` `#终端应用` `#跨平台` `#cli` `#filedownloader` `#github` `#node` `#python` `#ratatui` `#rust` `#tui` 
 > ghgrab 是一款 Rust 编写的终端工具，无需完整 clone 即可从 GitHub 仓库快速搜索、预览和下载指定文件或文件夹。内置模糊搜索、文件预览、批量下载、GitHub LFS 支持及 Release 资产下载功能，支持 NPM/Cargo/PIP 多平台安装，让开发者高效获取所需代码资源。
@@ -2924,7 +2990,7 @@
 ## Cactusinhand/filter-repo-rs
 
 > [!info]
-> ⭐ 201 · Rust · 2026-12-06T00:03:17Z  
+> ⭐ 238 · Rust · 2026-12-06T21:52:27Z  
 > [GitHub](https://github.com/Cactusinhand/filter-repo-rs) · [Website](https://crates.io/crates/filter-repo-rs)  
 > `#Git运维工具` `#Rust` `#历史数据清理` `#安全合规` `#data-cleanup` `#git` `#git-filter-repo` `#git-tools` `#rust` `#rust-crate` 
 > 用 Rust 实现的高性能 Git 历史重写工具，可移除敏感信息、缩减仓库体积、重构项目结构。采用流式管道架构，支持子目录提取、身份标准化、秘密检测等功能，提供备份、预览、审计报告等安全机制，兼容 Linux/macOS/Windows。
@@ -2934,7 +3000,7 @@
 ## Shpigford/chops
 
 > [!info]
-> ⭐ 2,124 · Swift · 2026-12-05T05:58:21Z  
+> ⭐ 2,123 · Swift · 2026-12-06T00:18:04Z  
 > [GitHub](https://github.com/Shpigford/chops) · [Website](https://chops.md)  
 > `#AI智能体` `#SwiftUI` `#开发者工具` `#配置管理` `#agents` `#ai` `#macos` `#skills` `#swiftui` 
 > Chops 是一款 macOS 原生应用，用于统一管理和编辑 Claude Code、Cursor、Codex、Windsurf 等主流 AI 编程助手的技能配置。采用 SwiftUI + SwiftData 构建，支持实时文件监控、收藏夹组织和全文搜索，让开发者告别散落在各工具目录中的 dotfiles。
@@ -2944,7 +3010,7 @@
 ## rtk-ai/rtk
 
 > [!info]
-> ⭐ 88,886 · Rust · 2026-12-06T00:00:38Z  
+> ⭐ 88,971 · Rust · 2026-12-07T00:12:50Z  
 > [GitHub](https://github.com/rtk-ai/rtk) · [Website](https://www.rtk-ai.app)  
 > `#AI开发工具` `#Token优化` `#提示工程` `#运维自动化` `#agentic-coding` `#ai-coding` `#anthropic` `#claude-code` `#cli` `#command-line-tool` `#cost-reduction` `#developer-tools` `#llm` `#open-source` `#productivity` `#rust` `#token-optimization` 
 > RTK是高性能CLI代理工具，专为AI辅助开发设计。通过智能过滤和压缩命令输出，可节省60-90%的LLM token消耗。单Rust二进制文件，支持100+命令（git、cargo、pytest等），延迟<10ms。开发者使用Claude Code等AI编程工具时，可显著降低成本并提升上下文效率。
@@ -2954,7 +3020,7 @@
 ## ruvnet/RuView
 
 > [!info]
-> ⭐ 106,222 · Rust · 2026-12-05T23:43:55Z  
+> ⭐ 106,321 · Rust · 2026-12-07T00:06:47Z  
 > [GitHub](https://github.com/ruvnet/RuView) · [Website](https://cognitum.one)  
 > `#CSI信号处理` `#WiFi感知` `#生命体征检测` `#非接触式监测` `#claude` `#claude-code` `#esp32` `#firmware` `#home-assistant` `#home-automation` `#iot` `#mcp` `#monitoring` `#networking` `#pose-estimation` `#react` `#rf` `#self-learning` `#spatial-intelligence` `#typescript` `#webassembly` `#wifi` `#wifi-security` 
 > RuView将普通WiFi信号转化为实时空间智能，支持穿透墙壁的人员检测、呼吸和心率监测、活动识别及睡眠质量评估。采用ESP32传感器捕获CSI数据，结合尖峰神经网络在30秒内完成环境学习，支持多节点Mesh组网和密码学认证，完全本地运行无需云端或摄像头。
@@ -2964,7 +3030,7 @@
 ## neur0map/glazepkg
 
 > [!info]
-> ⭐ 660 · Go · 2026-12-04T01:12:04Z  
+> ⭐ 662 · Go · 2026-12-06T11:01:11Z  
 > [GitHub](https://github.com/neur0map/glazepkg)  
 > `#包管理器统一视图` `#系统管理` `#终端界面` `#跨平台工具` `#apt` `#bubbletea` `#cargo` `#cli` `#cross-platform` `#dashboard` `#devtools` `#golang` `#homebrew` `#linux` `#macos` `#nix` `#npm` `#package-manager` `#pacman` `#pip` `#system-monitor` `#terminal` `#tui` `#windows` 
 > GlazePKG (gpk) 是一款美观的终端界面工具，将36种包管理器统一到一个可搜索、可快照、可对比的视图中。支持 brew、pip、npm、apt 等主流包管理器，提供模糊搜索、包操作、状态快照与差异对比功能。单个静态二进制文件，跨平台开箱即用。
@@ -2984,7 +3050,7 @@
 ## SukkaW/Surge
 
 > [!info]
-> ⭐ 4,777 · TypeScript · 2026-12-05T17:18:35Z  
+> ⭐ 4,779 · TypeScript · 2026-12-06T14:04:20Z  
 > [GitHub](https://github.com/SukkaW/Surge) · [Website](https://ruleset.skk.moe)  
 > `#广告拦截` `#网络代理` `#规则集` `#隐私保护` `#clash` `#clash-meta` `#clash-premium` `#clash-rules` `#hacktoberfest` `#mihomo` `#mihomo-rules` `#ruleset` `#sing-box` `#sing-box-ruleset` `#stash` `#surfboard` `#surge` `#surge-rules` 
 > SukkaW 维护的综合网络代理规则集项目，为 Surge、Mihomo、Clash Premium、sing-box、Surfboard 和 Stash 等主流代理工具提供规则配置。规则涵盖广告拦截、隐私保护、恶意软件和钓鱼网站防护，支持 domainset、non_ip、ip 等多种格式，并提供 CDN 加速镜像服务。
@@ -2994,7 +3060,7 @@
 ## iDescriptor/iDescriptor
 
 > [!info]
-> ⭐ 4,816 · Rust · 2026-12-05T23:52:21Z  
+> ⭐ 4,819 · Rust · 2026-12-06T22:11:16Z  
 > [GitHub](https://github.com/iDescriptor/iDescriptor) · [Website](https://idescriptor.github.io)  
 > `#Rust` `#iOS设备工具` `#设备管理` `#跨平台` `#apple` `#idevice` `#ipad` `#iphone` `#ipod` `#itunes` `#qml` `#rust` 
 > iDescriptor 是一款基于 Rust 和 Qt 构建的跨平台开源 iOS 设备管理工具，支持 Windows、macOS、Linux 系统，提供设备信息查看、数据传输与管理等功能，采用 C++20 编写核心逻辑，界面简洁易用且完全免费开源。
@@ -3024,7 +3090,7 @@
 ## ymyuuu/IPDB
 
 > [!info]
-> ⭐ 2,649 · N/A · 2026-12-05T14:49:12Z  
+> ⭐ 2,650 · N/A · 2026-12-06T05:43:16Z  
 > [GitHub](https://github.com/ymyuuu/IPDB) · [Website](https://ipdb.030101.xyz)  
 > `#CDN加速` `#IP地址服务` `#网络优化` 
 > Cloudflare IP地址查询API服务，提供CF官方IP、反代IP、优选IP等多种类型的IPv4/IPv6地址获取，支持地理位置标注与文件下载。该服务专为网络优化和CDN加速场景设计，实时更新，可显著提升访问速度与连接质量。
@@ -3044,7 +3110,7 @@
 ## Raphire/Win11Debloat
 
 > [!info]
-> ⭐ 64,546 · PowerShell · 2026-12-06T00:03:16Z  
+> ⭐ 64,773 · PowerShell · 2026-12-07T00:00:50Z  
 > [GitHub](https://github.com/Raphire/Win11Debloat)  
 > `#PowerShell` `#系统优化` `#隐私保护` `#automated` `#bloatware` `#bloatware-removal` `#cleanup` `#cli` `#debloat` `#debloater` `#interactive` `#optimize` `#powershell` `#powershell-script` `#privacy` `#ps1` `#registry-tweaks` `#tweaks` `#windows` `#windows-10` `#windows-11` `#windows10` `#windows11` 
 > 轻量级PowerShell脚本，一键移除Windows预装臃肿应用、禁用遥测数据收集、清理侵入性界面元素。支持Windows 10/11，提供交互式菜单和命令行参数两种运行方式，内置系统管理员模式和批量用户配置功能，快速自定义清爽的Windows使用体验。
@@ -3054,7 +3120,7 @@
 ## Egonex-AI/Understand-Anything
 
 > [!info]
-> ⭐ 95,550 · TypeScript · 2026-12-05T23:50:09Z  
+> ⭐ 95,655 · TypeScript · 2026-12-07T00:07:46Z  
 > [GitHub](https://github.com/Egonex-AI/Understand-Anything) · [Website](https://understand-anything.com/)  
 > `#AI智能体` `#代码分析` `#可视化工具` `#知识图谱` `#antigravity-skills` `#business-knowledge` `#claude-code` `#claude-skills` `#codebase-analysis` `#codex` `#codex-skills` `#developer-tools-ai-agent` `#gemini-cli-skills` `#karpathy-llm-wiki` `#knowledge-base` `#knowledge-graph` `#memory` `#opencode-skills` `#pi-agent` `#understandcode` `#vibe-coding` 
 > 一个将代码库转化为可交互知识图谱的工具，通过多智能体管道分析项目结构，构建文件、函数、类和依赖关系图，支持 Claude Code、Cursor、Copilot 等主流 AI 编码助手，提供可视化仪表板进行探索、搜索和自然语言问答，帮助开发者快速理解复杂代码架构。
@@ -3064,7 +3130,7 @@
 ## xykt/HardwareQuality
 
 > [!info]
-> ⭐ 827 · Shell · 2026-12-05T15:52:51Z  
+> ⭐ 829 · Shell · 2026-12-06T17:27:25Z  
 > [GitHub](https://github.com/xykt/HardwareQuality)  
 > `#性能基准测试` `#服务器运维` `#硬件检测工具` 
 > 跨平台硬件质量检测脚本，支持Ubuntu/Debian/Fedora等主流Linux发行版及Docker环境。自动采集CPU/GPU/内存/硬盘等硬件信息，通过sysbench/fio/Geekbench进行性能基准测试，支持SMART/NVMe健康检测。提供中英文双语界面、标准/快速/深度/硬盘等多种运行模式，输出JSON格式便于大数据分析。适用于服务器/VPS/容器/裸金属等多场景硬件评估。
@@ -3074,7 +3140,7 @@
 ## FujiwaraChoki/MoneyPrinterV2
 
 > [!info]
-> ⭐ 32,667 · Python · 2026-12-05T21:25:51Z  
+> ⭐ 32,673 · Python · 2026-12-06T23:58:03Z  
 > [GitHub](https://github.com/FujiwaraChoki/MoneyPrinterV2)  
 > `#AI内容生成` `#数字营销` `#社交媒体自动化` `#自动化工具` `#automation` `#cli` `#json` `#money` `#outreach` `#python` `#twitter` `#youtube` 
 > MoneyPrinterV2 是一款在线赚钱自动化工具，支持 Twitter 机器人定时发帖、YouTube Shorts 自动生成、亚马逊联盟营销及本地企业冷外展。集成 AI 生成内容、TTS 语音合成和 GPT4Free API，采用模块化架构设计，Python 3.12 开发，适用于社交媒体运营和数字营销场景。
@@ -3094,7 +3160,7 @@
 ## KittenML/KittenTTS
 
 > [!info]
-> ⭐ 17,171 · Python · 2026-12-05T15:09:49Z  
+> ⭐ 17,176 · Python · 2026-12-06T19:55:09Z  
 > [GitHub](https://github.com/KittenML/KittenTTS)  
 > `#CPU优化` `#语音合成` `#轻量级模型` `#边缘部署` 
 > KittenTTS 是基于 ONNX 的超轻量级文本转语音库，模型最小仅 25MB（int8 量化），支持 15M-80M 参数规模。专为 CPU 推理优化，无需 GPU 即可高效运行，提供 Bella、Jasper、Luna 等 8 种内置音色，支持语速调节和数字货币等单位文本预处理，输出 24kHz 高质量音频，适配边缘设备与嵌入式场景部署。
@@ -3104,7 +3170,7 @@
 ## XIU2/CloudflareSpeedTest
 
 > [!info]
-> ⭐ 30,491 · Go · 2026-12-05T21:51:58Z  
+> ⭐ 30,502 · Go · 2026-12-07T00:13:45Z  
 > [GitHub](https://github.com/XIU2/CloudflareSpeedTest)  
 > `#CDN优化` `#IP测速` `#网络工具` `#跨平台` `#cdn` `#cloudflare` `#go` `#golang` `#speedtest` 
 > 一款专注于 Cloudflare CDN IP 测速优选的工具，可快速测试大量 IP 的延迟和下载速度，自动筛选出最优节点。完美支持 IPv4/IPv6，也兼容其他 CDN 及多 IP 网站的测速需求。跨平台设计，提供预编译二进制，Windows/Linux/macOS 即开即用。
@@ -3114,7 +3180,7 @@
 ## shuaiplus/nodewarden
 
 > [!info]
-> ⭐ 4,440 · TypeScript · 2026-12-05T19:54:58Z  
+> ⭐ 4,450 · TypeScript · 2026-12-06T14:40:50Z  
 > [GitHub](https://github.com/shuaiplus/nodewarden) · [Website](https://nodewarden.app)  
 > `#Bitwarden兼容` `#Cloudflare Workers` `#密码管理` `#自托管服务` `#bitwarden` `#cloudflare` `#cloudflare-d1` `#cloudflare-r2` `#cloudflare-workers` `#end-to-end-encryption` `#nodewarden` `#password` `#password-manager` `#preact` `#self-hosted` `#serverless` `#typescript` `#vaultwarden` `#web-vault` `#workers` `#zero-knowledge` 
 > NodeWarden 是一款运行在 Cloudflare Workers 上的开源 Bitwarden 兼容服务端，支持网页密码库、附件上传下载、Send、TOTP 等核心功能。采用 R2/KV 存储，原创 Web Vault 界面，提供 WebDAV/S3 云端备份中心。相比官方服务端，轻量且部署简单，适合追求数据自主掌控的个人和团队自建密码管理服务。
@@ -3124,7 +3190,7 @@
 ## ajeetdsouza/zoxide
 
 > [!info]
-> ⭐ 41,042 · Rust · 2026-12-05T23:23:26Z  
+> ⭐ 41,062 · Rust · 2026-12-07T00:06:01Z  
 > [GitHub](https://github.com/ajeetdsouza/zoxide) · [Website](https://crates.io/crates/zoxide)  
 > `#Rust开发` `#命令行增强` `#目录导航` `#跨平台工具` `#autojump` `#bash` `#cli` `#command-line` `#command-line-tool` `#elvish` `#fasd` `#fish` `#fish-shell` `#fzf` `#hacktoberfest` `#jump` `#nushell` `#powershell` `#rust` `#shell` `#xonsh` `#xontrib` `#z` `#zsh` 
 > zoxide 是一个智能化的 cd 命令增强工具，通过机器学习记录用户最常访问的目录，实现模糊匹配快速跳转。支持交互式选择和主流 Shell 集成，显著提升终端目录导航效率。
@@ -3144,7 +3210,7 @@
 ## maillab/cloud-mail
 
 > [!info]
-> ⭐ 16,767 · JavaScript · 2026-12-05T23:13:20Z  
+> ⭐ 16,794 · JavaScript · 2026-12-06T18:57:38Z  
 > [GitHub](https://github.com/maillab/cloud-mail) · [Website](https://docs.skymail.ink)  
 > `#Cloudflare Workers` `#云服务` `#无服务器架构` `#邮箱服务` `#cloudflare` `#cloudflare-email` `#cloudflare-workers` `#email` `#mail` 
 > 基于 Cloudflare Workers 的开源邮箱服务项目，仅需一个域名即可创建多个邮箱账号。支持邮件收发、附件上传（R2存储）、群发、内嵌图片等功能。集成 Resend 发送邮件、Workers AI 验证码识别、Turnstile 人机验证。采用 Vue3 + Element Plus 构建响应式前端，Hono + Drizzle 构建后端，支持 RBAC 权限管理、数据可视化（ECharts）和邮件推送（TG机器人）。
@@ -3164,7 +3230,7 @@
 ## jackwener/OpenCLI
 
 > [!info]
-> ⭐ 31,769 · JavaScript · 2026-12-05T23:47:17Z  
+> ⭐ 31,897 · JavaScript · 2026-12-06T23:45:18Z  
 > [GitHub](https://github.com/jackwener/OpenCLI) · [Website](https://opencli.info/)  
 > `#AI智能体` `#CLI工具` `#浏览器自动化` `#自动化工具` `#ai-agent` `#ai-agents` `#ai-tools` `#browser-automation` `#browser-use` `#cli` `#playwright` 
 > OpenCLI 将任意网站转换为 CLI 界面，支持 AI agent 通过已登录的 Chrome 浏览器进行网页自动化操作。项目提供内置适配器覆盖主流平台（Reddit、HackerNews、Twitter/X 等），并作为 CLI 中心集成 gh、docker 等本地工具。开发者可借助浏览器扩展和本地守护进程快速构建新的网站适配器，实现导航、表单填写、数据提取等自动化任务。
@@ -3184,7 +3250,7 @@
 ## AstrBotDevs/AstrBot
 
 > [!info]
-> ⭐ 47,983 · Python · 2026-12-06T00:04:02Z  
+> ⭐ 48,028 · Python · 2026-12-06T22:43:51Z  
 > [GitHub](https://github.com/AstrBotDevs/AstrBot) · [Website](https://astrbot.app)  
 > `#AI智能体` `#插件系统` `#聊天机器人` `#跨平台` `#agent` `#ai` `#astrbot` `#chatbot` `#chatgpt` `#discord` `#docker` `#gemini` `#gpt` `#llama` `#llm` `#mcp` `#openai` `#python` `#qq` `#qqbot` `#telegram` 
 > AstrBot 是一个开源的 AI Agent 开发框架，集成主流即时通讯平台与多种大语言模型，支持插件扩展。提供可定制的对话式 AI 基础设施，可作为 OpenClaw 的开源替代方案，适合个人开发者和团队构建智能聊天机器人与自动化服务。
@@ -3194,7 +3260,7 @@
 ## minsight-ai-info/AI-Search-Hub
 
 > [!info]
-> ⭐ 1,329 · Python · 2026-12-04T04:07:39Z  
+> ⭐ 1,329 · Python · 2026-12-06T09:33:33Z  
 > [GitHub](https://github.com/minsight-ai-info/AI-Search-Hub)  
 > `#AI智能体` `#多平台聚合` `#智能搜索` `#网页爬虫` `#ai` `#claude-skills` `#deep-search` `#knowledge-graph` `#llm` `#multi-agent-systems` `#openclaw` `#python3` `#skill` 
 > AI Search Hub 是一个开源 Skill，聚合 Gemini、Grok、豆包、元宝等平台原生 AI 搜索能力，实现一次提问全域搜索。支持免费爬取微信公众号、抖音、微博、B站等平台数据，通过大厂 AI 平台完成搜集、清洗、整理，统一接入 OpenClaw Agent 与工作流。无需维护爬虫和浏览器自动化，直接借力大厂成熟搜索与网页抽取能力。
@@ -3204,7 +3270,7 @@
 ## zilliztech/claude-context
 
 > [!info]
-> ⭐ 12,754 · TypeScript · 2026-12-06T00:00:36Z  
+> ⭐ 12,757 · TypeScript · 2026-12-06T22:44:58Z  
 > [GitHub](https://github.com/zilliztech/claude-context) · [Website](https://github.com/zilliztech/claude-context/tree/master/docs)  
 > `#AI智能体` `#MCP协议` `#代码开发` `#语义搜索` `#agent` `#agentic-rag` `#ai-coding` `#claude-code` `#code-generation` `#code-search` `#cursor` `#embedding` `#gemini-cli` `#mcp` `#merkle-tree` `#nodejs` `#openai` `#rag` `#semantic-search` `#typescript` `#vector-database` `#vibe-coding` `#voyage-ai` `#vscode-extension` 
 > Claude Context 是 Zilliz 推出的 MCP 插件，为 Claude Code 等 AI 编码助手提供语义代码搜索能力。通过向量数据库存储代码库语义索引，让 AI 直接获取整个代码库的相关上下文，无需多轮探索即可定位目标代码。显著降低大代码库场景下的 Token 消耗成本。
@@ -3224,7 +3290,7 @@
 ## xykt/IPQuality
 
 > [!info]
-> ⭐ 11,629 · Shell · 2026-12-06T00:00:34Z  
+> ⭐ 11,638 · Shell · 2026-12-06T20:15:34Z  
 > [GitHub](https://github.com/xykt/IPQuality)  
 > `#IP信誉评估` `#流媒体解锁` `#网络检测工具` `#自动化脚本` 
 > 跨平台IP质量检测脚本，支持IPv4/IPv6双栈检测。整合Maxmind、IPinfo、AbuseIPDB等8家权威数据源进行风险评估，覆盖400+IP黑名单数据库。提供流媒体平台（TikTok/Netflix/Disney+等）解锁状态及多邮件服务商连通性检测。支持Docker部署，中英文双语界面，输出支持ANSI终端样式、JSON及纯文本，适用于网络环境评估与IP信誉查询。
@@ -3234,7 +3300,7 @@
 ## pbakaus/impeccable
 
 > [!info]
-> ⭐ 122,529 · Rust · 2026-12-06T00:03:00Z  
+> ⭐ 123,018 · Rust · 2026-12-07T00:09:29Z  
 > [GitHub](https://github.com/pbakaus/impeccable) · [Website](https://impeccable.style)  
 > `#AI智能体` `#前端设计` `#提示工程` `#设计系统` `#agent-skills` `#ai` `#anti-slop` `#design` `#slop` 
 > Impeccable 是一套面向 AI 助手的专业前端设计技能系统，包含 7 个领域参考文件（排版、色彩、动效、空间、交互、响应式、UX 文案）和 23 个设计命令。通过 27 条确定性反模式规则和 LLM 评审机制，帮助 AI 在代码生成中避免同质化模板，提供更专业、差异化的设计方案。支持 CLI 和浏览器插件，可在不调用 API 的情况下运行基础检测。
@@ -3244,7 +3310,7 @@
 ## daeuniverse/dae
 
 > [!info]
-> ⭐ 6,524 · Go · 2026-12-05T14:23:44Z  
+> ⭐ 6,525 · Go · 2026-12-06T06:37:10Z  
 > [GitHub](https://github.com/daeuniverse/dae)  
 > `#eBPF` `#流量分流` `#网络代理` `#透明代理` `#dae` `#ebpf` `#golang` `#policy-routing` `#sdwan` `#shadowsocks` `#transparent-proxy` `#v2ray` 
 > dae 是基于 eBPF 的 Linux 高性能透明代理方案，通过内核级流量分流实现真正的直连传输，性能损耗极低。作为 v2rayA 的继任者，支持按进程名、MAC 地址分流，具备自动节点测速切换、高级 DNS 解析及全锥型 NAT 等特性，覆盖主流代理协议。
@@ -3254,7 +3320,7 @@
 ## Anionex/banana-slides
 
 > [!info]
-> ⭐ 16,149 · Python · 2026-12-05T20:33:28Z  
+> ⭐ 16,151 · Python · 2026-12-06T13:14:49Z  
 > [GitHub](https://github.com/Anionex/banana-slides) · [Website](https://bananaslides.online)  
 > `#AI大模型` `#智能创作` `#演示文稿生成` `#自动化工具` `#ai-ppt-maker` `#ai-slide-builder` `#ai-slides` `#editable-pptx` `#llm` `#nanobananapro` `#ppt` `#ppt-generator` `#slides` `#text2image` 
 > 基于nano banana pro模型的原生AI PPT生成工具，支持一句话、大纲、页面描述三种方式快速创建演示文稿。内置模板上传和素材智能解析功能，允许用户通过自然语言口头修改指定页面区域，一键导出可编辑PPT。适用于教育、职场、汇报等多场景，降低PPT制作门槛。
@@ -3264,7 +3330,7 @@
 ## farion1231/cc-switch
 
 > [!info]
-> ⭐ 159,332 · Rust · 2026-12-06T00:04:10Z  
+> ⭐ 159,481 · Rust · 2026-12-06T23:48:56Z  
 > [GitHub](https://github.com/farion1231/cc-switch) · [Website](https://ccswitch.io)  
 > `#AI智能体` `#开发者工具` `#自动化工具` `#跨平台` `#ai-tools` `#claude-code` `#codex` `#deepseek-harness` `#desktop-app` `#grok` `#grokbuild` `#hermes` `#kimi-code` `#mcp` `#open-source` `#opencode` `#pi` `#provider-management` `#rust` `#skills` `#skills-management` `#tauri` `#wsl-support` 
 > 一款基于 Tauri 2 的跨平台桌面应用，统一管理 Claude Code、Codex、Gemini CLI 等多款 AI 编程助手，支持 API Key 配置、代理服务和会话管理，提升开发者使用多个 AI 编码工具的效率。
@@ -3274,7 +3340,7 @@
 ## jdx/mise
 
 > [!info]
-> ⭐ 36,822 · Rust · 2026-12-05T22:32:30Z  
+> ⭐ 36,837 · Rust · 2026-12-06T22:58:00Z  
 > [GitHub](https://github.com/jdx/mise) · [Website](https://mise.jdx.dev)  
 > `#工具版本管理` `#开发环境管理` `#环境变量` `#跨平台` 
 > mise-en-place 是一个开发环境管理工具，通过统一的 mise.toml 文件集中管理项目工具版本、环境变量和任务脚本。它支持 node、python、terraform 等数百种开发工具的安装与版本切换，并能在不同 shell 和 CI 环境中保持一致的开发环境。Rust 编写，高性能。
@@ -3284,7 +3350,7 @@
 ## BlockRunAI/ClawRouter
 
 > [!info]
-> ⭐ 6,677 · TypeScript · 2026-12-05T00:15:14Z  
+> ⭐ 6,677 · TypeScript · 2026-12-06T23:09:54Z  
 > [GitHub](https://github.com/BlockRunAI/ClawRouter) · [Website](https://www.npmjs.com/package/@blockrun/clawrouter)  
 > `#AI智能体` `#LLM路由` `#USDC微支付` `#x402协议` `#ai` `#ai-agents` `#anthropic` `#cost-optimization` `#deepseek` `#gemini` `#llm` `#llm-router` `#micropayments` `#openai` `#openclaw` `#smart-routing` `#stablecoin-payment` `#stablecoin-payments` `#usdc` `#x402` 
 > 专为自主AI智能体设计的开源LLM智能路由器。支持55+模型（OpenAI、Anthropic、DeepSeek等），通过15维度评分自动选择最优模型，路由延迟<1ms。核心突破：使用钱包签名替代API Key认证、通过x402协议实现USDC微支付，智能体无需注册账号或绑定信用卡即可独立运行。可降低AI API成本达92%，支持Base和Solana链的USDC结算。
@@ -3304,7 +3370,7 @@
 ## openai/tart
 
 > [!info]
-> ⭐ 8,175 · Swift · 2026-12-05T23:58:17Z  
+> ⭐ 8,185 · Swift · 2026-12-06T21:58:43Z  
 > [GitHub](https://github.com/openai/tart) · [Website](https://tart.run)  
 > `#Apple Silicon` `#CI/CD自动化` `#容器化` `#虚拟化工具` `#apple-silicon` `#automation` `#ci` `#fair-source` `#macos` `#tart` `#virtualization` `#virtualization-framework` 
 > Tart 是基于 Apple Virtualization.Framework 的虚拟化工具，可在 Apple Silicon 上运行 macOS 和 Linux 虚拟机。提供接近原生性能，支持从 OCI 容器注册表推送/拉取 VM，内置 Packer 插件实现自动化创建，无缝集成主流 CI 系统。Atlassian、Figma、Expo 等知名企业已将其用于 CI 自动化。
@@ -3314,7 +3380,7 @@
 ## agentscope-ai/QwenPaw
 
 > [!info]
-> ⭐ 38,515 · Python · 2026-12-05T17:45:06Z  
+> ⭐ 38,540 · Python · 2026-12-06T19:50:40Z  
 > [GitHub](https://github.com/agentscope-ai/QwenPaw) · [Website](http://qwenpaw.agentscope.io/)  
 > `#AI智能体` `#多渠道集成` `#本地部署` `#自动化工具` `#agent` `#agent-harness` `#agentscope` `#ai-agent` `#ai-agents` `#chatbot` `#harness-engineering` `#llm-tools` `#llms` `#loop-engineering` `#mcp` `#personal-ai-assistant` `#self-hosted` `#skills` `#super-agent` `#webui` 
 > QwenPaw是由agentscope-ai开发的开源个人AI助手，支持本地或云端一键部署，数据完全由用户掌控。内置调度、PDF/Office处理、新闻摘要等实用技能，支持多聊天渠道接入和多智能体协作，可通过自定义技能无限扩展功能。
@@ -3334,7 +3400,7 @@
 ## sindresorhus/pure
 
 > [!info]
-> ⭐ 14,482 · Shell · 2026-12-05T07:23:09Z  
+> ⭐ 14,486 · Shell · 2026-12-06T15:10:34Z  
 > [GitHub](https://github.com/sindresorhus/pure)  
 > `#Git集成` `#ZSH主题` `#命令行工具` `#终端美化` `#git` `#minimal` `#prompt` `#pure` `#shell` `#shell-prompt` `#shell-theme` `#terminal` `#theme` `#zsh` 
 > Pure 是一款极简、快速、美观的 ZSH 提示符主题，解决传统提示符杂乱缓慢的痛点。核心功能包括：Git 分支状态显示与异步检查、命令执行耗时提示、错误状态红色警示、SSH/容器环境识别、终端标题栏动态更新及 VI 模式指示。支持 npm、Homebrew 多方式安装，是 ZSH 用户提升终端体验的首选。
@@ -3344,7 +3410,7 @@
 ## zerobrewhq/zerobrew
 
 > [!info]
-> ⭐ 8,278 · Rust · 2026-12-05T17:11:31Z  
+> ⭐ 8,280 · Rust · 2026-12-06T18:35:19Z  
 > [GitHub](https://github.com/zerobrewhq/zerobrew)  
 > `#包管理器` `#开发工具` `#性能优化` `#跨平台` 
 > zerobrew 是实验性的 Homebrew 替代品，采用类 uv 架构实现 macOS 和 Linux 的包管理。通过并行下载、智能缓存等技术，实现比 Homebrew 快 3-5 倍的安装速度。支持 Brewfile 导入导出，完全兼容 Homebrew 生态，适合追求极速包管理体验的开发者。
@@ -3364,7 +3430,7 @@
 ## claration/feather
 
 > [!info]
-> ⭐ 5,304 · Swift · 2026-12-05T18:00:57Z  
+> ⭐ 5,308 · Swift · 2026-12-06T23:49:25Z  
 > [GitHub](https://github.com/claration/feather)  
 > `#Tweak注入` `#iOS侧载` `#应用签名` `#开发者工具` `#esign` `#ios` `#ipa` `#ipados` `#kravasign` `#sideload` `#sideloading` `#sign` `#signature` `#signer` `#signing` `#zsign` 
 > Feather是一款免费的iOS/iPadOS设备端应用管理安装工具，通过Apple开发者证书实现应用签名与侧载。支持AltStore仓库、应用信息查看、签名配置及tweak注入（.deb/.dylib）。界面简洁友好，无追踪隐私保护，完全开源免费。
@@ -3374,7 +3440,7 @@
 ## citation-style-language/styles
 
 > [!info]
-> ⭐ 3,946 · Ruby · 2026-12-04T00:37:11Z  
+> ⭐ 3,945 · Ruby · 2026-12-06T06:51:11Z  
 > [GitHub](https://github.com/citation-style-language/styles) · [Website](https://citationstyles.org/)  
 > `#XML规范` `#学术出版` `#引用格式化` `#自动化工具` `#bibliography` `#citation-style-language` `#citation-styles` `#citations` `#csl` `#hacktoberfest` 
 > CSL引用样式官方仓库，通过XML格式自动化学术文献的引用和参考文献格式化。该仓库被数十个第三方软件产品使用，由社区贡献并经过严格质量审核，为学术写作和出版提供标准化引用解决方案。
@@ -3384,7 +3450,7 @@
 ## voyager-crew/voyager
 
 > [!info]
-> ⭐ 20,833 · TypeScript · 2026-12-06T00:00:37Z  
+> ⭐ 20,857 · TypeScript · 2026-12-06T23:01:09Z  
 > [GitHub](https://github.com/voyager-crew/voyager) · [Website](https://voyager.nagi.fun/en)  
 > `#AI智能体` `#提示工程` `#浏览器插件` `#跨平台` `#ai-studio` `#browser-extension` `#bun` `#chat-management` `#chatgpt` `#chrome-extension` `#claude-ai` `#deepseek` `#dsh` `#edge-addon` `#firefox-addons` `#gemini` `#safari-extension` 
 > 跨浏览器扩展，集成Gemini、Claude、ChatGPT、DeepSeek等主流AI平台。核心功能为通用提示词管理器，可注入任意网页使用，支持DeepSeek Harness等工具站。提升AI对话效率的本地化增强方案。
@@ -3394,7 +3460,7 @@
 ## bggRGjQaUbCoE/PiliPlus
 
 > [!info]
-> ⭐ 21,796 · Dart · 2026-12-05T23:44:37Z  
+> ⭐ 21,840 · Dart · 2026-12-06T19:14:33Z  
 > [GitHub](https://github.com/bggRGjQaUbCoE/PiliPlus)  
 > `#Flutter` `#弹幕系统` `#视频客户端` `#跨平台` `#android` `#flutter` `#ios` `#linux-desktop` `#macos` `#windows` 
 > 基于 Flutter 构建的跨平台 B 站第三方客户端，兼容 Android/iOS/Windows/Linux/Pad 全端。支持弹幕、离线缓存、DLNA 投屏、AI 原声翻译、超分辨率、会员弹幕等进阶功能，提供完整的推荐、搜索、动态、评论与私信体验，是 B 站用户的轻量替代方案。
@@ -3414,7 +3480,7 @@
 ## ZeroLu/awesome-nanobanana-pro
 
 > [!info]
-> ⭐ 10,431 · N/A · 2026-12-05T10:20:33Z  
+> ⭐ 10,433 · N/A · 2026-12-06T21:35:00Z  
 > [GitHub](https://github.com/ZeroLu/awesome-nanobanana-pro) · [Website](https://cyberbara.com/seedance2.0?utm_source=banana)  
 > `#AI图像模型` `#AI图像生成` `#提示工程` `#提示词库` `#gemini` `#nanobanana` `#nanobanana-pro` `#nanobanana2` `#nanobananapro` `#prompt-engineering` `#prompt-guide` `#prompts` 
 > 这是一个专注于 Nano Banana Pro/Nano Banana 2 AI 图像模型的精选提示词库，汇集了来自 Twitter、微信、Replicate 等平台的高质量提示词。涵盖超写实人像、创意实验、电商虚拟场景、室内设计等多个应用场景，帮助用户充分发挥该 AI 模型的图像生成潜力。
@@ -3424,7 +3490,7 @@
 ## sinelaw/fresh
 
 > [!info]
-> ⭐ 9,671 · Rust · 2026-12-05T18:19:01Z  
+> ⭐ 9,678 · Rust · 2026-12-06T17:11:05Z  
 > [GitHub](https://github.com/sinelaw/fresh) · [Website](https://getfresh.dev/)  
 > `#LSP支持` `#代码编辑器` `#多光标编辑` `#终端IDE` `#ide` `#terminal-based` `#text-editor` 
 > Fresh 是一款现代化的终端文本编辑器，实现 VS Code/Sublime 级别的 IDE 功能却无需任何配置。具备命令面板、多光标编辑、LSP 语言服务、TypeScript 插件系统等高级特性，零学习曲线。支持大文件高速处理，多平台安装即用。
@@ -3444,7 +3510,7 @@
 ## pranshuparmar/witr
 
 > [!info]
-> ⭐ 23,558 · Go · 2026-12-05T19:27:21Z  
+> ⭐ 23,563 · Go · 2026-12-06T22:43:17Z  
 > [GitHub](https://github.com/pranshuparmar/witr) · [Website](https://pranshuparmar.github.io/witr/)  
 > `#交互式TUI` `#跨平台` `#运维自动化` `#cli` `#containers` `#devops` `#docker` `#freebsd` `#go` `#golang` `#incident-response` `#kubernetes` `#linux` `#macos` `#monitoring` `#observability` `#process-management` `#sysadmin` `#systemd` `#terminal` `#troubleshooting` `#tui` `#windows` 
 > witr 是一个进程因果追踪工具，解答「为什么这个进程在运行」。它能追溯进程的来源、启动方式和背后的系统链路（如 systemd、容器、shell 等），支持交互式 TUI 界面和跨平台单二进制部署，适用于系统调试、运维排查等场景。
@@ -3464,7 +3530,7 @@
 ## misskey-dev/misskey
 
 > [!info]
-> ⭐ 11,421 · TypeScript · 2026-12-05T10:21:47Z  
+> ⭐ 11,423 · TypeScript · 2026-12-06T12:40:49Z  
 > [GitHub](https://github.com/misskey-dev/misskey) · [Website](https://misskey-hub.net/)  
 > `#ActivityPub` `#去中心化社交网络` `#开源社交平台` `#联邦协议` `#activitypub` `#federation` `#fediverse` `#microblog` `#misskey` 
 > Misskey是一个完全免费开源的联邦社交媒体平台，支持去中心化微博客服务。采用ActivityPub协议与其他Fediverse平台互通，用户可自建实例或加入现有服务器。支持Docker部署、多语言界面，具备时间线、投票、频道等丰富功能，是主流社交平台的开源自托管替代方案。
@@ -3484,7 +3550,7 @@
 ## tw93/Mole
 
 > [!info]
-> ⭐ 77,280 · Shell · 2026-12-06T00:00:00Z  
+> ⭐ 77,397 · Shell · 2026-12-06T23:46:26Z  
 > [GitHub](https://github.com/tw93/Mole) · [Website](https://mole.fit)  
 > `#macOS系统维护` `#性能监控` `#磁盘清理工具` `#自动化运维` `#analyzer` `#appcleaner` `#clean` `#cleaner` `#cleanmymac` `#command-line` `#daisydisk` `#deepseek-harness` `#dsh-plugin` `#dsh-skill` `#gemini-cli-extension` `#istat` `#macos` `#macos-app` `#optimize` `#pearcleaner` `#sensei` `#shell` `#uninstall` `#windows` 
 > Mole是一款macOS系统深度清理与优化工具，整合CleanMyMac、AppCleaner、DaisyDisk和iStat Menus的核心功能于单一二进制文件。支持清理缓存、日志、浏览器残留和孤立数据，智能卸载应用及隐藏残留，磁盘可视化分析，实时监控系统CPU/GPU/内存/磁盘/网络状态。提供安全优先的设计，CLI免费开源。
@@ -3504,7 +3570,7 @@
 ## karakeep-app/karakeep
 
 > [!info]
-> ⭐ 31,053 · TypeScript · 2026-12-05T22:21:24Z  
+> ⭐ 31,073 · TypeScript · 2026-12-06T23:46:07Z  
 > [GitHub](https://github.com/karakeep-app/karakeep) · [Website](https://karakeep.com)  
 > `#AI大模型` `#信息归档` `#知识管理` `#自托管` `#bookmark-manager` `#bookmarks` `#bookmarks-manager` `#nextjs` `#react-native` `#read-it-later` `#self-hosted` 
 > Karakeep是一款自托管的"收藏一切"应用，支持保存链接、笔记、图片和PDF文档。通过AI实现自动标签和摘要生成，提供全文搜索、浏览器插件和移动端应用，支持本地模型部署。适合个人知识管理、信息归档和团队协作。
@@ -3514,7 +3580,7 @@
 ## kska32/ebooks
 
 > [!info]
-> ⭐ 7,615 · JavaScript · 2026-12-05T03:23:48Z  
+> ⭐ 7,616 · JavaScript · 2026-12-06T14:23:15Z  
 > [GitHub](https://github.com/kska32/ebooks) · [Website](https://kska32.github.io/ebooks/)  
 > `#学术资源` `#数字图书馆` `#知识共享` `#计算机科学` 
 > 一个规模庞大的开源电子书库，收藏约10万本经典书籍，涵盖历史、政治、心理、哲学、数学、计算机科学等领域。以PDF格式为主，通过Google Drive分发，并配有作者自建的WebApp搜索界面，方便用户快速检索和下载所需资源。
@@ -3544,7 +3610,7 @@
 ## sansan0/TrendRadar
 
 > [!info]
-> ⭐ 64,098 · TypeScript · 2026-12-06T00:00:35Z  
+> ⭐ 64,133 · TypeScript · 2026-12-06T23:47:34Z  
 > [GitHub](https://github.com/sansan0/TrendRadar) · [Website](https://sansan0.github.io/TrendRadar/)  
 > `#AI大模型` `#RSS订阅` `#多渠道推送` `#舆情监控` `#ai` `#bark` `#data-analysis` `#dingding` `#docker` `#email` `#feishu` `#hot-news` `#llm` `#mail` `#mcp` `#mcp-server` `#mcp-servers` `#news` `#ntfy` `#python` `#rss` `#trending-topics` `#web-search` `#wechat` 
 > TrendRadar 是一款 AI 驱动的舆情监控与热点追踪工具，聚合多平台内容与 RSS 订阅源，支持关键词精准筛选。集成 AI 智能筛选、翻译与简报生成功能，通过 MCP 架构实现自然语言对话分析与情感洞察。支持微信、飞书、钉钉、Telegram 等多渠道推送，30 秒即可 Docker 部署，数据本地或云端自持。
@@ -3594,7 +3660,7 @@
 ## nickrunning/wechat-selkies
 
 > [!info]
-> ⭐ 4,919 · Python · 2026-12-05T22:07:31Z  
+> ⭐ 4,947 · Python · 2026-12-06T23:20:40Z  
 > [GitHub](https://github.com/nickrunning/wechat-selkies) · [Website](https://hub.docker.com/r/nickrunning/wechat-selkies)  
 > `#Docker容器化` `#浏览器插件` `#跨平台` `#远程办公` `#docker` `#qq` `#vnc` `#web` `#wechat` 
 > 基于Docker和Selkies WebRTC技术，将微信/QQ客户端封装为浏览器可访问的网页应用。无需本地安装客户端，支持中文输入法和文件传输，可部署于服务器实现远程办公。兼容AMD64/ARM64架构，提供硬件加速和数据持久化功能。
@@ -3604,7 +3670,7 @@
 ## ducaale/xh
 
 > [!info]
-> ⭐ 8,323 · Rust · 2026-12-05T23:51:23Z  
+> ⭐ 8,337 · Rust · 2026-12-06T19:53:11Z  
 > [GitHub](https://github.com/ducaale/xh)  
 > `#API调试` `#HTTP客户端` `#Rust` `#命令行工具` `#api-testing` `#cli` `#developer-tools` `#http-client` `#rust` `#terminal` 
 > xh是一个用Rust编写的命令行HTTP请求工具，兼容HTTPie设计理念但性能更优。支持JSON、表单、原始数据等多种请求方式，提供彩色格式化的输出。跨平台支持（Linux/macOS/Windows/Android），可通过多种包管理器或预编译二进制文件安装，适合API调试与Web开发。
@@ -3614,7 +3680,7 @@
 ## containerd/nerdctl
 
 > [!info]
-> ⭐ 10,503 · Go · 2026-12-05T22:30:03Z  
+> ⭐ 10,505 · Go · 2026-12-06T22:17:46Z  
 > [GitHub](https://github.com/containerd/nerdctl)  
 > `#Docker兼容` `#rootless` `#容器运行时` `#镜像优化` `#containerd` 
 > nerdctl 是 containerd 的 Docker 兼容 CLI 工具，提供与 Docker 相同的命令行体验。支持 Docker Compose、rootless 无根运行、多种镜像懒加载技术（Stargz/Nydus/OverlayBD）、镜像加密（ocicrypt）和 P2P 分发（IPFS）。作为 containerd 非核心子项目，特别适合需要轻量级容器运行时、Kubernetes 调试及安全容器场景。
@@ -3634,7 +3700,7 @@
 ## immich-app/immich
 
 > [!info]
-> ⭐ 120,924 · TypeScript · 2026-12-05T23:46:58Z  
+> ⭐ 121,002 · TypeScript · 2026-12-07T00:01:50Z  
 > [GitHub](https://github.com/immich-app/immich) · [Website](https://immich.app)  
 > `#AI智能搜索` `#私有云相册` `#自托管方案` `#跨平台同步` `#backup-tool` `#flutter` `#google-photos` `#google-photos-alternative` `#javascript` `#mobile-app` `#nestjs` `#nodejs` `#photo-gallery` `#photos` `#photos-management` `#self-hosted` `#svelte` `#sveltekit` `#typescript` `#videos` 
 > 高性能自托管照片和视频管理方案，支持移动端自动备份、Web端管理及AI智能搜索（人脸识别、物体识别、CLIP）。具备去重、多用户相册、元数据查看、RAW格式支持、OAuth/API认证等功能，替代Google Photos的私有云选择。
@@ -3654,7 +3720,7 @@
 ## tympanix/Electorrent
 
 > [!info]
-> ⭐ 1,209 · TypeScript · 2026-12-02T04:07:14Z  
+> ⭐ 1,210 · TypeScript · 2026-12-06T22:30:36Z  
 > [GitHub](https://github.com/tympanix/Electorrent)  
 > `#桌面应用` `#自动化工具` `#跨平台` `#远程控制` `#bittorrent-client` `#magnet-link` `#qbittorrent` `#remote-control` `#rtorrent` `#torrent` `#torrent-files` `#torrent-management` `#transmission` `#utorrent` 
 > Electorrent是基于Electron的跨平台BT客户端远程控制工具，支持µTorrent、qBittorrent、rTorrent、Transmission等主流下载客户端。用户可通过桌面应用管理NAS、VPS、Seedbox上的种子任务，支持磁力链接处理、文件拖放、剪贴板粘贴、模糊搜索等功能，提供原生通知和自动更新。
@@ -3664,7 +3730,7 @@
 ## oauth2-proxy/oauth2-proxy
 
 > [!info]
-> ⭐ 15,431 · Go · 2026-12-05T02:07:11Z  
+> ⭐ 15,435 · Go · 2026-12-06T18:56:52Z  
 > [GitHub](https://github.com/oauth2-proxy/oauth2-proxy) · [Website](http://oauth2-proxy.github.io/oauth2-proxy/)  
 > `#OAuth2` `#OIDC` `#反向代理` `#身份认证` `#cloud-infrastructure` `#hacktoberfest` `#oauth2` `#oauth2-proxy` `#oidc` `#oidc-proxy` `#ssl` `#sso` 
 > OAuth2 Proxy 是一个用 Go 编写的开源反向代理，专注于为 Web 应用提供 OAuth2/OIDC 身份认证保护。它支持 Google、Azure、Microsoft Entra ID、GitHub 等多种身份提供商，可作为独立代理或中间件集成到现有基础设施中，并将用户详细信息（如用户名、组）作为 HTTP 头转发给上游应用。
@@ -3684,7 +3750,7 @@
 ## songguoxs/gpt4o-image-prompts
 
 > [!info]
-> ⭐ 3,896 · JavaScript · 2026-12-05T15:13:47Z  
+> ⭐ 3,896 · JavaScript · 2026-12-06T06:04:07Z  
 > [GitHub](https://github.com/songguoxs/gpt4o-image-prompts) · [Website](https://opennana.com/awesome-prompt-gallery/)  
 > `#AI图像创作` `#AI大模型应用` `#创意设计资源` `#提示工程` 
 > 这是一个高质量AI图像生成提示词精选库，支持GPT-4o/GPT-5/豆包等多模型，包含1000+精选案例，覆盖时尚摄影、产品广告、3D渲染、国风插画等多元风格。提供配套Web画廊展示、标签筛选搜索及结构化JSON数据集导出功能，方便开发者二次集成。持续更新维护，是AI图像创作的高效提示工程参考资源。
@@ -3694,7 +3760,7 @@
 ## dustinlyons/nixos-config
 
 > [!info]
-> ⭐ 3,655 · Nix · 2026-12-05T04:23:54Z  
+> ⭐ 3,656 · Nix · 2026-12-06T13:45:56Z  
 > [GitHub](https://github.com/dustinlyons/nixos-config)  
 > `#Nix Flakes` `#声明式包管理` `#开发环境模板` `#跨平台配置` `#agenix` `#dotfiles` `#emacs` `#home-manager` `#literate-configuration` `#macos` `#nix` `#nix-config` `#nix-darwin` `#nix-flake` `#nixos` `#nixos-configuration` 
 > 跨平台 Nix 配置模板，同时支持 macOS 和 NixOS。采用 Nix Flakes 实现声明式包管理，集成 Home Manager、disko 磁盘管理、agenix 密钥管理等工具。提供详细分步安装指南，适合从零开始搭建可复现开发环境。
@@ -3704,7 +3770,7 @@
 ## IdreesInc/Monocraft
 
 > [!info]
-> ⭐ 11,553 · Python · 2026-12-05T23:26:07Z  
+> ⭐ 11,561 · Python · 2026-12-06T20:25:39Z  
 > [GitHub](https://github.com/IdreesInc/Monocraft) · [Website](https://discord.gg/6yxE9prcNc)  
 > `#Minecraft` `#字体设计` `#开发工具` `#编程字体` `#font` `#fonts` `#homebrew` `#ligatures` `#minecraft` `#typeface` 
 > 一款以 Minecraft 游戏界面字体为蓝本设计的等宽编程字体，包含 1500+ 字形。支持编程连字（ligatures）、Minecraft 附魔语言，并提供 Windows、Mac、Linux 及网页端安装方式，适合游戏迷开发者使用。
@@ -3724,7 +3790,7 @@
 ## Gar-b-age/CookLikeHOC
 
 > [!info]
-> ⭐ 24,932 · JavaScript · 2026-12-05T15:06:56Z  
+> ⭐ 24,935 · JavaScript · 2026-12-06T19:33:31Z  
 > [GitHub](https://github.com/Gar-b-age/CookLikeHOC) · [Website](https://cooklikehoc.soilzhu.su)  
 > `#知识库` `#网页应用` `#美食菜谱` `#餐饮溯源` 
 > 这个仓库整理了老乡鸡菜品溯源报告中的所有菜品食谱，包含食材来源与烹饪流程。支持Docker部署和网页端访问，还提供AI绘制的手绘图版本。社区可贡献实拍图，是学习连锁餐饮标准化烹饪与食材管理的开源参考资源。
@@ -3744,7 +3810,7 @@
 ## OdysseusYuan/LKY_OfficeTools
 
 > [!info]
-> ⭐ 13,079 · C# · 2026-12-05T18:33:10Z  
+> ⭐ 13,080 · C# · 2026-12-06T10:31:07Z  
 > [GitHub](https://github.com/OdysseusYuan/LKY_OfficeTools) · [Website](Email: OdysseusYuan@foxmail.com)  
 > `#Office部署` `#Windows工具` `#办公自动化` `#桌面应用` `#access` `#email` `#excel` `#kms` `#lync` `#microsoft` `#msoffice` `#office` `#office-free` `#office365` `#onedrive` `#onenote` `#outlook` `#ppt` `#project` `#publisher` `#skype` `#teams` `#visio` `#word` 
 > LKY Office Tools 是一款 Windows 平台的一键自动化工具，可批量下载、安装 Microsoft Office 全套组件（Word、Excel、PPT、Outlook 等），并支持正版模式激活。工具自动识别系统架构，适配 x86/x64 环境，适用于 Windows 10(1703+) 系统。
@@ -3774,7 +3840,7 @@
 ## Orange-OpenSource/hurl
 
 > [!info]
-> ⭐ 19,478 · Rust · 2026-12-05T23:09:47Z  
+> ⭐ 19,494 · Rust · 2026-12-07T00:05:41Z  
 > [GitHub](https://github.com/Orange-OpenSource/hurl) · [Website](https://hurl.dev)  
 > `#API测试` `#HTTP客户端` `#命令行工具` `#自动化工具` `#api-testing` `#cli` `#curl` `#http` `#http-client` `#integration-testing` `#testing` `#testing-tools` 
 > Hurl是一个命令行工具，使用纯文本格式定义和运行HTTP请求。支持链式请求、值捕获、XPath/JSONPath断言，可测试REST、SOAP、GraphQL等API及HTML内容。具备性能测试、响应验证和CI/CD集成能力，支持多种报告格式输出。由Rust编写的高性能工具。
@@ -3784,7 +3850,7 @@
 ## musistudio/claude-code-router
 
 > [!info]
-> ⭐ 38,482 · TypeScript · 2026-12-05T22:51:35Z  
+> ⭐ 38,499 · TypeScript · 2026-12-06T23:50:44Z  
 > [GitHub](https://github.com/musistudio/claude-code-router) · [Website](https://ccrdesk.top/)  
 > `#AI编程工具` `#多提供商支持` `#开发者工具` `#模型路由` 
 > 基于 Claude Code 的模型路由工具，支持将请求动态分发至 OpenRouter、DeepSeek、Ollama、Gemini 等多种模型提供商。提供请求/响应转换器、动态模型切换、CLI 模型管理及 GitHub Actions 集成功能，让开发者灵活选择交互模型并保持与 Anthropic 更新的同步。
@@ -3804,7 +3870,7 @@
 ## samuelngs/apple-emoji-ttf
 
 > [!info]
-> ⭐ 1,667 · Python · 2026-12-05T18:26:15Z  
+> ⭐ 1,669 · Python · 2026-12-06T15:54:15Z  
 > [GitHub](https://github.com/samuelngs/apple-emoji-ttf) · [Website](https://getemojis.pages.dev)  
 > `#Emoji渲染` `#字体工具` `#系统定制` `#跨平台` `#apple-color-emoji` `#apple-emoji` `#emoji-fonts` `#emoji-for-everyone` `#emojis` `#linux` `#ttf` `#windows` 
 > 将 Apple 彩色 Emoji 字体转换为标准 TTF 格式，使 Linux 和 Windows 用户能使用 Apple 风格的彩色表情符号。支持 Debian、Fedora、Arch 等主流发行版及 Windows 系统，通过 fonttools 处理字体文件并提供 deb/rpm/arch 包安装。
@@ -3814,7 +3880,7 @@
 ## imDazui/Tvlist-awesome-m3u-m3u8
 
 > [!info]
-> ⭐ 30,563 · N/A · 2026-12-05T23:50:01Z  
+> ⭐ 30,574 · N/A · 2026-12-06T23:22:26Z  
 > [GitHub](https://github.com/imDazui/Tvlist-awesome-m3u-m3u8)  
 > `#IPTV直播源` `#多媒体播放` `#网络电视` `#运营商资源` `#awesome` `#iptv` `#iptv-channels` `#iptv-free` `#iptv-m3u8` `#iptv-playlist` `#kodi` `#kodi-addons` `#kodi-plugin` `#m3u` `#m3u8` 
 > 聚合8000+公开IPTV直播源的资源库，覆盖央视、卫视、地方台及全球多国频道。提供M3U/M3U8格式播放列表，支持各地区运营商IPTV直播源（电信、联通、移动、广电），含IPv6、4K高清、组播源及广播电台。适用于智能电视、网络盒子、电脑手机等设备，支持Kodi等播放器插件。
@@ -3824,7 +3890,7 @@
 ## WLJSTeam/wljs-notebook
 
 > [!info]
-> ⭐ 649 · Wolfram Language · 2026-12-04T13:24:02Z  
+> ⭐ 650 · Wolfram Language · 2026-12-06T04:13:19Z  
 > [GitHub](https://github.com/WLJSTeam/wljs-notebook) · [Website](https://wljs.io/)  
 > `#交互式计算` `#实时可视化` `#科学计算` `#跨平台` `#computational-science` `#gui` `#gui-application` `#interactive-visualizations` `#javascript-project` `#mathematica` `#notebook` `#plotting` `#ui` `#wolfram` `#wolfram-language` 
 > 开源Wolfram语言笔记本界面，基于免费Wolfram Engine运行，无需Mathematica订阅。支持数学排版输入、丰富媒体输出和实时交互可视化。融合Mathematica与Jupyter优点，采用Git友好的笔记本格式。跨平台支持（Windows/Linux/MacOS/浏览器），内置JavaScript沙箱，可导出独立可交互HTML。适合科学计算、数据可视化和数学教育。
@@ -3834,7 +3900,7 @@
 ## google/zx
 
 > [!info]
-> ⭐ 45,881 · JavaScript · 2026-12-05T01:14:27Z  
+> ⭐ 45,884 · JavaScript · 2026-12-06T22:03:08Z  
 > [GitHub](https://github.com/google/zx) · [Website](https://google.github.io/zx/)  
 > `#Shell 集成` `#脚本开发` `#自动化工具` `#跨平台` `#bash` `#child-process` `#cli` `#exec` `#javascript` `#nodejs` `#pipe` `#shell` `#spawn` 
 > Google 出品的脚本编写工具，通过 $`` 模板字符串语法在 JavaScript/TypeScript 中直接执行 shell 命令，简化 Node.js 原生 API 的使用。提供跨平台兼容、自动参数转义和多运行时支持（Node.js/Bun/Deno），让脚本开发兼具 Bash 的便捷与 JS 的强大能力。
@@ -3844,7 +3910,7 @@
 ## nilaoda/N_m3u8DL-RE
 
 > [!info]
-> ⭐ 9,176 · C# · 2026-12-05T18:17:19Z  
+> ⭐ 9,182 · C# · 2026-12-06T16:10:34Z  
 > [GitHub](https://github.com/nilaoda/N_m3u8DL-RE)  
 > `#多媒体处理` `#流媒体下载` `#视频下载工具` `#跨平台` `#dash` `#ffmpeg` `#hls` `#ism` `#live` `#m3u8` `#m3u8-downloader` `#mpd` `#recorder` 
 > N_m3u8DL-RE是一款跨平台流媒体下载工具，支持DASH/HLS/MSS协议，可下载点播和直播内容。它具备多线程并发下载、自动选择最佳音视频轨道、内置ffmpeg合并等功能，支持批量下载和自定义命名规则，兼容Windows/Linux/macOS。
@@ -3854,7 +3920,7 @@
 ## alienator88/Pearcleaner
 
 > [!info]
-> ⭐ 15,235 · Swift · 2026-12-05T22:17:40Z  
+> ⭐ 15,239 · Swift · 2026-12-06T22:34:15Z  
 > [GitHub](https://github.com/alienator88/Pearcleaner) · [Website](https://itsalin.com/appInfo/?id=pearcleaner)  
 > `#macOS系统工具` `#应用清理卸载` `#自动化工具` 
 > Pearcleaner 是一款开源 macOS 应用清理工具，支持应用卸载、孤立文件搜索、Homebrew 管理、架构剥离等十余种功能。采用 Swift 开发，提供拖放、CLI 和 Finder 扩展等交互方式，内置 Sentinel Monitor 实现自动后台清理，适合需要深度清理和维护 macOS 系统的用户。
@@ -3884,7 +3950,7 @@
 ## Nemo2011/bilibili-api
 
 > [!info]
-> ⭐ 4,144 · N/A · 2026-12-05T07:31:52Z  
+> ⭐ 4,143 · N/A · 2026-12-06T12:31:13Z  
 > [GitHub](https://github.com/Nemo2011/bilibili-api)  
 > `#Python异步编程` `#社交媒体API` `#网页爬虫` `#自动化工具` 
 > 哔哩哔哩API Python调用库，覆盖视频、直播、用户、番剧等400+接口。采用全异步架构，支持aiohttp/httpx/curl_cffi，提供代理绕过风控、AV/BV号互转、弹幕WebSocket连接等特色功能，适用于Bilibili数据采集与自动化交互场景。
@@ -3893,7 +3959,7 @@
 ## alsyundawy/Microsoft-Office-For-MacOS
 
 > [!info]
-> ⭐ 8,593 · Shell · 2026-12-05T12:29:18Z  
+> ⭐ 8,594 · Shell · 2026-12-06T02:46:04Z  
 > [GitHub](https://github.com/alsyundawy/Microsoft-Office-For-MacOS) · [Website](https://alsyundawy.github.io/Microsoft-Office-For-MacOS/)  
 > `#macOS` `#办公软件` `#自动化工具` `#跨平台` 
 > 这是一个为 macOS 用户提供的 Microsoft Office 安装工具，支持 Office LTSC 2021/2024 版本。项目整合了 Volume License 序列化包，简化了企业用户在 macOS 上的 Office 部署流程，同时兼容 Apple Silicon 和 Intel 处理器，覆盖从 macOS 10.6 到 14 的广泛系统版本。
@@ -3913,7 +3979,7 @@
 ## mbrlabs/Lorien
 
 > [!info]
-> ⭐ 6,908 · GDScript · 2026-12-05T02:20:41Z  
+> ⭐ 6,908 · GDScript · 2026-12-06T23:57:54Z  
 > [GitHub](https://github.com/mbrlabs/Lorien)  
 > `#数字笔记本` `#无限画布` `#矢量绘图` `#跨平台` `#drawing-app` `#godot-engine` `#infinite-canvas` `#note-taking` `#notebook` `#vector-graphics` `#whiteboard` 
 > Lorien 是一款基于 Godot 引擎的无限画布绘图/笔记应用，以矢量点集合存储笔触实现极小文件体积。提供自由画笔、橡皮擦、几何工具等多种绘图功能，支持无限撤销/重做、无限缩放、SVG 导出及绘图板压力感应。专为数字笔记本和头脑风暴设计，跨平台支持 Windows、Linux 和 macOS。
@@ -3932,7 +3998,7 @@
 ## miroslavpejic85/mirotalksfu
 
 > [!info]
-> ⭐ 3,176 · JavaScript · 2026-12-03T20:00:50Z  
+> ⭐ 3,177 · JavaScript · 2026-12-06T17:54:51Z  
 > [GitHub](https://github.com/miroslavpejic85/mirotalksfu) · [Website](https://sfu.mirotalk.com)  
 > `#WebRTC` `#实时通信` `#自托管` `#视频会议` `#collaboration` `#file-sharing` `#jitsi-alternative` `#live-streaming` `#mediasoup` `#mirotalk` `#nodejs` `#open-source` `#real-time-communication` `#rtmp` `#screen-sharing` `#self-hosted` `#sip` `#video-chat` `#video-conferencing` `#voip` `#webinar` `#webrtc` `#webrtc-sfu` `#zoom-alternative` 
 > MiroTalk SFU 是一个基于 mediasoup SFU 架构的自托管开源视频会议平台，支持实时音视频通话、屏幕共享、聊天和直播等功能。作为 Zoom/Google Meet 的开源替代方案，用户可在自有服务器部署，完全掌控数据隐私与基础设施，支持 Docker 快速部署。
@@ -3982,7 +4048,7 @@
 ## 9001/copyparty
 
 > [!info]
-> ⭐ 47,554 · Python · 2026-12-05T23:25:49Z  
+> ⭐ 47,566 · Python · 2026-12-06T23:57:49Z  
 > [GitHub](https://github.com/9001/copyparty) · [Website](https://copyparty.eu/)  
 > `#Python工具` `#多协议支持` `#文件服务器` `#断点续传` `#copyparty` `#file-server` `#file-sharing` `#file-upload-server` `#ftp-server` `#nas-frontend` `#tftp-server` `#webdav-server` 
 > copyparty是一款轻量级便携式文件服务器，仅需Python环境即可运行。它支持HTTP/WebDAV/SFTP/FTP/TFTP/SMB等多协议，实现断点续传加速上传、去重、媒体缩略图生成。功能涵盖ZIP打包下载、RSS/OPDS订阅、自毁上传、账户权限管理等，单文件部署，跨平台运行，是高效文件分享的利器。
@@ -3992,7 +4058,7 @@
 ## ReagentX/imessage-exporter
 
 > [!info]
-> ⭐ 5,802 · Rust · 2026-12-05T20:36:46Z  
+> ⭐ 5,808 · Rust · 2026-12-06T21:41:17Z  
 > [GitHub](https://github.com/ReagentX/imessage-exporter)  
 > `#Rust` `#数据备份` `#消息数据导出` `#跨平台工具` `#apple` `#backup` `#cli-app` `#export` `#imessage` `#reverse-engineering` 
 > 一款基于 Rust 的开源工具，可跨平台导出 iMessage 消息数据（支持 txt/html 格式及多媒体附件），并提供数据库诊断功能。该库支持解析所有 iMessage 特性，包括群聊、语音消息、Tapbacks 等，适合数据备份、迁移及合规存档场景。
@@ -4002,7 +4068,7 @@
 ## erweixin/langshift.dev
 
 > [!info]
-> ⭐ 1,133 · MDX · 2026-12-03T10:20:24Z  
+> ⭐ 1,132 · MDX · 2026-12-06T13:02:20Z  
 > [GitHub](https://github.com/erweixin/langshift.dev) · [Website](https://langshift.dev)  
 > `#AI辅助` `#多语言开发` `#对比学习` `#编程教育` `#code-comparison` `#interactive-learning` `#programming-language-learning` 
 > LangShift.dev 是专为开发者设计的编程语言对比学习平台，通过已知语言快速理解新语言。支持 JavaScript 与 Python、Rust、Go、Kotlin、C++、C 等语言的语法映射和概念对比，内置交互式编辑器和 AI 辅助内容生成，提供完整的模块化学习路径，帮助开发者高效构建多语言开发能力。
@@ -4022,7 +4088,7 @@
 ## lissy93/dashy
 
 > [!info]
-> ⭐ 27,154 · Vue · 2026-12-05T23:46:56Z  
+> ⭐ 27,165 · Vue · 2026-12-06T23:49:26Z  
 > [GitHub](https://github.com/lissy93/dashy) · [Website](https://dashy.to)  
 > `#Docker部署` `#个人仪表盘` `#状态监控` `#自托管服务` `#awesome` `#dashboard` `#docker` `#homelab` `#homepage` `#mit` `#nodejs` `#organization` `#productivity` `#pwa` `#self-hosted` `#startpage` `#vue` 
 > Dashy是一个自托管的个人仪表盘，可将所有自托管服务集中到一个界面统一访问。支持实时状态监控、动态小部件、丰富主题和图标、自定义布局、多语言及云备份功能。采用YAML配置，支持Docker一键部署，适合homelab爱好者和需要统一管理自托管应用的用户。
@@ -4032,7 +4098,7 @@
 ## CollegesChat/university-information
 
 > [!info]
-> ⭐ 5,098 · N/A · 2026-12-05T16:38:57Z  
+> ⭐ 5,099 · N/A · 2026-12-06T05:21:30Z  
 > [GitHub](https://github.com/CollegesChat/university-information) · [Website](https://colleges.chat)  
 > `#教育工具` `#社区协作` `#高校信息聚合` `#高考志愿` 
 > 社区协作收集中国高校真实生活细节的项目，填补招生信息空白。系统整理宿舍条件、作息要求、校园设施等25类影响生活质量的关键指标，帮助高考学生全面了解目标院校的实际就读体验。配套网站提供便捷查询，资料以Markdown格式开放共享，采用CC BY-NC-SA 4.0协议。
@@ -4042,7 +4108,7 @@
 ## srbhr/Resume-Matcher
 
 > [!info]
-> ⭐ 29,514 · Python · 2026-12-05T23:56:12Z  
+> ⭐ 29,521 · Python · 2026-12-06T20:42:06Z  
 > [GitHub](https://github.com/srbhr/Resume-Matcher) · [Website](https://resumematcher.fyi/)  
 > `#AI大模型` `#内容生成` `#求职工具` `#简历优化` `#applicant-tracking-system` `#ats` `#hacktoberfest` `#machine-learning` `#natural-language-processing` `#nextjs` `#python` `#resume` `#resume-builder` `#resume-parser` `#text-similarity` `#typescript` `#vector-search` `#word-embeddings` 
 > AI驱动的简历优化工具，支持本地Ollama或API连接LLM。用户上传主简历并粘贴目标职位描述，系统自动生成关键词建议、内容优化和求职信，支持PDF/DOCX导入导出，帮助求职者针对性提升简历匹配度。
@@ -4052,7 +4118,7 @@
 ## nohajc/anylinuxfs
 
 > [!info]
-> ⭐ 1,712 · Rust · 2026-12-04T09:48:42Z  
+> ⭐ 1,713 · Rust · 2026-12-06T11:15:24Z  
 > [GitHub](https://github.com/nohajc/anylinuxfs)  
 > `#存储加密` `#文件系统挂载` `#虚拟化技术` `#跨平台工具` `#bitlocker` `#btrfs` `#container` `#disk` `#disk-management` `#docker` `#encrypted-data` `#exfat` `#ext4` `#filesystem` `#linux` `#luks` `#lvm` `#macos` `#mount` `#ntfs` `#raid` `#virtualization` `#xfs` `#zfs` 
 > macOS工具，通过轻量级虚拟机和NFS协议，在Apple Silicon Mac上挂载ext4、btrfs、XFS、NTFS等任意Linux文件系统，支持LUKS/BitLocker加密、LVM、RAID、ZFS等高级存储配置。无需内核扩展，安全可靠，提供完整读写能力。
@@ -4102,7 +4168,7 @@
 ## dockur/macos
 
 > [!info]
-> ⭐ 21,798 · Shell · 2026-12-05T16:53:05Z  
+> ⭐ 21,898 · Shell · 2026-12-07T00:12:49Z  
 > [GitHub](https://github.com/dockur/macos)  
 > `#macOS` `#容器化` `#虚拟机` `#跨平台` `#docker` `#docker-container` `#mac` `#macos` `#macos-virtual-machine` `#macos-vm` `#macosx` `#osx` `#osx-virtual-machine` `#virtualization` 
 > 在Docker容器中运行macOS的开源虚拟化方案，通过KVM硬件加速实现高性能。支持macOS 11-15多个版本，提供网页端访问（端口8006）和VNC远程连接。兼容Docker Compose、Kubernetes等多种部署方式，支持自定义磁盘容量、CPU和内存配置。适合开发测试和跨平台体验场景。
@@ -4122,7 +4188,7 @@
 ## imsnif/diskonaut
 
 > [!info]
-> ⭐ 3,170 · Rust · 2026-12-04T21:26:35Z  
+> ⭐ 3,169 · Rust · 2026-12-06T19:37:54Z  
 > [GitHub](https://github.com/imsnif/diskonaut)  
 > `#Rust` `#磁盘可视化` `#运维自动化` `#cli` `#disk-space` `#navigator` `#terminal` `#visualization` 
 > diskonaut 是一款 Rust 编写的终端磁盘空间导航工具，可实时扫描指定路径并以树状图可视化展示空间占用情况，支持在扫描过程中浏览目录结构。内置文件删除功能，可追踪本次会话释放的磁盘空间。跨平台支持 Linux、macOS 和 Windows，提供多种安装方式。
@@ -4132,7 +4198,7 @@
 ## tech-shrimp/docker_image_pusher
 
 > [!info]
-> ⭐ 2,989 · N/A · 2026-12-05T19:19:07Z  
+> ⭐ 2,990 · N/A · 2026-12-06T15:45:36Z  
 > [GitHub](https://github.com/tech-shrimp/docker_image_pusher)  
 > `#Docker镜像同步` `#GitHub Actions自动化` `#跨平台工具` `#阿里云容器服务` `#aliyun` `#docker` `#docker-image` `#dockerhub` `#github-actions` 
 > 利用GitHub Actions自动化将DockerHub、gcr.io等国外镜像仓库的镜像同步到阿里云容器镜像服务，支持最大40GB的大型镜像和多架构镜像，自动处理镜像重名问题，适合国内服务器快速拉取镜像。
@@ -4142,7 +4208,7 @@
 ## dongyubin/DockerHub
 
 > [!info]
-> ⭐ 9,882 · N/A · 2026-12-05T09:55:56Z  
+> ⭐ 9,882 · N/A · 2026-12-06T19:03:55Z  
 > [GitHub](https://github.com/dongyubin/DockerHub) · [Website](https://www.wangdu.site/course/2109.html)  
 > `#Docker运维` `#容器化` `#开发工具` `#镜像加速` `#cloudflare` `#docker` `#docker-image` `#docker-registry` `#dockerhub` `#proxy` 
 > 整理2026年5月国内可用的Docker Hub镜像加速器列表，收录毫秒镜像、Docker Proxy、DaoCloud、阿里云、腾讯云等10余个可用源，并标注已失效的镜像站。帮助开发者解决Docker镜像拉取速度慢或无法访问的问题，提供即时的镜像源可用性参考。
@@ -4152,7 +4218,7 @@
 ## GraphiteEditor/Graphite
 
 > [!info]
-> ⭐ 28,135 · Rust · 2026-12-05T19:35:15Z  
+> ⭐ 28,148 · Rust · 2026-12-06T22:27:59Z  
 > [GitHub](https://github.com/GraphiteEditor/Graphite) · [Website](https://graphite.art)  
 > `#图形设计` `#矢量图形` `#节点式引擎` `#非破坏性编辑` `#2d-graphics` `#animation` `#art` `#creative-coding` `#design` `#graphic-design` `#graphics` `#graphics-editor` `#image-manipulation` `#image-processing` `#motion-design` `#motion-graphics` `#node-graph` `#photo-editor` `#procedural` `#procedural-drawing` `#procedural-generation` `#svg-editor` `#vector-graphics` 
 > Graphite是一款免费开源的2D内容创作工具，融合矢量与栅格图形处理能力。其核心是基于节点的程序化图形引擎，支持完全非破坏性编辑工作流程。结合图层合成与节点生成设计，可用于图形设计、数字绘画、实时运动图形和VFX合成等场景。
@@ -4162,7 +4228,7 @@
 ## datawhalechina/happy-llm
 
 > [!info]
-> ⭐ 35,214 · Jupyter Notebook · 2026-12-05T21:58:46Z  
+> ⭐ 35,220 · Jupyter Notebook · 2026-12-06T16:47:53Z  
 > [GitHub](https://github.com/datawhalechina/happy-llm) · [Website](https://datawhalechina.github.io/happy-llm/)  
 > `#AI大模型` `#LLM训练` `#Transformer架构` `#开源教程` `#agent` `#llm` `#rag` 
 > Datawhale推出的系统性LLM学习教程，从NLP基础逐步深入至大模型核心原理。涵盖Transformer架构、注意力机制、预训练语言模型等核心理论，并手把手实现LLaMA2模型，讲解预训练、SFT、LoRA/QLoRA微调全流程。配套RAG、Agent等前沿应用实战，完全免费开源。
@@ -4172,7 +4238,7 @@
 ## VueTorrent/VueTorrent
 
 > [!info]
-> ⭐ 7,074 · Vue · 2026-12-04T23:25:40Z  
+> ⭐ 7,076 · Vue · 2026-12-06T13:46:54Z  
 > [GitHub](https://github.com/VueTorrent/VueTorrent) · [Website](https://vuetorrent.github.io/demo)  
 > `#Vue.js` `#下载工具` `#响应式设计` `#暗色模式` `#bittorrent` `#frontend` `#qbittorrent` `#torrent` `#vue3-typescript-vite` `#vuejs3` `#vuetify3` `#webui` 
 > VueTorrent 是一个为 qBittorrent 打造的现代化 WebUI 界面，基于 Vue.js 3 和 Vuetify 3 构建。它提供美观的界面设计，支持桌面和移动端响应式布局，具备亮/暗色模式切换、键盘快捷键（包括 Mac keymap）、种子文件管理、选择性下载和内置种子搜索等丰富功能，是 qBittorrent 用户提升下载体验的优质选择。
@@ -4182,7 +4248,7 @@
 ## SuperNG6/Docker-qBittorrent-Enhanced-Edition
 
 > [!info]
-> ⭐ 1,262 · Python · 2026-12-05T21:20:45Z  
+> ⭐ 1,264 · Python · 2026-12-06T11:37:59Z  
 > [GitHub](https://github.com/SuperNG6/Docker-qBittorrent-Enhanced-Edition) · [Website](https://hub.docker.com/r/superng6/qbittorrentee)  
 > `#Docker容器` `#NAS下载` `#多平台` `#自动化工具` 
 > 专为群晖、威联通等NAS设备优化的qBittorrent增强版Docker镜像，支持x86-64、arm64、armhf全平台架构。采用usermapping技术以用户自身权限运行容器，内置400+条tracker并自动同步更新。核心亮点是屏蔽迅雷等吸血客户端，优化下载连接数，配合预置的优化配置文件和中文界面，显著降低部署复杂度。
@@ -4202,7 +4268,7 @@
 ## m1k1o/neko
 
 > [!info]
-> ⭐ 22,765 · Go · 2026-12-05T20:09:21Z  
+> ⭐ 22,769 · Go · 2026-12-06T06:15:29Z  
 > [GitHub](https://github.com/m1k1o/neko) · [Website](https://neko.m1k1o.net/)  
 > `#Docker 容器化` `#WebRTC` `#虚拟浏览器` `#远程访问` `#docker` `#golang` `#media-streaming` `#remote-control` `#remote-desktop` `#self-hosted` `#virtual-browser` `#vue` `#webrtc` 
 > Neko 是一个自托管的虚拟浏览器，运行在 Docker 容器中，通过 WebRTC 技术将桌面环境实时流传输到浏览器。它支持多人同时访问，可用于安全私密浏览、远程办公、观看派对和交互式演示等场景。作为 Rabb.it 的开源替代方案，Neko 提供了一个隔离的虚拟浏览环境，让用户在任何设备上都能获得完整的浏览器体验。
@@ -4212,7 +4278,7 @@
 ## oneclickvirt/ecs
 
 > [!info]
-> ⭐ 2,556 · Go · 2026-12-05T15:56:58Z  
+> ⭐ 2,559 · Go · 2026-12-06T19:13:12Z  
 > [GitHub](https://github.com/oneclickvirt/ecs) · [Website](https://t.me/+UHVoo2U4VyA5NTQ1)  
 > `#Go语言` `#服务器测试` `#跨平台` `#运维自动化` `#benchmark` `#benchmarks` `#darwin` `#docker` `#dsh-plugin` `#dsh-plugins` `#goecs` `#golang` `#linux` `#macos` `#windows` 
 > VPS融合怪服务器测评工具的 Go 语言实现版，主打零环境依赖。支持系统信息、CPU、内存、磁盘、流媒体解锁、IP质量、邮箱端口、三网回程等全方位测试。项目自研多个测试模块（basics、cputest、disktest、UnlockTests等），覆盖 amd64/arm64/mips 等多架构，兼容 Linux/Windows/MacOS/Android 等系统，是 VPS 商家筛选与性能评估的实用工具。
@@ -4262,7 +4328,7 @@
 ## zfile-dev/zfile
 
 > [!info]
-> ⭐ 10,888 · Java · 2026-12-05T18:18:37Z  
+> ⭐ 10,888 · Java · 2026-12-06T15:46:59Z  
 > [GitHub](https://github.com/zfile-dev/zfile) · [Website](https://www.zfile.vip)  
 > `#在线网盘` `#多存储源管理` `#文件预览` `#私有云盘` `#clouddisk` `#h2` `#h5ai` `#mysql` `#spring-boot` `#vue` 
 > ZFile 是一款面向个人和小团队的开源私有云盘程序，支持统一管理 S3、OneDrive、Google Drive、本地存储、FTP 等多种存储源。具备文件在线预览（图片、音视频、Office、3D文件）、直链生成、多用户权限控制等功能，采用响应式设计适配多种设备，提供 Docker 便捷部署。
@@ -4272,7 +4338,7 @@
 ## webserver-llc/angie
 
 > [!info]
-> ⭐ 2,634 · C · 2026-12-05T01:58:01Z  
+> ⭐ 2,635 · C · 2026-12-06T07:56:15Z  
 > [GitHub](https://github.com/webserver-llc/angie) · [Website](https://en.angie.software/angie/docs/)  
 > `#HTTP/3` `#Web服务器` `#反向代理` `#自动化工具` `#adc` `#apache` `#http` `#http3` `#https` `#load-balancer` `#nginx` `#quic` `#reverse-proxy` 
 > Angie 是从 nginx 分叉的高性能 Web 服务器，作为直接替代品兼容现有配置。由原 nginx 团队开发，在 nginx 1.29 基础上新增 HTTP/3 原生支持、自动 HTTPS (ACME)、简化的 location 配置及 RESTful API 监控等特性，适合需要现代协议支持和便捷运维的场景。
@@ -4292,7 +4358,7 @@
 ## copicseal/copicseal
 
 > [!info]
-> ⭐ 326 · TypeScript · 2026-11-28T23:34:38Z  
+> ⭐ 327 · TypeScript · 2026-12-06T14:25:20Z  
 > [GitHub](https://github.com/copicseal/copicseal) · [Website](https://copicseal.com)  
 > `#EXIF解析` `#图像处理` `#照片水印` `#跨平台桌面应用` `#copicseal` `#electron` `#exif` `#image-editor` `#image-frame` `#image-watermark` `#macos` `#photo-editor` `#photo-metadata` `#photography` `#tauri` `#watermark` `#windows` 
 > Copicseal（可图匠）是一款基于 EXIF 数据的图片边框水印工具，自动读取照片的快门速度、ISO、焦距等拍摄参数，生成专业级边框水印。支持自定义水印样式、位置、大小与透明度，提供实时预览和批量处理功能，跨平台支持 Windows 与 macOS，单文件安装零依赖，适合摄影师和内容创作者快速为照片添加参数水印。
@@ -4302,7 +4368,7 @@
 ## bin456789/reinstall
 
 > [!info]
-> ⭐ 14,384 · Shell · 2026-12-05T21:00:39Z  
+> ⭐ 14,388 · Shell · 2026-12-06T14:50:13Z  
 > [GitHub](https://github.com/bin456789/reinstall)  
 > `#VPS管理` `#系统重装` `#自动化工具` `#运维自动化` `#alpine` `#alpine-linux` `#boot` `#distro` `#linux` `#linux-distribution` `#liveos` `#netboot` `#netinst` `#netinstall` `#operating-systems` `#os` `#reinstall` `#shell-script` `#vps` `#windows` 
 > 一键 VPS 系统重装脚本，支持 Linux 19种发行版和 Windows 官方原版 ISO 重装。可实现任意方向系统互装（Linux↔Linux、Linux↔Windows），自动配置网络（支持静态/动态IP、纯IPv6），适配低内存环境，使用分区表ID精准识别硬盘，兼容 BIOS/EFI 引导和 ARM 架构。
@@ -4312,7 +4378,7 @@
 ## EasyTier/EasyTier
 
 > [!info]
-> ⭐ 15,300 · Rust · 2026-12-05T23:26:53Z  
+> ⭐ 15,330 · Rust · 2026-12-06T22:47:09Z  
 > [GitHub](https://github.com/EasyTier/EasyTier) · [Website](https://easytier.cn)  
 > `#去中心化网络` `#网络安全` `#网络隧道` `#跨平台` `#nat-traversal` `#p2p` `#rust` `#tailscale` `#vpn` `#zerotier` 
 > 基于 Rust 和 Tokio 构建的去中心化 mesh VPN 解决方案，支持 WireGuard 加密协议。具备高效 NAT 穿透、智能路由和零拷贝高性能传输能力，支持 Win/MacOS/Linux/Android 等多平台。提供 Web 管理界面和命令行工具，适用于跨地域安全互联、子网共享等场景。
@@ -4322,7 +4388,7 @@
 ## ForestOfLight/Construct
 
 > [!info]
-> ⭐ 49 · JavaScript · 2026-11-29T10:13:08Z  
+> ⭐ 50 · JavaScript · 2026-12-06T03:56:54Z  
 > [GitHub](https://github.com/ForestOfLight/Construct)  
 > `#Minecraft基岩版` `#建筑辅助` `#游戏辅助工具` `#自动化工具` `#mcpack` `#minecraft` `#minecraft-bedrock` `#minecraft-bedrock-edition` `#minecraft-bedrock-scripting-api` `#multiplayer` 
 > Construct是一款Minecraft基岩版生存建筑辅助模组，帮助玩家将创造模式建筑便捷转移到生存模式。核心功能包括智能方块放置、材料自动从箱子获取、分层建筑、结构管理和跨世界导入。玩家通过Construct菜单管理结构实例，支持结构块和命令保存建筑，大幅简化生存模式建筑流程。
@@ -4352,7 +4418,7 @@
 ## komari-monitor/komari
 
 > [!info]
-> ⭐ 7,467 · Go · 2026-12-06T00:03:36Z  
+> ⭐ 7,487 · Go · 2026-12-06T19:49:44Z  
 > [GitHub](https://github.com/komari-monitor/komari) · [Website](https://ss.akz.moe)  
 > `#Web仪表盘` `#自托管` `#轻量级` `#运维监控` `#monitoring` `#monitoring-tool` `#remote-control` 
 > Komari 是一款轻量级、自托管的服务器监控工具，通过 Web 界面实时展示服务器性能状态，采用轻量级 Agent 数据采集，支持 Docker、一键脚本、二进制等多途径部署，数据隐私完全自主可控，适合中小型服务器环境。
@@ -4362,7 +4428,7 @@
 ## moeru-ai/airi
 
 > [!info]
-> ⭐ 52,092 · TypeScript · 2026-12-05T23:04:38Z  
+> ⭐ 52,124 · TypeScript · 2026-12-06T23:31:45Z  
 > [GitHub](https://github.com/moeru-ai/airi) · [Website](https://airi.moeru.ai/docs/)  
 > `#AI智能体` `#游戏集成` `#自托管` `#语音交互` `#ai-companion` `#ai-vtuber` `#airi` `#digital-life` `#grok-companion` `#live2d` `#neuro-sama` `#neurosama` `#openclaw` `#vrm` `#vtuber` 
 > AIRI是一个自托管的AI虚拟角色项目，旨在复现Neuro-sama式的AI伴侣。支持实时语音对话、游戏互动（Minecraft、Factorio）等功能，可跨平台部署于Web、macOS和Windows系统，提供高度可定制的AI人格与交互体验。
@@ -4372,7 +4438,7 @@
 ## OpenListTeam/OpenList
 
 > [!info]
-> ⭐ 26,015 · Go · 2026-12-05T20:18:36Z  
+> ⭐ 26,039 · Go · 2026-12-06T19:57:59Z  
 > [GitHub](https://github.com/OpenListTeam/OpenList) · [Website](https://doc.oplist.org)  
 > `#云存储管理` `#开源分叉项目` `#文件共享平台` `#聚合网盘` `#alist` `#aliyunpan` `#baidupan` `#openlist` 
 > OpenList是AList的社区驱动分叉项目，旨在应对开源信任危机，维护开放生态。支持阿里云盘、OneDrive、Google Drive、S3等20+种存储后端的统一文件管理与访问。采用Go语言开发，遵循AGPL-3.0开源协议，提供Web界面和API，适合搭建私有网盘或统一文件访问平台。
@@ -4382,7 +4448,7 @@
 ## TakWolf/fusion-pixel-font
 
 > [!info]
-> ⭐ 3,565 · Python · 2026-12-05T08:40:48Z  
+> ⭐ 3,570 · Python · 2026-12-06T12:52:40Z  
 > [GitHub](https://github.com/TakWolf/fusion-pixel-font) · [Website](http://fusion-pixel-font.takwolf.com/)  
 > `#CJK字体` `#像素字体` `#开源字体` `#黑体风格` `#bitmap` `#bitmap-font` `#bitmap-fonts` `#chinese` `#chinese-simplified` `#chinese-traditional` `#cjk` `#cjk-font` `#cjk-fonts` `#font` `#fonts` `#japanese` `#korean` `#pixel` `#pixel-font` `#pixel-fonts` 
 > 缝合像素字体是一款开源的泛中日韩像素黑体字体，通过合并多个开源像素字体构建。支持8/10/12像素尺寸，提供等宽和比例两种模式，涵盖拉丁语、简繁体中文、日语和朝鲜语字形。采用SIL开放字体许可证，可免费用于个人和商业项目。
@@ -4392,7 +4458,7 @@
 ## muesli/duf
 
 > [!info]
-> ⭐ 15,410 · Go · 2026-12-05T21:53:21Z  
+> ⭐ 15,410 · Go · 2026-12-06T19:37:58Z  
 > [GitHub](https://github.com/muesli/duf)  
 > `#命令行工具` `#磁盘监控` `#系统工具` `#跨平台` `#cli` `#df` `#disk-space` `#disk-usage` `#filesystem` `#freebsd` `#hacktoberfest` `#linux` `#macos` `#openbsd` `#terminal` `#tui` `#user-friendly` `#windows` 
 > duf 是一款跨平台磁盘使用查看工具，可作为 df 命令的现代化替代品。支持 Linux、BSD、macOS、Windows 等多系统，提供用户友好的彩色输出，自动适配终端主题与宽度。可按需排序、过滤和分组设备，支持 JSON 格式输出，方便集成到自动化脚本中。
@@ -4412,7 +4478,7 @@
 ## mirai-mamori/Sakurairo
 
 > [!info]
-> ⭐ 4,083 · PHP · 2026-12-04T14:21:53Z  
+> ⭐ 4,084 · PHP · 2026-12-06T05:18:42Z  
 > [GitHub](https://github.com/mirai-mamori/Sakurairo) · [Website](https://docs.fuukei.org)  
 > `#AI辅助功能` `#WordPress主题` `#个人博客` `#多语言支持` `#ai-assisted` `#ai-assisted-reading` `#color-scheme` `#colorful` `#feature-rich` `#i18n` `#sakura` `#theme` `#user-friendly` `#well-rounded` `#wordpress` `#wordpress-theme` 
 > Sakurairo 是一款基于 Sakura 主题重构开发的 WordPress 主题，集成 AI 辅助阅读功能，提供多彩、友好的界面设计。支持中、英、日、法四种语言，适合个人博客和内容创作平台。采用 GPL V2.0 开源协议，基于 Codestar Framework 构建设置面板，具备无缝更新机制和活跃的社区支持。
@@ -4442,7 +4508,7 @@
 ## MarSeventh/CloudFlare-ImgBed
 
 > [!info]
-> ⭐ 7,020 · JavaScript · 2026-12-05T17:01:19Z  
+> ⭐ 7,022 · JavaScript · 2026-12-06T13:09:46Z  
 > [GitHub](https://github.com/MarSeventh/CloudFlare-ImgBed) · [Website](https://cfbed.sanyue.de)  
 > `#云存储` `#图片托管` `#无服务器` `#跨平台` `#asset-management` `#cloud-native` `#cloudflare-d1` `#cloudflare-r2` `#cloudflare-workers` `#edge-computing` `#image-gallery` `#image-hosting` `#imgbed` `#infra` `#media-server` `#multi-platform` `#serverless` `#uploader` 
 > 基于 Cloudflare 构建的开源无服务器文件托管解决方案，支持图片托管、安全存储与个人云盘功能。兼容 Docker、Workers 多端部署，集成 Cloudflare R2、S3、Telegram、Discord、WebDAV 等多存储渠道，提供 RESTful API 与 WebDAV 协议支持，实现跨平台文件管理。
@@ -4522,7 +4588,7 @@
 ## 0xHJK/music-dl
 
 > [!info]
-> ⭐ 4,550 · Python · 2026-12-04T00:00:08Z  
+> ⭐ 4,551 · Python · 2026-12-06T14:55:44Z  
 > [GitHub](https://github.com/0xHJK/music-dl)  
 > `#Python3` `#命令行工具` `#多源聚合` `#音乐下载` 
 > 基于Python3的命令行音乐搜索下载工具，聚合网易云、QQ音乐、酷狗、百度、虾米等多个音乐源，支持无损音乐和多线程搜索，具备去重排序、歌词封面下载、代理支持、过滤筛选及播放控制等功能。
@@ -4542,7 +4608,7 @@
 ## zellij-org/zellij
 
 > [!info]
-> ⭐ 36,520 · Rust · 2026-12-05T23:44:23Z  
+> ⭐ 36,551 · Rust · 2026-12-06T23:54:09Z  
 > [GitHub](https://github.com/zellij-org/zellij) · [Website](https://zellij.dev)  
 > `#Rust` `#多路复用器` `#开发者工具` `#终端工具` `#multiplexer` `#terminal` `#workspace` 
 > Zellij 是一个用 Rust 编写的现代终端工作空间/多路复用器，定位为 tmux 和 screen 的替代品。它遵循"不牺牲简洁性换取强大功能"的理念，提供多面板布局、浮动/堆叠窗格、深度定制、布局自动化、多人协作和 WebAssembly 插件系统。内置 Web 客户端可实现无终端访问。
@@ -4562,7 +4628,7 @@
 ## shadow1ng/fscan
 
 > [!info]
-> ⭐ 14,872 · Go · 2026-12-05T18:02:57Z  
+> ⭐ 14,873 · Go · 2026-12-06T21:33:43Z  
 > [GitHub](https://github.com/shadow1ng/fscan)  
 > `#内网渗透` `#弱口令爆破` `#漏洞扫描` `#自动化工具` `#fscan` `#scanner` `#scanning` `#sec` `#security` `#security-tools` 
 > Fscan是一款Go语言开发的一站式内网综合扫描工具，集成主机发现、端口扫描、服务识别、弱口令爆破、漏洞检测与利用等核心功能。支持28种服务爆破、133个常用端口、3139条指纹库，内置MS17-010/SMBGhost等高危漏洞POC。通过插件化架构、滑动窗口调度和正则预编译等优化，实现高效并发扫描，适用于内网渗透测试与安全评估。
@@ -4582,7 +4648,7 @@
 ## GopeedLab/gopeed
 
 > [!info]
-> ⭐ 28,900 · Go · 2026-12-05T23:30:12Z  
+> ⭐ 29,025 · Go · 2026-12-06T23:32:48Z  
 > [GitHub](https://github.com/GopeedLab/gopeed) · [Website](https://gopeed.com)  
 > `#Flutter` `#Go` `#下载工具` `#多协议支持` `#跨平台` `#android` `#bittorrent` `#cross-platform` `#download-manger` `#downloader` `#downloadmanager` `#ed2k` `#flutter` `#ftp` `#golang` `#hls-downloader` `#http` `#https` `#ios` `#m3u8-downloader` `#macos` `#magnet` `#torrent` `#ubuntu` `#windows` 
 > Gopeed（Go Speed）是一款由Golang和Flutter构建的高速下载器，支持HTTP、BitTorrent、Magnet、ed2k等多协议，覆盖Windows、MacOS、Linux全平台。除基础下载功能外，支持通过REST API和扩展插件系统进行高度定制化，满足从普通用户到开发者的多样化需求。
@@ -4592,7 +4658,7 @@
 ## userdocs/iperf3-static
 
 > [!info]
-> ⭐ 194 · Batchfile · 2026-12-05T19:40:56Z  
+> ⭐ 193 · Batchfile · 2026-12-06T17:00:44Z  
 > [GitHub](https://github.com/userdocs/iperf3-static)  
 > `#容器化部署` `#网络性能测试` `#跨平台` `#静态编译` `#cygwin` `#docker` `#iperf-server` `#iperf3` `#iperf3-linux-builds` `#iperf3-macosx-builds` `#iperf3-static` `#iperf3-windows-builds` `#linux` `#macos` `#static` `#windows` `#windows-10` `#windows-11` 
 > 提供 iperf3 网络性能测试工具的跨平台静态编译二进制文件，支持 Linux、Windows、MacOSX 及多种 CPU 架构。构建流程完全透明，从源码到发布全程可追溯，集成 Virustotal 安全扫描与 Zizmor 工作流审计，确保二进制文件安全可信。支持 Docker 镜像部署，适用于服务器网络带宽与延迟测试。
@@ -4622,7 +4688,7 @@
 ## Suxiaoqinx/Netease_url
 
 > [!info]
-> ⭐ 3,124 · Python · 2026-12-05T18:40:53Z  
+> ⭐ 3,126 · Python · 2026-12-06T15:55:03Z  
 > [GitHub](https://github.com/Suxiaoqinx/Netease_url) · [Website](https://www.toubiec.cn)  
 > `#API工具` `#Web服务` `#音乐下载` `#音频解析` 
 > 一款功能强大的网易云音乐解析工具，支持歌曲搜索、单曲/歌单/专辑解析及多音质下载（最高支持Hi-Res和超清母带）。提供Web界面和RESTful API两种使用方式，支持批量处理和Docker部署。工具需配合黑胶会员账号Cookie使用，可解析网易云音乐平台的高质量音频资源。
@@ -4632,7 +4698,7 @@
 ## ayangweb/BongoCat
 
 > [!info]
-> ⭐ 25,061 · Rust · 2026-12-05T21:21:49Z  
+> ⭐ 25,082 · Rust · 2026-12-06T20:25:29Z  
 > [GitHub](https://github.com/ayangweb/BongoCat) · [Website](https://github.com/ayangweb/Awesome-BongoCat)  
 > `#Tauri框架` `#互动桌宠` `#桌面美化` `#跨平台应用` `#bongo-cat` `#bongocat` `#cross-platform` `#desktop-app` `#desktop-pet` `#linux` `#macos` `#pet` `#pet-project` `#rust` `#tauri` `#tauri-app` `#windows` 
 > 基于 Tauri 框架开发的跨平台桌面宠物应用，模拟弹吉他的 Bongocat 卡通形象。用户敲击键盘或点击鼠标时，桌宠会做出相应的趣味动画反应，为枯燥的桌面操作增添互动乐趣。支持 Windows、macOS、Linux 三大主流系统。
@@ -4652,7 +4718,7 @@
 ## ente/ente
 
 > [!info]
-> ⭐ 30,856 · Dart · 2026-12-05T23:57:33Z  
+> ⭐ 30,890 · Dart · 2026-12-07T00:10:45Z  
 > [GitHub](https://github.com/ente/ente) · [Website](https://ente.com)  
 > `#云存储` `#端到端加密` `#跨平台应用` `#隐私安全` `#2fa` `#android` `#authy` `#e2ee` `#encryption` `#end-to-end-encryption` `#flutter` `#golang` `#google-photos` `#google-photos-alternative` `#ios` `#opensource` `#photos` `#privacy` `#privacy-tools` `#typescript` `#zero-knowledge` 
 > Ente 是一个完全开源的端到端加密云服务平台，提供照片存储、文件保管和双因素认证三大核心产品。支持 iOS/Android/Web/Linux/macOS/Windows 多平台，代码经 Cure53 等权威机构安全审计，可自托管部署。
@@ -4662,7 +4728,7 @@
 ## TapXWorld/ChinaTextbook
 
 > [!info]
-> ⭐ 85,558 · N/A · 2026-12-05T23:19:03Z  
+> ⭐ 85,610 · N/A · 2026-12-07T00:02:42Z  
 > [GitHub](https://github.com/TapXWorld/ChinaTextbook)  
 > `#K12教育` `#PDF教材` `#义务教育` `#教育资源` 
 > 中国K12及大学教材开源仓库，收录小学、初中、高中各年级数学等科目PDF教材。旨在打破教育资源垄断，促进教育公平，帮助海外华人子女学习国内教材，推动义务教育普及与教育资源均衡。
@@ -4672,7 +4738,7 @@
 ## ellite/Wallos
 
 > [!info]
-> ⭐ 8,953 · PHP · 2026-12-05T22:55:52Z  
+> ⭐ 8,960 · PHP · 2026-12-06T23:41:49Z  
 > [GitHub](https://github.com/ellite/Wallos) · [Website](https://wallosapp.com)  
 > `#AI智能体` `#自托管` `#订阅追踪` `#财务管理` `#budgeting` `#docker` `#finance` `#php` `#self-hosted` `#subscription-tracker` 
 > Wallos是一款开源自托管的个人订阅追踪工具，帮助用户可视化周期性支出、管理预算。支持多币种及汇率转换（Fixer API）、订阅Logo自动搜索、统计图表、多种通知渠道（邮件/Discord/Telegram等）。内置OIDC/OAuth认证和AI智能推荐（ChatGPT/Gemini/Ollama），保障数据隐私的同时提供智能化体验。
@@ -4740,7 +4806,7 @@
 ## donknap/dpanel
 
 > [!info]
-> ⭐ 4,192 · Go · 2026-12-06T00:03:19Z  
+> ⭐ 4,193 · Go · 2026-12-06T03:14:08Z  
 > [GitHub](https://github.com/donknap/dpanel) · [Website](https://dpanel.cc)  
 > `#可视化面板` `#容器管理` `#自动化运维` `#轻量化工具` `#1panel` `#1panel-appstore` `#ant-design` `#casaos-appstore` `#docker` `#docker-container` `#docker-deployment` `#docker-image` `#docker-management-tool` `#docker-panel` `#docker-tool` `#docker-ui` `#dockerfile` `#dpanel` `#go` `#portainer` `#react` 
 > DPanel 是一款轻量化 Docker/Podman 可视化管理面板，支持容器、镜像、网络等资源的图形化管理。它集成域名反向代理与 SSL 证书自动申请功能，提供标准版和精简版两种部署模式，支持一键 Docker 部署和脚本快速安装，适用于个人开发者及小型团队的容器运维场景。
@@ -4750,7 +4816,7 @@
 ## tsl0922/ttyd
 
 > [!info]
-> ⭐ 12,715 · C · 2026-12-05T22:42:09Z  
+> ⭐ 12,716 · C · 2026-12-06T09:18:37Z  
 > [GitHub](https://github.com/tsl0922/ttyd) · [Website](https://tsl0922.github.io/ttyd)  
 > `#Web技术` `#终端共享` `#跨平台` `#远程终端` `#openwrt` `#ssl` `#terminal` `#terminal-emulators` `#tty` `#ttyd` `#websocket` `#websockets` `#xterm` 
 > ttyd 是一个通过网络分享终端的命令行工具，基于 libuv 和 WebGL2 构建高性能 Web 终端。支持 SSL 加密、基础认证、ZMODEM 文件传输和 Sixel 图片输出，可运行任意命令并提供完整的跨平台支持（macOS、Linux、BSD、Windows、OpenWrt），适用于远程终端访问、技术演示和嵌入式设备管理。
@@ -4770,7 +4836,7 @@
 ## homer-dashboard/homer
 
 > [!info]
-> ⭐ 11,781 · Vue · 2026-12-05T15:33:31Z  
+> ⭐ 11,785 · Vue · 2026-12-06T22:30:09Z  
 > [GitHub](https://github.com/homer-dashboard/homer) · [Website](https://homer-demo.netlify.app/)  
 > `#Docker部署` `#服务器管理` `#自托管服务` `#静态网站` `#dashboard` `#hacktoberfest` `#homepage` `#self-hosted` `#toolbox` `#vuejs` 
 > Homer 是一个极简的静态服务器导航首页，通过 YAML 配置文件即可快速部署自托管服务聚合页面。支持模糊搜索、智能卡片、PWA 安装与多主题定制，零依赖、轻量快速。提供 Docker 一键部署，适合家庭实验室、NAS 或个人服务器的统一入口管理。
@@ -4790,7 +4856,7 @@
 ## louislam/uptime-kuma
 
 > [!info]
-> ⭐ 95,241 · JavaScript · 2026-12-06T00:03:32Z  
+> ⭐ 95,268 · JavaScript · 2026-12-07T00:03:14Z  
 > [GitHub](https://github.com/louislam/uptime-kuma) · [Website](https://uptime.kuma.pet)  
 > `#服务监控` `#状态页面` `#自托管工具` `#运维自动化` `#docker` `#monitor` `#monitoring` `#responsive` `#self-hosted` `#selfhosted` `#single-page-app` `#socket-io` `#uptime` `#uptime-monitoring` `#webapp` `#websocket` 
 > Uptime Kuma 是一款开源自托管监控工具，支持 HTTP/TCP/Ping/DNS 等多种协议监测，20秒间隔检测服务可用性。集成90+通知渠道，支持多语言和状态页面展示，提供美观的响应式界面和2FA安全认证，可通过 Docker 快速部署，适用于网站和服务的运维监控场景。
@@ -4800,7 +4866,7 @@
 ## hslr-s/sun-panel
 
 > [!info]
-> ⭐ 5,431 · Vue · 2026-12-05T02:35:34Z  
+> ⭐ 5,431 · Vue · 2026-12-06T19:20:12Z  
 > [GitHub](https://github.com/hslr-s/sun-panel) · [Website](http://doc.sun-panel.top)  
 > `#Docker部署` `#NAS工具` `#导航面板` `#服务器管理` `#docker` `#gin` `#golang` `#homelab` `#homepage` `#nas` `#navigationpage` `#raspberry-pi` `#self-hosted` `#startpage` `#synology` `#vue3` 
 > Sun-Panel是一款服务器/NAS导航面板，可作为浏览器首页使用。提供可视化配置、Iconify图标库集成、内网外网模式切换、多账号隔离等功能，支持Docker一键部署和ARM系统兼容。界面简洁美观，支持自定义JS/CSS，无外部数据库依赖，开源版本目前为v1.3.0。
@@ -4820,7 +4886,7 @@
 ## TheEssem/chuckya
 
 > [!info]
-> ⭐ 131 · Ruby · 2026-12-05T18:46:44Z  
+> ⭐ 132 · Ruby · 2026-12-06T11:54:06Z  
 > [GitHub](https://github.com/TheEssem/chuckya) · [Website](https://wetdry.world/@chuckya)  
 > `#Fediverse` `#Ruby on Rails` `#去中心化社交` `#开源社交网络` 
 > Chuckya 是 Mastodon Glitch Edition 的实验性分支，专注于引入前沿功能提升用户体验。支持表情反应、气泡时间线、GIF选择器等创新特性，提供可配置媒体限制和增强管理工具。作为向后兼容的替代方案，服务器管理员可轻松部署到任何实例。
@@ -4860,7 +4926,7 @@
 ## toeverything/AFFiNE
 
 > [!info]
-> ⭐ 82,477 · TypeScript · 2026-12-05T23:48:34Z  
+> ⭐ 82,522 · TypeScript · 2026-12-06T23:06:05Z  
 > [GitHub](https://github.com/toeverything/AFFiNE) · [Website](https://affine.pro)  
 > `#AI智能体` `#协作工具` `#开源` `#知识管理` `#app` `#crdt` `#editor` `#electron` `#knowledge-base` `#markdown` `#miro` `#notes` `#notion` `#notion-alternative` `#rust` `#rust-lang` `#rust-language` `#table` `#tableview` `#whiteboard` `#wiki` `#workspace` 
 > AFFiNE 是一款开源本地优先的新一代知识库工具，将文档编辑、白板画布与多视图数据库深度融合，同时支持规划、创作与整理功能。作为 Notion 和 Miro 的开源替代方案，它注重隐私保护，支持端到端加密、自托管部署及跨平台多人实时协作，并内置 AI 辅助写作和思维导图生成能力。
@@ -4900,7 +4966,7 @@
 ## dani-garcia/vaultwarden
 
 > [!info]
-> ⭐ 72,169 · Rust · 2026-12-05T23:20:01Z  
+> ⭐ 72,205 · Rust · 2026-12-06T22:57:14Z  
 > [GitHub](https://github.com/dani-garcia/vaultwarden)  
 > `#Rust` `#密码管理` `#自托管部署` `#轻量级服务器` `#bitwarden` `#bitwarden-rs` `#docker` `#rocket` `#rust` `#vaultwarden` 
 > Vaultwarden 是用 Rust 编写的非官方 Bitwarden 兼容服务器，原名 bitwarden_rs。完全兼容官方 Bitwarden 客户端，支持密码管理、加密存储等核心功能。相比官方服务资源占用更低，非常适合个人或小型组织自托管部署密码管理服务。
@@ -4910,7 +4976,7 @@
 ## bilibili/GPT-SoVITS
 
 > [!info]
-> ⭐ 64,418 · Python · 2026-12-05T16:56:44Z  
+> ⭐ 64,440 · Python · 2026-12-07T00:00:33Z  
 > [GitHub](https://github.com/bilibili/GPT-SoVITS)  
 > `#声音克隆` `#少样本学习` `#语音合成` `#跨语言TTS` `#text-to-speech` `#tts` `#vits` `#voice-clone` `#voice-cloneai` `#voice-cloning` 
 > GPT-SoVITS是哔哩哔哩开源的少样本语音克隆与TTS工具，仅需1分钟音频即可训练高质量模型。支持零样本推理（5秒样本）、跨语言合成（英日韩粤中文），集成WebUI工具链含语音分离、自动标注。推理速度极快，RTF达0.014（RTX 4090），提供Docker、Colab和Huggingface在线体验。
@@ -4920,7 +4986,7 @@
 ## tinyauthapp/tinyauth
 
 > [!info]
-> ⭐ 8,569 · Go · 2026-12-05T23:46:28Z  
+> ⭐ 8,572 · Go · 2026-12-06T21:52:34Z  
 > [GitHub](https://github.com/tinyauthapp/tinyauth) · [Website](https://tinyauth.app)  
 > `#OAuth/LDAP` `#代理中间件` `#自托管服务` `#身份认证` `#2fa` `#authentication` `#caddy` `#golang` `#middleware` `#nginx` `#oidc` `#selfhosted` `#sso` `#tinyauth` `#totp` `#typescipt` 
 > Tinyauth 是一个极致轻量的认证与授权服务器，支持 OAuth、LDAP 和细粒度访问控制。可作为中间件集成到 Traefik、Nginx、Caddy 等主流代理中实现零侵入式认证，也支持独立部署运行。提供 Docker 一键部署和多语言本地化支持，专为自托管环境和家庭实验室设计，是搭建轻量级身份认证服务的理想选择。
@@ -4940,7 +5006,7 @@
 ## Anduin2017/HowToCook
 
 > [!info]
-> ⭐ 104,564 · N/A · 2026-12-06T00:00:32Z  
+> ⭐ 104,596 · N/A · 2026-12-06T19:59:37Z  
 > [GitHub](https://github.com/Anduin2017/HowToCook) · [Website](https://howtocook.aiursoft.com)  
 > `#烹饪菜谱` `#生活指南` `#精准标准化` `#chinese` `#cookbook` `#cooking` `#dishes` `#recipes` 
 > 程序员发起的开源烹饪指南项目，用精准的形式化语言重写传统菜谱，解决描述模糊、材料缺失等痛点。涵盖素菜、肉菜、主食等分类及厨房技巧，支持 Web 可视化浏览和 Docker 本地部署，社区驱动持续更新。
@@ -4950,7 +5016,7 @@
 ## NapNeko/NapCatQQ
 
 > [!info]
-> ⭐ 12,958 · N/A · 2026-12-05T21:57:13Z  
+> ⭐ 12,960 · N/A · 2026-12-06T19:56:11Z  
 > [GitHub](https://github.com/NapNeko/NapCatQQ)  
 > `#协议实现` `#即时通讯` `#机器人框架` `#自动化工具` `#napcat` `#ncqq` `#onebot` `#onebot11` 
 > NapCatQQ 是基于 NTQQ 的现代化 QQ 机器人协议框架，提供完整的 Bot API 接口，支持消息收发、群组管理等核心功能。采用字符串类型处理 ID，支持 Stream API，可 Docker 部署，适合低内存环境持续运行。
@@ -4960,7 +5026,7 @@
 ## folke/snacks.nvim
 
 > [!info]
-> ⭐ 8,261 · Lua · 2026-12-05T18:29:37Z  
+> ⭐ 8,265 · Lua · 2026-12-06T22:13:47Z  
 > [GitHub](https://github.com/folke/snacks.nvim)  
 > `#Neovim插件` `#效率工具` `#编辑器增强` `#neovim-plugin` 
 > snacks.nvim 是 Neovim 的 QoL 插件集合，提供 30+ 独立模块，涵盖文件管理、Git 集成、UI 增强、调试工具等场景。核心亮点包括：文件浏览器、图片预览、LazyGit 集成、平滑滚动、状态栏美化等开箱即用功能，由知名 Neovim 开发者 folke 打造，高度模块化设计。
@@ -4980,7 +5046,7 @@
 ## sxyazi/yazi
 
 > [!info]
-> ⭐ 43,907 · Rust · 2026-12-05T23:30:30Z  
+> ⭐ 43,934 · Rust · 2026-12-06T23:45:05Z  
 > [GitHub](https://github.com/sxyazi/yazi) · [Website](https://yazi-rs.github.io)  
 > `#Rust异步` `#插件系统` `#文件管理` `#终端工具` `#android` `#asyncio` `#cli` `#command-line` `#concurrency` `#cross-platform` `#developer-tools` `#file-explorer` `#file-manager` `#filesystem` `#linux` `#macos` `#neovim` `#productivity` `#rust` `#terminal` `#tui` `#vim` `#windows` 
 > Yazi 是一款用 Rust 编写的极速终端文件管理器，基于异步 I/O 架构。它提供全异步任务调度、内置多终端图片预览、代码高亮、Lua 插件系统、虚拟文件系统及包管理器。支持多标签页、批量操作、Vim 风格交互，与 ripgrep、fd、fzf、zoxide 等工具深度集成。
@@ -4990,7 +5056,7 @@
 ## ScottSloan/Bili23-Downloader
 
 > [!info]
-> ⭐ 9,614 · Python · 2026-12-05T18:20:44Z  
+> ⭐ 9,643 · Python · 2026-12-06T23:23:12Z  
 > [GitHub](https://github.com/ScottSloan/Bili23-Downloader) · [Website](https://bili23.scott-sloan.cn/)  
 > `#媒体库管理` `#自动化工具` `#视频下载工具` `#跨平台` `#bili23` `#bilibili` `#bilibili-downloader` `#downloader` `#gui` `#linux` `#macos` `#pyside6` `#python` `#windows` `#wxpython` 
 > Bili23-Downloader 是一款基于 PySide6 的跨平台 B 站视频下载工具，采用 Fluent Design 现代 UI，支持 Windows、Linux、macOS。核心功能包括多线程加速下载、音视频流分离、弹幕字幕多格式获取、封面嵌入、NFO 元数据刮削（兼容 Kodi/Jellyfin/Emby），以及高度自定义的文件命名与分类规则。完全开源免费，基于 GPL-3.0 协议。
@@ -5000,7 +5066,7 @@
 ## mikavilpas/yazi.nvim
 
 > [!info]
-> ⭐ 1,910 · Lua · 2026-12-04T22:49:51Z  
+> ⭐ 1,909 · Lua · 2026-12-06T22:23:27Z  
 > [GitHub](https://github.com/mikavilpas/yazi.nvim)  
 > `#Neovim 插件集成` `#多插件协作` `#终端文件管理` `#编辑器增强工具` `#neovim` `#plugin` `#yazi` `#yazi-plugin` 
 > 一款将极速终端文件管理器 yazi 集成到 Neovim 的插件。在浮动窗口中打开 yazi，悬停文件自动高亮同步，支持多种打开方式（缓冲区、垂直/水平分割、新标签、quickfix）。深度集成 telescope、fzf-lua、snacks.picker 等主流插件，实现目录搜索替换、缓冲区智能同步。替代 netrw 作为目录浏览器，支持自定义键绑定和 yazi 插件管理。
@@ -5010,7 +5076,7 @@
 ## nvim-mini/mini.nvim
 
 > [!info]
-> ⭐ 9,702 · Lua · 2026-12-05T22:55:07Z  
+> ⭐ 9,702 · Lua · 2026-12-06T23:04:42Z  
 > [GitHub](https://github.com/nvim-mini/mini.nvim) · [Website](https://nvim-mini.org/mini.nvim/)  
 > `#Lua模块化` `#Neovim插件` `#编辑器增强` `#lua` `#mini-nvim` `#neovim` `#neovim-plugin` 
 > mini.nvim 是面向 Neovim 0.10+ 的 Lua 模块库，收录 40+ 独立功能模块（如补全、导航、文本编辑增强等）。每个模块可独立使用，共享统一配置接口和设计理念，零启动开销。是 Neovim 编辑器增强的"瑞士军刀"式解决方案。
@@ -5020,7 +5086,7 @@
 ## lukas-reineke/indent-blankline.nvim
 
 > [!info]
-> ⭐ 5,016 · Lua · 2026-12-05T16:01:09Z  
+> ⭐ 5,017 · Lua · 2026-12-06T05:44:31Z  
 > [GitHub](https://github.com/lukas-reineke/indent-blankline.nvim)  
 > `#Neovim插件` `#代码可视化` `#缩进引导` `#虚拟文本` `#hacktoberfest` `#indentation` `#neovim` `#neovim-plugin` `#vim` `#vim-plugin` 
 > 一款Neovim缩进引导线插件，利用虚拟文本特性渲染可视化缩进标识，不依赖conceal机制。支持treesitter作用域高亮、彩虹多色缩进、背景色填充等高级功能，可深度定制样式，与主流主题无缝兼容，显著提升代码层级结构的可读性和编辑体验。
@@ -5030,7 +5096,7 @@
 ## nvim-lua/kickstart.nvim
 
 > [!info]
-> ⭐ 31,742 · Lua · 2026-12-05T22:31:54Z  
+> ⭐ 31,745 · Lua · 2026-12-06T22:31:20Z  
 > [GitHub](https://github.com/nvim-lua/kickstart.nvim)  
 > `#Lua脚本` `#插件管理` `#编辑器配置` `#跨平台` 
 > kickstart.nvim 是 Neovim 的轻量级配置起点，采用单文件架构并提供完整文档。它不是发行版，而是帮助用户理解 Neovim 配置原理的起点模板。需要 ripgrep、fd-find、tree-sitter 等外部依赖，支持 Linux/Mac/Windows 多平台，安装简便。
@@ -5070,7 +5136,7 @@
 ## newsnext/newsnow
 
 > [!info]
-> ⭐ 22,665 · TypeScript · 2026-12-05T15:33:49Z  
+> ⭐ 22,681 · TypeScript · 2026-12-06T21:04:41Z  
 > [GitHub](https://github.com/newsnext/newsnow) · [Website](https://newsnow.busiyi.world)  
 > `#新闻聚合` `#网页爬虫` `#自动化工具` `#跨平台` `#elegant` `#news` 
 > 新闻聚合阅读平台，聚合多源实时热门资讯，提供简洁优雅的阅读界面。核心特性包括GitHub OAuth登录实现数据同步、自适应爬取间隔优化资源占用、30分钟智能缓存机制。支持MCP服务器扩展，可部署至Cloudflare Pages/Vercel或Docker容器化部署。
@@ -5080,7 +5146,7 @@
 ## LagrangeDev/Lagrange.Core
 
 > [!info]
-> ⭐ 3,094 · C# · 2026-12-05T02:31:29Z  
+> ⭐ 3,095 · C# · 2026-12-06T16:32:50Z  
 > [GitHub](https://github.com/LagrangeDev/Lagrange.Core)  
 > `#C#协议实现` `#OneBot标准` `#QQ机器人` `#即时通讯` `#csharp` `#ntqq` `#onebot11` `#qq-protocol` `#qqbot` 
 > Lagrange.Core是纯C#实现的NTQQ协议库，派生自Konata.Core，支持.NET 6/7。项目完整实现了QQ通信协议的核心功能，包括账号登录、消息收发、群聊私聊等，为开发者提供构建QQ机器人的底层基础设施，同时兼容OneBot标准。
@@ -5090,7 +5156,7 @@
 ## iDvel/rime-ice
 
 > [!info]
-> ⭐ 20,535 · Lua · 2026-12-05T15:19:37Z  
+> ⭐ 20,552 · Lua · 2026-12-06T23:32:09Z  
 > [GitHub](https://github.com/iDvel/rime-ice) · [Website](https://dvel.me/posts/rime-ice/)  
 > `#中文词库` `#离线应用` `#输入法工具` `#rime` `#rime-config` `#rime-custom` `#rime-schema` `#rime-squirrel` `#rime-weasel` 
 > 雾凇拼音是一份开箱即用的简体中文 Rime 输入法配置，支持全拼和双拼多种方案。它拥有长期维护的百万级精校词库、丰富的扩展功能（Emoji、模糊音、自动纠错、繁简转换等），并提供详细的配置注释。跨平台适配多款前端，隐私友好离线可用，是追求稳定、高效中文输入体验的理想选择。
@@ -5100,7 +5166,7 @@
 ## outloudvi/mw2fcitx
 
 > [!info]
-> ⭐ 462 · Python · 2026-12-02T07:12:34Z  
+> ⭐ 464 · Python · 2026-12-06T14:19:01Z  
 > [GitHub](https://github.com/outloudvi/mw2fcitx)  
 > `#Python` `#拼音转换` `#词库生成` `#输入法工具` `#fcitx5` `#mediawiki` `#pinyin` `#rime` 
 > 将MediaWiki百科词条转换为fcitx5/RIME输入法拼音词典的工具，支持从MediaWiki API或本地文件获取词条，通过pypinyin实现拼音转换，支持OpenCC繁简转换，可生成萌娘百科等中文百科网站的输入法词库。
@@ -5110,7 +5176,7 @@
 ## lxgw/LxgwWenKai
 
 > [!info]
-> ⭐ 27,390 · Python · 2026-12-05T21:06:01Z  
+> ⭐ 27,411 · Python · 2026-12-06T18:29:04Z  
 > [GitHub](https://github.com/lxgw/LxgwWenKai)  
 > `#中文字体` `#免费商用` `#屏幕阅读` `#开源字体` `#cjk` `#font` `#typeface` 
 > 霞鹜文楷是一款基于日本 Fontworks Klee One 衍生的开源中文字体，采用 OFL 1.1 开源协议免费商用。字体风格清新自然，适合屏幕阅读与正文排版。项目提供轻便版、GB版、TC版、韩文版及与西文字体合并版本等多变体，满足不同平台与场景需求。
@@ -5120,7 +5186,7 @@
 ## jeessy2/ddns-go
 
 > [!info]
-> ⭐ 17,652 · Go · 2026-12-05T19:33:17Z  
+> ⭐ 17,657 · Go · 2026-12-06T19:55:29Z  
 > [GitHub](https://github.com/jeessy2/ddns-go)  
 > `#动态域名解析` `#自动化工具` `#跨平台` `#运维自动化` `#alidns` `#baiduyun` `#cloudflare` `#ddns` `#ddns-go` `#dnspod` `#porkbun` 
 > DDNS-GO是一款简洁易用的动态域名解析工具，自动获取公网IPv4/IPv6地址并同步至阿里云、腾讯云、Cloudflare等20+主流域名服务商。支持多平台运行和Docker部署，可配置为系统服务后台运行，提供Web界面配置、日志查看和Webhook通知功能。
@@ -5150,7 +5216,7 @@
 ## jaywcjlove/awesome-mac
 
 > [!info]
-> ⭐ 120,288 · Swift · 2026-12-05T23:45:47Z  
+> ⭐ 120,352 · Swift · 2026-12-06T23:57:43Z  
 > [GitHub](https://github.com/jaywcjlove/awesome-mac) · [Website](https://git.io/macx)  
 > `#Apple平台` `#分类导航` `#效率工具` `#软件精选` `#app` `#apple` `#application` `#apps` `#awesome` `#awesome-list` `#awesome-mac` `#desktop-app` `#desktop-application` `#desktop-apps` `#list` `#mac` `#mac-osx` `#macos` `#macos-app` `#macos-apps` `#macosx` `#software` `#swift` `#swiftui` 
 > 精选 macOS 软件资源汇总项目，按类别系统整理开发、设计、效率、媒体、管理等各类优质应用，方便 macOS 用户发现和查找适合自己的工具软件。持续更新社区推荐的高质量应用。
@@ -5160,7 +5226,7 @@
 ## azahar-emu/azahar
 
 > [!info]
-> ⭐ 8,907 · C++ · 2026-12-05T22:34:01Z  
+> ⭐ 8,924 · C++ · 2026-12-06T17:23:23Z  
 > [GitHub](https://github.com/azahar-emu/azahar) · [Website](https://azahar-emu.org/)  
 > `#Nintendo 3DS` `#开源` `#游戏模拟器` `#跨平台` 
 > Azahar 是一款基于 Citra 的开源 3DS 模拟器，整合了 PabloMK7 的 Citra 分支和 Lime3DS 项目。支持 Windows、macOS、Android、Linux 全平台运行，提供 Flatpak、AppImage、APK 等多格式分发。旨在成为 3DS 模拟领域的标杆开源项目。
@@ -5180,7 +5246,7 @@
 ## nikitabobko/AeroSpace
 
 > [!info]
-> ⭐ 24,050 · Swift · 2026-12-05T22:02:36Z  
+> ⭐ 24,065 · Swift · 2026-12-06T23:42:32Z  
 > [GitHub](https://github.com/nikitabobko/AeroSpace) · [Website](https://nikitabobko.github.io/AeroSpace/guide)  
 > `#CLI工具` `#平铺布局` `#桌面工具` `#窗口管理器` `#apple` `#i3` `#i3wm` `#mac` `#macos` `#swift` `#tiling` `#tiling-window-manager` `#window-manager` 
 > AeroSpace是一款受i3启发的macOS平铺式窗口管理器，基于树形数据结构实现高效窗口布局。支持虚拟工作区模拟、多显示器管理、纯文本配置和CLI操作，无需禁用SIP即可运行，适合键盘驱动的高效工作流。
@@ -5190,7 +5256,7 @@
 ## studyzy/imewlconverter
 
 > [!info]
-> ⭐ 10,618 · C# · 2026-12-05T16:19:27Z  
+> ⭐ 10,623 · C# · 2026-12-06T20:44:41Z  
 > [GitHub](https://github.com/studyzy/imewlconverter)  
 > `#.NET` `#词库转换` `#跨平台` `#输入法工具` `#c-sharp` `#chinese-characters` `#converter` `#dotnet` `#dotnet-core` `#ime` 
 > 深蓝词库转换是一款开源免费的输入法词库转换工具，支持搜狗、百度、QQ、微软、Rime等超过20种输入法格式互转。具备批量转换、命令行模式和跨平台（Windows/Linux/MacOS）能力，基于.NET 10.0开发，为用户迁移和管理输入法词库提供高效便捷的解决方案。
@@ -5220,7 +5286,7 @@
 ## usememos/memos
 
 > [!info]
-> ⭐ 64,905 · TypeScript · 2026-12-06T00:02:53Z  
+> ⭐ 64,921 · TypeScript · 2026-12-06T20:22:59Z  
 > [GitHub](https://github.com/usememos/memos) · [Website](https://usememos.com)  
 > `#Markdown` `#知识管理` `#自托管` `#轻量级` `#docker` `#foss` `#go` `#markdown` `#memo` `#microblog` `#note-taking` `#notes` `#open-source` `#own-your-data` `#react` `#self-hosted` `#sqlite` `#timeline` 
 > Memos 是一款开源自托管笔记工具，专注于快速捕获与 Markdown 原生写作。采用轻量化架构设计，支持 Docker 一键部署，数据完全自主掌控。适合个人知识管理、日常笔记记录及团队协作场景，提供简洁高效的使用体验。
@@ -5230,7 +5296,7 @@
 ## jordanbaird/Ice
 
 > [!info]
-> ⭐ 30,162 · Swift · 2026-12-05T13:47:30Z  
+> ⭐ 30,171 · Swift · 2026-12-06T23:17:23Z  
 > [GitHub](https://github.com/jordanbaird/Ice) · [Website](https://icemenubar.app)  
 > `#Swift` `#桌面应用` `#菜单栏管理` `#macos` `#macos-app` `#menu-bar` `#menubar` `#menubar-app` `#status-bar` `#statusbar` `#swift` `#swiftui` `#utility` 
 > Ice 是一款功能强大的 macOS 菜单栏管理工具，支持隐藏/显示菜单栏项目、拖拽排序、自动重新隐藏和搜索功能。提供菜单栏外观定制（着色/阴影/边框）、快捷键支持、启动时运行和自动更新功能。需要 macOS 14+。
@@ -5240,7 +5306,7 @@
 ## javascript-tutorial/zh.javascript.info
 
 > [!info]
-> ⭐ 10,823 · HTML · 2026-12-05T06:21:54Z  
+> ⭐ 10,824 · HTML · 2026-12-06T10:45:41Z  
 > [GitHub](https://github.com/javascript-tutorial/zh.javascript.info) · [Website](https://zh.javascript.info)  
 > `#ECMAScript规范` `#JavaScript` `#前端开发` `#教程文档` `#chinese` `#javascript` `#tutorial` 
 > 现代 JavaScript 教程中文版，基于最新 ECMAScript 规范，涵盖从基础到高阶的完整知识体系。被 React 官方文档与 MDN 联合推荐，采用增强 Markdown 格式编写，支持本地预览。教程支持协作翻译，持续更新永久免费，是前端开发者系统学习 JavaScript 的权威资源。
@@ -5250,7 +5316,7 @@
 ## XIU2/TrackersListCollection
 
 > [!info]
-> ⭐ 32,502 · N/A · 2026-12-05T17:23:46Z  
+> ⭐ 32,510 · N/A · 2026-12-06T22:43:24Z  
 > [GitHub](https://github.com/XIU2/TrackersListCollection) · [Website](https://trackerslist.com)  
 > `#BT下载` `#P2P网络` `#下载加速` `#资源分享` `#aria2` `#aria2-format-tracker` `#bittorrent` `#bittorrent-trackers` `#qbittorrent` `#torrent` `#torrent-tracker` `#tracker` `#trackers` `#trackerslist` `#utorrent` 
 > 每日更新的 BitTorrent Tracker 精选列表，汇集全网优质 trackers。通过聚合高效追踪器可显著提升 BT 下载速度。项目提供 best/all/http/nohttp 等多种规格列表，支持 qBittorrent、Aria2、Transmission 等主流下载工具。数据托管于多 CDN 加速节点，下载链接稳定可靠。
@@ -5260,7 +5326,7 @@
 ## siyuan-note/siyuan
 
 > [!info]
-> ⭐ 47,553 · TypeScript · 2026-12-06T00:02:48Z  
+> ⭐ 47,567 · TypeScript · 2026-12-06T23:54:29Z  
 > [GitHub](https://github.com/siyuan-note/siyuan) · [Website](https://b3log.org/siyuan)  
 > `#本地优先` `#知识管理` `#笔记工具` `#隐私保护` `#agentic-ai` `#ai-agent` `#knowledge-base` `#local-first` `#markdown` `#mcp` `#mindmap` `#note-taking` `#self-hosted` `#siyuan` `#workspace` 
 > 思源笔记是一款隐私优先的个人知识管理系统，支持本地自托管和完全开源。采用TypeScript+Golang构建，具备块级笔记编辑、双向链接、知识图谱等核心功能。数据完全存储于本地，支持Docker部署及Windows/macOS/Linux多平台，满足用户重构思维与知识沉淀需求。
@@ -5290,7 +5356,7 @@
 ## geektutu/7days-golang
 
 > [!info]
-> ⭐ 17,032 · Go · 2026-12-05T13:31:29Z  
+> ⭐ 17,031 · Go · 2026-12-06T05:14:30Z  
 > [GitHub](https://github.com/geektutu/7days-golang) · [Website](https://geektutu.com/post/gee.html)  
 > `#Go语言` `#ORM框架` `#Web框架` `#分布式缓存` `#教学项目` `#golang` `#learning` `#scratch` `#starter-project` 
 > 7天用Go从零实现系列，通过手写Web框架Gee、分布式缓存GeeCache、ORM框架GeeORM、RPC框架GeeRPC，系统学习Go语言核心技术与框架底层实现。每个项目配套详细博客教程，适合作为Go语言进阶学习的实战指南。
@@ -5320,7 +5386,7 @@
 ## MoeKoeMusic/MoeKoeMusic
 
 > [!info]
-> ⭐ 7,369 · Vue · 2026-12-05T17:46:30Z  
+> ⭐ 7,378 · Vue · 2026-12-06T19:29:45Z  
 > [GitHub](https://github.com/MoeKoeMusic/MoeKoeMusic) · [Website](https://Music.MoeKoe.cn)  
 > `#Electron跨平台` `#Vue.js开发` `#桌面应用` `#音乐播放器` `#electron` `#kugou` `#linux` `#macos` `#moekoe` `#music` `#vue3` `#windows` 
 > MoeKoeMusic 是一款开源高颜值的酷狗音乐第三方客户端，基于 Vue.js + Electron 构建，支持 Windows、macOS、Linux 及 Web 四平台。采用官方服务器直连，可扫码/账号登录酷狗，解锁 VIP 歌曲，提供歌词显示、MV 播放、桌面歌词、主题切换等特性，并支持 Docker 部署与多语言界面。
@@ -5360,7 +5426,7 @@
 ## kha-white/manga-ocr
 
 > [!info]
-> ⭐ 2,843 · Python · 2026-12-05T16:35:04Z  
+> ⭐ 2,847 · Python · 2026-12-06T17:44:29Z  
 > [GitHub](https://github.com/kha-white/manga-ocr)  
 > `#AI大模型` `#动漫工具` `#日文OCR` `#计算机视觉` `#comics` `#computer-vision` `#deep-learning` `#japanese` `#manga` `#ocr` `#transformers` 
 > 基于Transformer Vision Encoder Decoder框架的日文OCR工具，专注识别日本漫画文字。支持竖排横排混排、振假名注音、图像叠加文字及多行一次性识别，兼容多种字体风格和低质量图像。提供Python API和剪贴板监控模式，可与Yomitan词典集成，用于日语学习和翻译场景。
@@ -5370,7 +5436,7 @@
 ## martpie/museeks
 
 > [!info]
-> ⭐ 2,145 · TypeScript · 2026-12-03T04:01:16Z  
+> ⭐ 2,144 · TypeScript · 2026-12-06T11:30:59Z  
 > [GitHub](https://github.com/martpie/museeks) · [Website](https://museeks.io)  
 > `#桌面应用` `#跨平台` `#轻量级` `#音乐播放器` `#cross-platform` `#electron` `#museeks` `#music` `#music-player` `#react` 
 > Museeks 是一款简洁轻量的跨平台音乐播放器，支持 mp3、flac、wav、ogg 等主流音频格式。采用 Tauri v2 + React.js 构建，提供播放列表、队列管理、随机/循环播放、封面显示、深色主题及播放速度调节等核心功能。支持 .m3u 导入导出，界面简洁直观，适合追求简约音乐体验的用户。
@@ -5380,7 +5446,7 @@
 ## libnyanpasu/clash-nyanpasu
 
 > [!info]
-> ⭐ 13,362 · Rust · 2026-12-05T13:43:32Z  
+> ⭐ 13,368 · Rust · 2026-12-06T16:44:46Z  
 > [GitHub](https://github.com/libnyanpasu/clash-nyanpasu) · [Website](https://nyanpasu.org)  
 > `#桌面应用` `#网络代理` `#规则配置` `#跨平台` `#clash` `#clash-meta` `#clash-nyanpasu` `#clash-rs` `#material-expressive` `#material-you` `#meow-rs` `#mihomo` `#react` `#rust` `#tauri-app` 
 > Clash Nyanpasu 是一个基于 Tauri 框架开发的 Clash GUI 桌面客户端，支持 Clash Premium、Mihomo、Clash Rust 三种内核。提供配置文件管理（YAML/JavaScript/Lua）、Provider 管理和 Material You 设计风格，支持 Windows、macOS、Linux 跨平台运行。
@@ -5400,7 +5466,7 @@
 ## certimate-go/certimate
 
 > [!info]
-> ⭐ 9,488 · Go · 2026-12-05T15:24:11Z  
+> ⭐ 9,491 · Go · 2026-12-06T20:50:56Z  
 > [GitHub](https://github.com/certimate-go/certimate) · [Website](https://docs.certimate.me)  
 > `#ACME协议` `#SSL证书管理` `#跨平台` `#运维自动化` `#acme` `#acme-client` `#automation` `#certbot` `#certificate` `#certificate-management` `#certificate-manager` `#certificates` `#devops` `#google-trust-services` `#https` `#https-certificate` `#lego` `#letsencrypt` `#self-hosted` `#ssl` `#ssl-cert` `#ssl-certificate` `#ssl-certificates` `#zerossl` 
 > Certimate是一款开源免费的自托管SSL证书管理工具，基于ACME协议实现证书申请、部署、续期、监控全流程自动化可视化。支持DNS-01和HTTP-01两种验证方式，兼容60+域名服务商和120+部署目标，零依赖运行，内存占用仅约16MB。
@@ -5410,7 +5476,7 @@
 ## syncthing/syncthing
 
 > [!info]
-> ⭐ 91,333 · Go · 2026-12-05T23:20:14Z  
+> ⭐ 91,383 · Go · 2026-12-07T00:07:52Z  
 > [GitHub](https://github.com/syncthing/syncthing) · [Website](https://syncthing.net/)  
 > `#Go语言` `#数据安全` `#文件同步` `#跨平台` `#go` `#p2p` `#peer-to-peer` `#synchronization` 
 > Syncthing是一款开源连续文件同步工具，使用Go语言开发，支持多设备间实时双向同步。采用BEP协议和TLS加密确保数据安全传输，强调防止数据丢失和未授权访问。具备自动运行、跨平台兼容特性，支持Docker部署，提供多平台GUI客户端。适用于个人隐私文件同步、团队协作等场景。
@@ -5430,7 +5496,7 @@
 ## c0re100/qBittorrent-Enhanced-Edition
 
 > [!info]
-> ⭐ 27,113 · C++ · 2026-12-06T00:00:31Z  
+> ⭐ 27,117 · C++ · 2026-12-06T17:23:10Z  
 > [GitHub](https://github.com/c0re100/qBittorrent-Enhanced-Edition) · [Website](https://github.com/c0re100/qBittorrent-Enhanced-Edition)  
 > `#C++/Qt` `#P2P下载` `#反吸血` `#跨平台` `#bittorrent` `#bittorrent-client` 
 > qBittorrent增强版，基于官方qBittorrent开发的BT下载客户端。主要功能包括自动封禁迅雷、百度、QQ等吸血客户端，可选封禁来自特定地区的未知peer，以及BitTorrent媒体播放器peer屏蔽。采用C++/Qt技术栈，支持Linux、macOS、Windows多平台分发。
@@ -5440,7 +5506,7 @@
 ## kando-menu/kando
 
 > [!info]
-> ⭐ 6,737 · TypeScript · 2026-12-06T00:05:59Z  
+> ⭐ 6,744 · TypeScript · 2026-12-06T23:57:00Z  
 > [GitHub](https://github.com/kando-menu/kando) · [Website](https://kando.menu)  
 > `#应用启动器` `#桌面效率工具` `#跨平台` `#饼菜单` `#cross-platform` `#electron` `#gestures` `#linux` `#macos` `#marking-menu` `#pie-menu` `#ux-design` `#windows` 
 > Kando 是一款跨平台饼菜单启动器，支持 Windows、macOS、Linux。通过鼠标、手写笔、触摸或游戏手柄触发径向菜单，可快速启动应用、模拟快捷键、打开文件。核心理念是提供极致的桌面操作效率，适合追求高效交互体验的用户。
@@ -5450,7 +5516,7 @@
 ## xiaye13579/BBLL
 
 > [!info]
-> ⭐ 17,518 · N/A · 2026-12-05T22:18:46Z  
+> ⭐ 17,515 · N/A · 2026-12-06T15:06:11Z  
 > [GitHub](https://github.com/xiaye13579/BBLL)  
 > `#API封装` `#Android TV` `#视频播放` `#跨平台` `#android` `#apk` `#bilibili` `#bilibili-client` `#bilibili-tv` `#tv` 
 > BBLL是一个基于B站官方API封装的第三方哔哩哔哩TV客户端，仅供学习交流使用。应用无任何破解行为，所有数据直接来源于B站官方接口，支持视频播放、评论浏览等核心功能。兼容Android 4.4至最新系统，通过Firebase和AppCenter仅收集设备信息与崩溃日志，不涉及个人信息。
@@ -5460,7 +5526,7 @@
 ## qidian55/bilibilitv1.6.6-repair
 
 > [!info]
-> ⭐ 2,649 · Smali · 2026-12-05T13:43:20Z  
+> ⭐ 2,648 · Smali · 2026-12-06T15:07:55Z  
 > [GitHub](https://github.com/qidian55/bilibilitv1.6.6-repair)  
 > `#客户端修复` `#直播弹幕` `#视频播放` `#视频流处理` 
 > 该项目对B站TV版1.6.6经典版本进行持续修复与维护，通过替换动态链接库、重写直播源逻辑等方式解决签名校验失效、视频源失效等问题。实现了dash/flv双格式视频流支持、直播弹幕播放、画质切换、云端进度同步等功能，并持续迭代至v8.0版本。适合怀念旧版界面且需稳定视频播放的用户。
@@ -5470,7 +5536,7 @@
 ## itwanger/toBeBetterJavaer
 
 > [!info]
-> ⭐ 17,878 · Java · 2026-12-05T09:18:53Z  
+> ⭐ 17,883 · Java · 2026-12-06T22:22:57Z  
 > [GitHub](https://github.com/itwanger/toBeBetterJavaer) · [Website](https://javabetter.cn)  
 > `#JVM` `#Java学习` `#学习路线` `#并发编程` `#面试指南` `#java` `#jvm` `#mysql` `#redis` `#springboot` 
 > 「二哥的Java进阶之路」是一份面向Java初学者到中级开发者的系统性学习指南，涵盖Java基础、并发编程、JVM、企业级开发及面试技巧。采用通俗幽默的写作风格，提供完整学习路线、在线阅读网站和配套星球社区。特点在于将复杂知识点讲得简单易懂，适合系统学习和面试准备。
@@ -5480,7 +5546,7 @@
 ## HEIGE-PCloud/DoIt
 
 > [!info]
-> ⭐ 942 · HTML · 2026-11-26T00:05:40Z  
+> ⭐ 943 · HTML · 2026-12-06T06:12:16Z  
 > [GitHub](https://github.com/HEIGE-PCloud/DoIt) · [Website](https://hugodoit.pages.dev)  
 > `#博客主题` `#数据可视化` `#文档站点` `#静态网站` `#hugo` `#hugo-blog-theme` `#hugo-theme` 
 > DoIt是一个基于Hugo的清洁优雅博客主题，继承自LoveIt等优秀主题并加以扩展。提供数学公式(KaTeX)、流程图(Mermaid)、数据可视化(ECharts)、音乐播放器等丰富功能，支持深色模式、全文搜索和多作者，适合技术博客与文档站点。
@@ -5490,7 +5556,7 @@
 ## HIllya51/LunaTranslator
 
 > [!info]
-> ⭐ 14,459 · C++ · 2026-12-05T23:57:54Z  
+> ⭐ 14,475 · C++ · 2026-12-06T23:46:36Z  
 > [GitHub](https://github.com/HIllya51/LunaTranslator) · [Website](https://lunatranslator.org/)  
 > `#机器翻译` `#游戏本地化` `#自动化工具` `#语言学习` `#galgame` `#ocr` `#reverse-engineering` `#translator` `#visual-novel` 
 > LunaTranslator是一款专为视觉小说设计的实时翻译工具，通过HOOK技术和OCR识别提取游戏文本，支持内嵌翻译到游戏中实现沉浸式体验。核心功能包括多引擎翻译集成（支持大语言模型）、日语分词注音、AnkiConnect联用学习、语音合成与识别。采用GPLv3开源许可，支持Windows 10/11及多种主机模拟器。
@@ -5510,7 +5576,7 @@
 ## iina/iina
 
 > [!info]
-> ⭐ 47,438 · Swift · 2026-12-05T22:57:54Z  
+> ⭐ 47,452 · Swift · 2026-12-06T19:21:26Z  
 > [GitHub](https://github.com/iina/iina) · [Website](https://iina.io)  
 > `#Swift开发` `#macOS应用` `#多媒体工具` `#视频播放` `#hacktoberfest` `#macos` `#mpv` `#swift` `#video` `#video-player` 
 > IINA是一款基于mpv的macOS现代视频播放器，专为macOS 11.0+设计。支持字幕、画中画、Touch Bar、播放列表及章节导航，提供独立音乐模式、视频缩略图和在线字幕搜索。采用Swift原生开发，界面高度可定制，支持键盘、鼠标、触控板手势控制，以及mpv脚本扩展功能。
@@ -5520,7 +5586,7 @@
 ## massgravel/Microsoft-Activation-Scripts
 
 > [!info]
-> ⭐ 202,193 · Batchfile · 2026-12-06T00:00:32Z  
+> ⭐ 202,302 · Batchfile · 2026-12-06T23:34:25Z  
 > [GitHub](https://github.com/massgravel/Microsoft-Activation-Scripts) · [Website](https://massgrave.dev)  
 > `#KMS` `#Windows工具` `#许可证绕过` `#软件激活` `#activator` `#hwid` `#kms` `#kms38` `#massgrave` `#massgravel` `#microsoft` `#microsoft365` `#office` `#office365` `#ohook` `#powershell` `#tsforge` `#windows` `#windows-10` `#windows-11` 
 > Microsoft Activation Scripts (MAS) 是一个开源的 Windows 和 Office 激活工具集，支持 HWID、Ohook、TSforge 和在线 KMS 等多种激活方式，并提供故障排除功能。
@@ -5542,7 +5608,7 @@
 ## MikeWang000000/Natter
 
 > [!info]
-> ⭐ 2,223 · Python · 2026-12-05T07:32:12Z  
+> ⭐ 2,224 · Python · 2026-12-06T09:12:58Z  
 > [GitHub](https://github.com/MikeWang000000/Natter)  
 > `#NAT穿透` `#Python` `#端口映射` `#网络工具` 
 > Natter 是一款专为全锥型 NAT 环境设计的端口穿透工具，可将局域网内的 TCP/UDP 端口暴露到公网。通过内置 STUN 服务器检测 NAT 类型，支持 iptables、nftables、socat 等多种转发方式，无需第三方依赖，纯 Python 实现。适用于远程访问、服务器托管、游戏联机等场景。
@@ -5591,7 +5657,7 @@
 ## mrkai77/Loop
 
 > [!info]
-> ⭐ 12,089 · Swift · 2026-12-05T18:27:26Z  
+> ⭐ 12,092 · Swift · 2026-12-06T19:28:51Z  
 > [GitHub](https://github.com/mrkai77/Loop)  
 > `#macOS` `#效率工具` `#桌面应用` `#窗口管理` `#macos` `#macos-app` `#menu` `#productivity` `#radial-menu` `#swift` `#swiftui` `#window-management` 
 > Loop 是一款 macOS 窗口管理工具，通过径向菜单和键盘快捷键简化窗口的移动、调整与布局操作。支持实时预览、循环操作和边缘隐藏功能，提供完全可定制的主题样式，兼容 macOS 13 及以上版本，显著提升多任务处理效率。
@@ -5631,7 +5697,7 @@
 ## golang101/golang101
 
 > [!info]
-> ⭐ 5,036 · HTML · 2026-12-05T08:31:30Z  
+> ⭐ 5,037 · HTML · 2026-12-06T12:48:04Z  
 > [GitHub](https://github.com/golang101/golang101) · [Website](https://gfw.go101.org)  
 > `#Go语言` `#性能优化` `#知识库` `#编程教学` `#book` `#go` `#golang` 
 > Go语言101是一套全面的Go编程知识库，涵盖基础知识、自定义泛型、性能优化和实用技巧四大模块。提供本地服务器阅读和离线电子书下载，支持多主题切换。由资深开发者从2016年持续维护，适合各水平开发者系统学习Go语言。
@@ -5651,7 +5717,7 @@
 ## microsoft/vcpkg
 
 > [!info]
-> ⭐ 27,665 · CMake · 2026-12-05T17:07:27Z  
+> ⭐ 27,664 · CMake · 2026-12-06T14:51:59Z  
 > [GitHub](https://github.com/microsoft/vcpkg)  
 > `#C++开发` `#依赖管理` `#包管理器` `#跨平台` `#c` `#cmake` `#cplusplus` `#cpp` `#libraries` `#package-manager` `#packages` `#vcpkg` `#visual-studio` `#windows` 
 > vcpkg 是由 Microsoft 维护的开源 C/C++ 包管理器，支持 Windows、Linux 和 macOS 三大平台。它提供丰富的开源库生态，支持 CMake、MSBuild 等主流构建系统，具备版本控制、二进制缓存和离线部署等企业级功能，可显著简化 C/C++ 项目的依赖管理。
@@ -5661,7 +5727,7 @@
 ## clash-verge-rev/clash-verge-rev
 
 > [!info]
-> ⭐ 162,679 · TypeScript · 2026-12-06T00:00:34Z  
+> ⭐ 162,837 · TypeScript · 2026-12-06T23:34:14Z  
 > [GitHub](https://github.com/clash-verge-rev/clash-verge-rev) · [Website](https://www.clashverge.dev)  
 > `#Rust` `#代理工具` `#桌面应用` `#跨平台` `#clash` `#clash-meta` `#clash-verge` `#linux` `#mac` `#mihomo` `#tauri-app` `#windows` 
 > 基于 Tauri 2 和 Rust 构建的 Clash.Meta 图形化代理客户端，支持 Windows/macOS/Linux 跨平台运行。内置 mihomo 内核，提供系统代理、TUN 虚拟网卡、配置管理、规则可视化和 WebDav 备份同步等功能，适合需要精细化代理配置的用户。
@@ -5691,7 +5757,7 @@
 ## yichengchen/ATV-Bilibili-demo
 
 > [!info]
-> ⭐ 3,202 · Swift · 2026-12-05T04:47:32Z  
+> ⭐ 3,204 · Swift · 2026-12-06T14:44:48Z  
 > [GitHub](https://github.com/yichengchen/ATV-Bilibili-demo)  
 > `#tvOS开发` `#弹幕系统` `#视频播放器` `#跨平台流媒体` 
 > 面向 Apple TV (tvOS) 平台的开源哔哩哔哩客户端 Demo，实现了完整的视频播放能力，包括 HDR 渲染、DASH 流媒体解码、实时弹幕系统及云视听投屏协议。内置二维码登录、直播流、排行榜、关注列表等核心功能，为 tvOS 开发者提供哔哩哔哩生态接入的参考实现。
@@ -5721,7 +5787,7 @@
 ## XiaoMengXinX/Music163bot-Go
 
 > [!info]
-> ⭐ 1,194 · Go · 2026-12-05T04:10:12Z  
+> ⭐ 1,196 · Go · 2026-12-06T09:30:11Z  
 > [GitHub](https://github.com/XiaoMengXinX/Music163bot-Go)  
 > `#Go语言` `#Telegram机器人` `#自动化工具` `#音乐下载` 
 > 一个用Go语言开发的Telegram音乐机器人，专注于网易云音乐。用户可通过它搜索歌曲、下载无损FLAC音频、嗅探分享链接并快速分享。核心亮点是采用yaegi框架实现动态扩展，支持自动更新、MD5校验和自动重试机制，提供稳定可靠的音乐获取服务。
@@ -5731,7 +5797,7 @@
 ## Hammerspoon/hammerspoon
 
 > [!info]
-> ⭐ 16,526 · Objective-C · 2026-12-05T08:19:41Z  
+> ⭐ 16,528 · Objective-C · 2026-12-06T18:43:26Z  
 > [GitHub](https://github.com/Hammerspoon/hammerspoon) · [Website](http://www.hammerspoon.org)  
 > `#Lua脚本` `#macOS工具` `#桌面自动化` `#系统控制` `#automation` `#hammerspoon` `#irc` `#lua` `#macos` `#mjolnir` `#objective-c` `#osx` 
 > Hammerspoon 是 macOS 平台强大的桌面自动化工具，通过 Lua 脚本引擎连接操作系统与用户。它提供丰富的扩展模块，可控制窗口管理、快捷键绑定、系统监控、剪贴板等 macOS 环境方方面面。用户编写 Lua 代码即可实现高度定制化的自动化工作流，是 Mjolnir 的功能增强分支。
@@ -5751,7 +5817,7 @@
 ## githubnext/monaspace
 
 > [!info]
-> ⭐ 19,929 · Shell · 2026-12-05T21:00:35Z  
+> ⭐ 19,932 · Shell · 2026-12-06T22:25:41Z  
 > [GitHub](https://github.com/githubnext/monaspace) · [Website](https://monaspace.githubnext.com)  
 > `#Texture Healing` `#代码字体` `#可变字体` `#开发者工具` `#font` `#fonts` `#monospace` `#monospaced` `#typography` 
 > GitHub Next 开发的创新代码字体超家族，包含5种可变轴字体系列，各具独特风格但度量完全兼容可自由混用。核心创新Texture Healing技术解决等宽字体纹理断裂问题，支持静态、变量及Nerd Fonts补丁等多元格式，提供出色的代码可视化体验。
@@ -5771,7 +5837,7 @@
 ## Loyalsoldier/geoip
 
 > [!info]
-> ⭐ 6,776 · Go · 2026-12-05T18:30:55Z  
+> ⭐ 6,779 · Go · 2026-12-06T22:05:40Z  
 > [GitHub](https://github.com/Loyalsoldier/geoip)  
 > `#GeoIP数据库` `#分流规则` `#多格式转换` `#网络代理` `#anti-censorship` `#anticensorship` `#clash` `#geoip` `#gfw` `#hysteria` `#ipv4` `#ipv6` `#maxmind` `#mihomo` `#nginx` `#proxy` `#quantumultx` `#routing` `#shadowrocket` `#sing-box` `#surge` `#trojan-go` `#v2ray` `#xray` 
 > GeoIP 增强版工具，自动生成适用于 V2Ray、Xray-core、sing-box、mihomo、Clash、Surge 等代理软件的多种 GeoIP 数据库格式文件。基于 MaxMind GeoLite2 数据增强，新增 cloudflare、google、telegram 等特殊类别，并使用 gaoyifan/china-operator-ip 优化中国大陆 IP 数据。每周四自动更新，支持 CLI 定制。
@@ -5781,7 +5847,7 @@
 ## microsoft/ML-For-Beginners
 
 > [!info]
-> ⭐ 92,642 · Jupyter Notebook · 2026-12-05T21:01:30Z  
+> ⭐ 92,653 · Jupyter Notebook · 2026-12-07T00:02:33Z  
 > [GitHub](https://github.com/microsoft/ML-For-Beginners)  
 > `#入门学习` `#微软技术` `#教程课程` `#机器学习教育` `#data-science` `#education` `#machine-learning` `#machine-learning-algorithms` `#machinelearning` `#machinelearning-python` `#microsoft-for-beginners` `#ml` `#python` `#r` `#scikit-learn` `#scikit-learn-python` 
 > 微软出品的机器学习入门课程，12周系统学习路径包含26节课程与52个随堂测验。涵盖经典机器学习核心算法与实践应用，支持50+语言翻译，适合零基础学习者构建完整ML知识体系。
@@ -5811,7 +5877,7 @@
 ## faceair/clash-speedtest
 
 > [!info]
-> ⭐ 1,007 · Go · 2026-12-05T13:31:28Z  
+> ⭐ 1,010 · Go · 2026-12-06T15:35:01Z  
 > [GitHub](https://github.com/faceair/clash-speedtest)  
 > `#测速工具` `#网络代理` `#自动化工具` `#运维自动化` `#clash` `#mihomo` 
 > 基于 Clash/Mihomo 内核的代理节点测速工具，可直接读取配置文件或订阅地址进行节点速度测试。支持多协议代理类型，提供延迟、带宽、丢包率等多维度测试指标，支持正则过滤节点和自动筛选优质节点，适用于 OpenWRT 等路由环境。
@@ -5831,7 +5897,7 @@
 ## Rabbit-Spec/Surge
 
 > [!info]
-> ⭐ 3,820 · JavaScript · 2026-12-04T17:19:47Z  
+> ⭐ 3,820 · JavaScript · 2026-12-06T14:04:54Z  
 > [GitHub](https://github.com/Rabbit-Spec/Surge)  
 > `#Surge配置` `#iOS工具` `#分流规则` `#网络代理` 
 > Surge网络代理工具的自用配置文件仓库，包含分流规则、重写规则及JavaScript脚本。集成blackmatrix7和iRingo等公开脚本库，实现广告拦截、代理分流及Apple服务解锁等功能。专为iOS平台设计，提供稳定版配置和模块供用户参考使用。
@@ -5841,7 +5907,7 @@
 ## UnblockNeteaseMusic/server
 
 > [!info]
-> ⭐ 7,882 · JavaScript · 2026-12-05T16:12:18Z  
+> ⭐ 7,884 · JavaScript · 2026-12-06T14:41:26Z  
 > [GitHub](https://github.com/UnblockNeteaseMusic/server)  
 > `#代理工具` `#自动化工具` `#跨平台` `#音乐解锁` `#hacktoberfest` 
 > 增强版网易云音乐解锁工具，通过代理技术解决歌曲地区限制和变灰问题。支持多音源自动替换、HTTP/HTTPS 代理及 PAC 代理模式，可作为系统代理使用。提供 Docker、Node.js 直接运行、Windows 服务等多种部署方式，兼容 Android Xposed 和 OpenWrt 插件。
@@ -5851,7 +5917,7 @@
 ## mack-a/v2ray-agent
 
 > [!info]
-> ⭐ 22,555 · Shell · 2026-12-05T14:28:30Z  
+> ⭐ 22,553 · Shell · 2026-12-06T19:41:25Z  
 > [GitHub](https://github.com/mack-a/v2ray-agent) · [Website](https://www.v2ray-agent.com)  
 > `#Shell脚本` `#VPS部署` `#网络代理` `#自动化工具` `#cloudflare` `#grpc-cloudflare` `#httpupgrade` `#hysteria2` `#nginx` `#reality` `#reality-grpc` `#shell` `#sing-box` `#trojan` `#trojan-grpc` `#tuic-v5` `#v2ray` `#vless` `#vmess` `#websockettlscdn-cloudflare-ip` `#xray` `#xray-core` `#xray-install` `#xtls-rprx-vision` 
 > 集成Xray、sing-box等核心的代理协议一键部署脚本，支持VLESS、VMess、Trojan、Hysteria2、Tuic等8种协议，自动申请续订TLS证书，提供订阅链接生成、流量分流与域名管理功能，适用于VPS网络代理和流媒体解锁场景。
@@ -5861,7 +5927,7 @@
 ## dndx/phantun
 
 > [!info]
-> ⭐ 2,428 · Rust · 2026-12-05T09:56:51Z  
+> ⭐ 2,428 · Rust · 2026-12-06T17:00:45Z  
 > [GitHub](https://github.com/dndx/phantun)  
 > `#Rust` `#流量混淆` `#网络工具` `#防火墙穿透` 
 > Phantun是一个轻量级UDP转TCP混淆器，可将UDP流量伪装成TCP流以穿透L3/L4防火墙和NAT限制。它采用100%安全Rust编写，保留UDP的无重传、无流量控制特性，性能优异且支持多核扩展。适用于UDP被封锁但TCP可达的网络环境。
@@ -5911,7 +5977,7 @@
 ## Cute-Dress/Dress
 
 > [!info]
-> ⭐ 3,482 · Python · 2026-12-05T18:59:51Z  
+> ⭐ 3,486 · Python · 2026-12-06T14:10:24Z  
 > [GitHub](https://github.com/Cute-Dress/Dress)  
 > `#Git学习` `#协作实践` `#开源社区` `#新手入门` 
 > 一个以女装照片为主题的 Git 学习社区项目，帮助零基础用户通过提交 PR 实践掌握克隆、创建分支、提交代码和合并请求的完整 Git/GitHub 工作流程。无需编程技能，轻松有趣，适合开源新手入门。
@@ -5941,7 +6007,7 @@
 ## Loyalsoldier/surge-rules
 
 > [!info]
-> ⭐ 3,242 · N/A · 2026-12-05T23:09:04Z  
+> ⭐ 3,242 · N/A · 2026-12-06T22:41:57Z  
 > [GitHub](https://github.com/Loyalsoldier/surge-rules) · [Website](https://nssurge.com)  
 > `#广告拦截` `#网络代理` `#自动化工具` `#规则引擎` `#adblock` `#adguard` `#anticensorship` `#chinalist` `#clash` `#dnsmasq` `#easylist` `#geosite` `#gfw` `#gfwlist` `#proxy` `#routing` `#shadowsocks` `#ss` `#ssr` `#surge` `#v2ray` 
 > Surge 规则集仓库，提供直连、代理、广告拦截等分类域名列表，支持 DOMAIN-SET 和 RULE-SET 格式。数据整合自 v2ray-rules、domain-list-community 等知名项目，通过 GitHub Actions 每日自动构建更新。适用于 iOS/Mac 版 Surge 用户实现智能分流与广告屏蔽。
@@ -5951,7 +6017,7 @@
 ## sigoden/dufs
 
 > [!info]
-> ⭐ 11,234 · Rust · 2026-12-05T21:33:08Z  
+> ⭐ 11,238 · Rust · 2026-12-06T15:48:50Z  
 > [GitHub](https://github.com/sigoden/dufs)  
 > `#WebDAV` `#文件服务器` `#访问控制` `#静态资源托管` `#cloud-disk` `#command-line` `#file-sharing` `#file-upload-server` `#rust` `#static-server` `#webdav` `#webdav-server` 
 > Dufs 是由 Rust 编写的轻量级文件服务器，支持静态文件托管、文件夹 ZIP 下载、拖拽上传、断点续传、文件搜索与编辑、精细化访问控制、WebDAV 协议及 HTTPS 加密传输，提供命令行配置与 Docker 部署，开箱即用。
@@ -5961,7 +6027,7 @@
 ## yunjey/pytorch-tutorial
 
 > [!info]
-> ⭐ 32,533 · Python · 2026-12-05T19:24:08Z  
+> ⭐ 32,533 · Python · 2026-12-06T13:41:53Z  
 > [GitHub](https://github.com/yunjey/pytorch-tutorial)  
 > `#PyTorch框架` `#教程代码` `#深度学习` `#神经网络` `#deep-learning` `#neural-networks` `#pytorch` `#pytorch-tutorial` 
 > 面向深度学习研究人员的PyTorch教程仓库，涵盖从基础到高级的完整学习路径。包含CNN、ResNet、RNN等经典模型，以及GAN、VAE、神经风格迁移、图像captioning等前沿技术的简洁实现示例，代码精简至30行以内，适合快速入门与实践参考。
@@ -5981,7 +6047,7 @@
 ## Caldis/Mos
 
 > [!info]
-> ⭐ 22,080 · Swift · 2026-12-05T23:47:02Z  
+> ⭐ 22,082 · Swift · 2026-12-06T20:51:47Z  
 > [GitHub](https://github.com/Caldis/Mos) · [Website](http://mos.caldis.me)  
 > `#macOS 桌面应用` `#外设增强工具` `#平滑滚动` `#按键重映射` `#homebrew` `#macos` `#mouse` `#osx` `#reverse` `#scroll` `#smooth` `#smooth-scrolling` `#smoothscroll` `#swift` 
 > Mos 是一款 macOS 菜单栏工具，通过接管鼠标滚轮事件并插值转换，实现触控板级顺滑滚动体验。支持垂直/水平轴独立配置平滑和反向、按键重映射、按应用覆盖规则，以及 Logi Bolt/Unifying 接收器和蓝牙设备的 HID++ 支持。
@@ -5991,7 +6057,7 @@
 ## juewuy/ShellCrash
 
 > [!info]
-> ⭐ 13,735 · Shell · 2026-12-05T23:43:53Z  
+> ⭐ 13,738 · Shell · 2026-12-06T13:42:55Z  
 > [GitHub](https://github.com/juewuy/ShellCrash)  
 > `#Shell自动化` `#代理工具` `#网络代理` `#跨平台` 
 > ShellCrash是一款强大的Shell脚本工具，用于在Shell环境中便捷部署和管理mihomo/sing-box代理内核。支持OpenWrt路由器、Linux服务器及Docker等多种平台，提供订阅配置、Web仪表板、规则管理和自动更新等特性，适合需要快速部署透明代理的用户。
@@ -6011,7 +6077,7 @@
 ## wsdjeg/vim-galore-zh_cn
 
 > [!info]
-> ⭐ 10,568 · Vim Script · 2026-12-03T22:39:23Z  
+> ⭐ 10,567 · Vim Script · 2026-12-06T09:58:35Z  
 > [GitHub](https://github.com/wsdjeg/vim-galore-zh_cn)  
 > `#Vim教程` `#学习指南` `#开发者工具` `#编辑器` `#neovim` `#spacevim` `#tutor` `#vim` 
 > Vim 从入门到精通教程的中文翻译项目，系统讲解 Vim 编辑器的基础操作、配置技巧与高级用法，帮助开发者高效掌握这款经典终端编辑器。
@@ -6031,7 +6097,7 @@
 ## blackmatrix7/ios_rule_script
 
 > [!info]
-> ⭐ 28,796 · JavaScript · 2026-12-05T20:35:32Z  
+> ⭐ 28,797 · JavaScript · 2026-12-06T22:58:58Z  
 > [GitHub](https://github.com/blackmatrix7/ios_rule_script)  
 > `#分流规则` `#广告拦截` `#网络代理` `#自动化脚本` 
 > iOS平台网络代理分流规则与重写规则的开源合集，支持Quantumult X、Shadowrocket等主流代理工具。项目整合多个开源规则源，提供分流、重写、广告过滤等功能。内置MagicJS框架编写的自动化脚本，支持什么值得买、百度贴吧、叮咚买菜等主流应用的自动签到、开屏去广告及Apple Store库存监控等实用功能。
@@ -6041,7 +6107,7 @@
 ## datawhalechina/thorough-pytorch
 
 > [!info]
-> ⭐ 3,882 · Jupyter Notebook · 2026-12-05T12:03:25Z  
+> ⭐ 3,885 · Jupyter Notebook · 2026-12-06T13:23:57Z  
 > [GitHub](https://github.com/datawhalechina/thorough-pytorch) · [Website](https://datawhalechina.github.io/thorough-pytorch/)  
 > `#PyTorch框架` `#入门教程` `#开源学习` `#深度学习` `#deep-learning` `#machine-learning` `#python` `#pytorch` 
 > DataWhale开源的PyTorch深度学习入门教程，涵盖从环境安装、张量运算、自动求导到模型部署的完整学习路径。教程包含10个章节，配有Jupyter Notebook实战项目，以Markdown形式沉淀知识，通过组队学习模式帮助初学者系统掌握PyTorch框架核心技能。
@@ -6060,7 +6126,7 @@
 ## d2l-ai/d2l-zh
 
 > [!info]
-> ⭐ 82,916 · Python · 2026-12-05T20:58:08Z  
+> ⭐ 82,926 · Python · 2026-12-06T16:04:35Z  
 > [GitHub](https://github.com/d2l-ai/d2l-zh) · [Website](http://zh.d2l.ai)  
 > `#AI大模型` `#实践导向` `#开源教材` `#深度学习` `#book` `#chinese` `#computer-vision` `#deep-learning` `#machine-learning` `#natural-language-processing` `#notebook` `#python` 
 > 《动手学深度学习》是一本面向中文读者的开源深度学习教材，强调"学以致用"。该书将理论、代码与数学有机结合，通过Jupyter Notebooks提供可执行代码，覆盖从基础到进阶的深度学习核心内容。被全球500多所大学用于教学，是深度学习入门与实践的经典资源。
@@ -6070,7 +6136,7 @@
 ## bedrock-dev/BedrockMap
 
 > [!info]
-> ⭐ 134 · C++ · 2026-12-05T07:14:01Z  
+> ⭐ 135 · C++ · 2026-12-06T11:32:23Z  
 > [GitHub](https://github.com/bedrock-dev/BedrockMap) · [Website](https://bedrock-dev.github.io/en/bm/)  
 > `#地图编辑器` `#桌面应用` `#游戏工具` `#生物群系可视化` `#mcbe` `#minecraft` `#minecraft-bedrock-edition` `#minecraft-map` `#minecraft-tools` `#nbt-editor` 
 > BedrockMap 是一款 Minecraft 基岩版地图查看与编辑工具，提供图形化界面支持地图渲染和生物群系可视化。用户可通过 GUI 直观浏览、编辑游戏世界数据，适用于地图创作、服务器管理和地形数据分析等场景。
@@ -6080,7 +6146,7 @@
 ## giscus/giscus
 
 > [!info]
-> ⭐ 12,256 · TypeScript · 2026-12-05T07:46:43Z  
+> ⭐ 12,256 · TypeScript · 2026-12-06T11:58:19Z  
 > [GitHub](https://github.com/giscus/giscus) · [Website](https://giscus.app)  
 > `#GitHub集成` `#开源工具` `#社区互动` `#网站评论` `#blog` `#comment-system` `#comments` `#comments-widget` `#giscus` `#github` `#github-discussions` `#hacktoberfest` `#javascript` `#nextjs` `#react` `#reactjs` `#utterances` `#widget` 
 > giscus 是一个基于 GitHub Discussions 的开源评论系统，让网站访客可通过 GitHub 账号发表评论和反应。无需数据库，所有数据存储在 GitHub Discussions 中。支持多语言、自定义主题，可自动获取新评论。灵感来源于 utterances，支持自托管。
@@ -6090,7 +6156,7 @@
 ## PantsuDango/Dango-Translator
 
 > [!info]
-> ⭐ 8,866 · Python · 2026-12-05T07:56:28Z  
+> ⭐ 8,868 · Python · 2026-12-06T09:15:39Z  
 > [GitHub](https://github.com/PantsuDango/Dango-Translator) · [Website](https://translator.dango.cloud/)  
 > `#OCR识别` `#实时翻译` `#生肉翻译` `#自动化工具` 
 > 团子翻译器是一款开源生肉翻译工具，通过OCR识别屏幕文字或图片内容，支持实时翻译和漫画翻译两种模式。集成离线/在线OCR引擎，可自动识别区域文本并调用多源翻译API输出结果。具备账号云同步、图片消字嵌字等实用功能，已用Golang完全重构。
@@ -6110,7 +6176,7 @@
 ## limbopro/Paolujichang
 
 > [!info]
-> ⭐ 8,196 · N/A · 2026-12-05T16:58:59Z  
+> ⭐ 8,209 · N/A · 2026-12-06T20:08:00Z  
 > [GitHub](https://github.com/limbopro/Paolujichang) · [Website](https://limbopro.com/865.html)  
 > `#数据收集` `#社区情报` `#网络服务` `#风险预警` `#anytls` `#clash-meta` `#clash-verge` `#flclash` `#limbopro` `#paolujichang` `#shadowsocks` `#trojan` `#v2ray` `#vless` `#vpn` 
 > 跑路机场名单收集项目，始于2020年，专注记录已关闭或存在跑路风险的机场服务商。收录2024-2026年快帆云、FCCloud、BoomCloud等数十家机场信息，含警告级别与用户反馈链接。社区可通过GitHub Issues或电报机器人投稿，帮助用户规避风险。
@@ -6140,7 +6206,7 @@
 ## wangdoc/typescript-tutorial
 
 > [!info]
-> ⭐ 2,815 · N/A · 2026-12-05T09:26:01Z  
+> ⭐ 2,816 · N/A · 2026-12-06T10:46:01Z  
 > [GitHub](https://github.com/wangdoc/typescript-tutorial) · [Website](https://wangdoc.com/typescript)  
 > `#TypeScript` `#Web开发` `#类型系统` `#编程教程` `#tutorial` `#typescript` 
 > 这是一个面向初学者的 TypeScript 开源教程，系统讲解 TypeScript 的基本概念、类型系统、语法特性和最佳实践。内容涵盖类型注解、接口、泛型、装饰器等核心知识点，配有丰富的代码示例，帮助开发者快速掌握 TypeScript 开发技能。
@@ -6160,7 +6226,7 @@
 ## liguodongiot/llm-action
 
 > [!info]
-> ⭐ 25,317 · HTML · 2026-12-05T13:03:59Z  
+> ⭐ 25,318 · HTML · 2026-12-06T12:43:02Z  
 > [GitHub](https://github.com/liguodongiot/llm-action) · [Website](https://www.zhihu.com/column/c_1456193767213043713)  
 > `#AI大模型` `#LLMOps` `#提示工程` `#模型压缩` `#模型训练优化` `#llm` `#llm-inference` `#llm-serving` `#llm-training` `#llmops` 
 > 这是一个专注于大模型工程化与应用落地的综合性技术仓库，涵盖LLM训练（分布式训练、RLHF对齐）、推理优化（框架、加速）、模型压缩（量化、剪枝、知识蒸馏）以及LLMOps全流程。提供从6B到65B模型的实战教程，包含LoRA、QLoRA等高效微调技术的原理与代码实现，是AI工程师学习大模型工程实践的重要资源。
@@ -6170,7 +6236,7 @@
 ## asmvik/yabai
 
 > [!info]
-> ⭐ 29,889 · C · 2026-12-05T22:39:03Z  
+> ⭐ 29,889 · C · 2026-12-06T21:23:26Z  
 > [GitHub](https://github.com/asmvik/yabai)  
 > `#macOS效率工具` `#命令行工具` `#窗口管理器` 
 > yabai 是一款基于二进制空间分割（BSP）算法的 macOS 平铺式窗口管理器。它作为 macOS 内置窗口管理器的扩展，通过命令行界面实现窗口、空间和显示器的灵活控制，支持键盘快捷键绑定、焦点跟随鼠标等功能，显著提升多任务处理效率。
@@ -6200,7 +6266,7 @@
 ## akkarinnw/Dress
 
 > [!info]
-> ⭐ 233 · N/A · 2026-11-27T08:15:47Z  
+> ⭐ 234 · N/A · 2026-12-06T14:10:28Z  
 > [GitHub](https://github.com/akkarinnw/Dress)  
 > `#二次元文化` `#社交娱乐` `#趣味分享` 
 > 一个以「女装」为主题的趣味仓库，基于二次元网络文化中的经典梗「好耶 是女装」创建。仓库内容轻松幽默，可能包含女装相关的图片、素材或社区分享内容，适合ACG文化爱好者与女装社群交流探讨。
@@ -6210,7 +6276,7 @@
 ## InWILL/Locale_Remulator
 
 > [!info]
-> ⭐ 1,484 · C++ · 2026-12-05T15:36:17Z  
+> ⭐ 1,487 · C++ · 2026-12-06T20:04:39Z  
 > [GitHub](https://github.com/InWILL/Locale_Remulator)  
 > `#64位支持` `#API Hook` `#区域模拟` `#系统工具` 
 > 系统区域和语言模拟器，通过 API Hook 技术为单个应用程序注入指定区域设置，解决因系统区域不匹配导致的乱码、兼容性等问题。支持 32/64 位程序，右键菜单一键切换区域配置，适用于运行海外游戏或测试软件跨区域兼容性场景。
@@ -6240,7 +6306,7 @@
 ## swaggyP36000/TrollStore-IPAs
 
 > [!info]
-> ⭐ 4,524 · Python · 2026-12-05T07:57:33Z  
+> ⭐ 4,526 · Python · 2026-12-06T10:17:33Z  
 > [GitHub](https://github.com/swaggyP36000/TrollStore-IPAs)  
 > `#IPA分发` `#iOS侧载` `#越狱工具` 
 > 面向iOS TrollStore用户的IPA文件集合仓库，收录多源第三方iOS应用。提供ESign、Appdb、TrollApps等平台的一键导入功能，按日期持续更新IPA资源。该项目已于2025年4月宣布EOL停止维护。
@@ -6250,7 +6316,7 @@
 ## tonsky/FiraCode
 
 > [!info]
-> ⭐ 82,224 · Clojure · 2026-12-05T20:48:37Z  
+> ⭐ 82,222 · Clojure · 2026-12-06T21:36:52Z  
 > [GitHub](https://github.com/tonsky/FiraCode)  
 > `#代码连字` `#等宽字体` `#编程字体` `#编辑器集成` `#font` `#ligatures` `#programming-ligatures` 
 > Fira Code 是一款免费的开源等宽编程字体，核心特性是支持编程连字（ligatures），将 `->`、`<<=`、`:=` 等多字符符号渲染为单一逻辑符号，减少代码阅读时的认知负担。它兼容主流编辑器，附带多样字形变体、Unicode数学符号和进度条显示等扩展功能。
@@ -6270,7 +6336,7 @@
 ## ddf8196/BetterRenderDragon
 
 > [!info]
-> ⭐ 349 · C++ · 2026-11-28T05:49:54Z  
+> ⭐ 350 · C++ · 2026-12-06T01:59:09Z  
 > [GitHub](https://github.com/ddf8196/BetterRenderDragon)  
 > `#Minecraft模组` `#图形性能优化` `#延迟渲染` `#游戏图形增强` 
 > BetterRenderDragon 是一款针对 Minecraft: Bedrock Edition 的 RenderDragon 渲染引擎增强模组。支持延迟渲染、禁用光线追踪以优化性能，并可从资源包加载自定义着色器。提供 ImGui 配置界面，通过 F6 快捷键快速访问。最低需要 Direct3D 11，完整延迟渲染功能需 Direct3D 12。
@@ -6280,7 +6346,7 @@
 ## blackboxo/CleanMyWechat
 
 > [!info]
-> ⭐ 5,627 · Python · 2026-12-05T14:28:59Z  
+> ⭐ 5,628 · Python · 2026-12-06T16:41:09Z  
 > [GitHub](https://github.com/blackboxo/CleanMyWechat) · [Website](https://www.xiaohongshu.com/user/profile/59c0a45651783a05ce64eb00)  
 > `#微信管理` `#文件清理` `#桌面应用` `#系统工具` `#cache` `#cache-storage` `#clean` `#delete` `#disk` `#disk-cache` `#mac-disk` `#mac-wechat` `#pyqt` `#pyqt5` `#python` `#wechat` 
 > CleanMyWechat 是一款专为 Windows PC 微信用户打造的缓存清理工具，自动识别多账号并删除聊天中自动下载的图片、视频、文件等缓存数据。可自定义清理时间范围（默认365天），删除文件暂存回收站防止误删，每年可释放数十GB存储空间。该工具采用 Python 开发，支持所有 Windows 微信版本。
@@ -6320,7 +6386,7 @@
 ## vnotex/vnote
 
 > [!info]
-> ⭐ 13,082 · C++ · 2026-12-05T07:56:39Z  
+> ⭐ 13,083 · C++ · 2026-12-06T22:41:07Z  
 > [GitHub](https://github.com/vnotex/vnote) · [Website](https://docs.vnote.fun)  
 > `#Markdown编辑器` `#Qt框架` `#桌面应用` `#跨平台` `#editor` `#markdown` `#mathjax` `#mindmap` `#note-taking` `#typora-alternative` `#typst` `#vim` 
 > VNote是一款基于Qt框架的原生C++笔记应用，专注于Markdown编辑与笔记管理。它提供优秀的编辑体验，支持Linux、Windows、macOS跨平台运行。作为开源项目，VNote致力于为用户提供愉悦的笔记记录平台，代码基于GNU LGPLv3许可。
@@ -6340,7 +6406,7 @@
 ## Nevcairiel/LAVFilters
 
 > [!info]
-> ⭐ 9,283 · C++ · 2026-12-05T07:36:36Z  
+> ⭐ 9,286 · C++ · 2026-12-07T00:12:12Z  
 > [GitHub](https://github.com/Nevcairiel/LAVFilters)  
 > `#DirectShow` `#FFmpeg` `#多媒体解码` `#媒体格式支持` 
 > LAV Filters是基于FFmpeg libavformat/libavcodec库构建的开源DirectShow媒体分离器和解码器，支持MKV、AVI、MP4、TS、BluRay等几乎所有常见音视频格式。提供智能自动流选择功能，可根据语言偏好和画质自动选择最佳视频、音频和字幕轨道，是Windows平台多媒体播放的核心组件。
@@ -6390,7 +6456,7 @@
 ## stevenjoezhang/live2d-widget
 
 > [!info]
-> ⭐ 11,051 · TypeScript · 2026-12-05T20:19:44Z  
+> ⭐ 11,052 · TypeScript · 2026-12-06T07:46:43Z  
 > [GitHub](https://github.com/stevenjoezhang/live2d-widget) · [Website](https://zhangshuqiao.org/2018-07/在网页中添加Live2D看板娘)  
 > `#Live2D` `#前端开发` `#博客插件` `#网页组件` `#javascript-plugin` `#live2d` 
 > 一个轻量级的网页 Live2D 看板娘组件，使用 TypeScript 开发，无额外运行时依赖。通过 CDN 一行代码即可集成到网页中，支持拖拽交互、提示对话框和模型切换。兼容 Cubism 2/3+ 版本，可与 Hexo 等博客平台无缝结合，为网站增添互动性和趣味性。
@@ -6410,7 +6476,7 @@
 ## fluid-dev/hexo-theme-fluid
 
 > [!info]
-> ⭐ 8,165 · JavaScript · 2026-12-04T03:57:29Z  
+> ⭐ 8,167 · JavaScript · 2026-12-06T14:52:02Z  
 > [GitHub](https://github.com/fluid-dev/hexo-theme-fluid) · [Website](https://hexo.fluid-dev.com/)  
 > `#Hexo主题` `#Material Design` `#博客主题` `#静态博客` `#article` `#blog` `#fluid` `#hexo` `#hexo-theme` `#material` `#material-design` `#static-site` `#theme` 
 > 一款 Material Design 风格的 Hexo 博客主题，专注于优雅与实用。内置评论系统、访问统计、本地搜索、代码高亮、LaTeX 公式、Mermaid 流程图等丰富功能，支持暗色模式与多语言。文档详实，适合技术博客搭建。
@@ -6430,7 +6496,7 @@
 ## ziishaned/learn-regex
 
 > [!info]
-> ⭐ 46,027 · Python · 2026-12-05T01:57:27Z  
+> ⭐ 46,027 · Python · 2026-12-06T22:04:15Z  
 > [GitHub](https://github.com/ziishaned/learn-regex) · [Website](https://gum.co/learn-regex)  
 > `#多语言支持` `#文本处理` `#正则表达式` `#编程教程` `#learn-regex` `#regex` `#regular-expression` 
 > 正则表达式系统性学习教程，涵盖基础匹配、元字符、字符集、重复、分组、断言等核心概念。教程支持15种语言，提供交互式在线测试与可视化图解，适用于文本处理、表单验证、数据提取等场景，是编程开发者必备的字符模式匹配工具指南。
@@ -6460,7 +6526,7 @@
 ## HMCL-dev/HMCL
 
 > [!info]
-> ⭐ 11,145 · Java · 2026-12-05T18:48:30Z  
+> ⭐ 11,148 · Java · 2026-12-06T18:35:17Z  
 > [GitHub](https://github.com/HMCL-dev/HMCL) · [Website](https://hmcl.huangyuhui.net)  
 > `#Java应用` `#Mod管理` `#游戏启动器` `#跨平台` `#javafx` `#minecraft` `#minecraft-launcher` 
 > HMCL是一款功能丰富的开源Minecraft启动器，支持Windows、Linux、macOS等多平台及x86、ARM、RISC-V等多种CPU架构。提供Mod管理、ModLoader安装（Forge/Fabric等）、整合包创建、UI定制等功能，是玩家管理Minecraft的热门工具。
@@ -6480,7 +6546,7 @@
 ## AaronFeng753/Waifu2x-Extension-GUI
 
 > [!info]
-> ⭐ 17,297 · C++ · 2026-12-05T07:54:20Z  
+> ⭐ 17,301 · C++ · 2026-12-06T23:54:35Z  
 > [GitHub](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) · [Website](https://patreon.com/aaronfeng)  
 > `#AI智能工具` `#图像超分辨率` `#多GPU加速` `#视频帧插值` `#anime` `#anime4k` `#esrgan` `#frame-interpolation` `#image-enlarger` `#ncnn` `#noise-reduction` `#rtx-video-super-resolution` `#rtx-vsr` `#super-resolution` `#upscaling` `#video` `#video-enlarger` `#video-frame-interpolation` `#video-interpolation` `#video-processing` `#video-super-resolution` `#vulkan` `#waifu2x` `#waifu2x-ncnn-vulkan` 
 > 这是一个Windows平台的AI图像/视频超分辨率工具，支持图片、GIF和视频的智能放大及帧插值。集成Waifu2x、Real-ESRGAN、Real-CUGAN等12+种算法引擎，支持AMD/NVIDIA/Intel全系列GPU。提供一键预设、多GPU加速和智能参数自动调整功能，零门槛实现动漫插画和真实照片的高质量4K/8K放大。
@@ -6500,7 +6566,7 @@
 ## qier222/YesPlayMusic
 
 > [!info]
-> ⭐ 33,898 · Dart · 2026-12-05T23:40:22Z  
+> ⭐ 33,916 · Dart · 2026-12-06T23:16:52Z  
 > [GitHub](https://github.com/qier222/YesPlayMusic) · [Website](https://yesplaymusic.0xtangerine.com)  
 > `#Electron` `#Vue.js` `#跨平台` `#音乐播放器` `#desktop-app` `#emby` `#flutter` `#javascript` `#jellyfin` `#linux` `#lyrics` `#mac` `#macos` `#mcp` `#music` `#music-player` `#navidrome` `#player` `#plex` `#self-hosted` `#streaming` `#subsonic` `#windows` `#yesplaymusic-plugin` 
 > 高颜值的第三方网易云音乐播放器，基于 Electron + Vue.js 构建，支持 Windows/macOS/Linux 三大平台。除基础播放功能外，还提供 MV 播放、歌词显示、私人 FM、音乐云盘等丰富特性，并支持 UnblockNeteaseMusic 解锁灰色歌曲，界面美观且功能完整。
@@ -6519,7 +6585,7 @@
 ## Blinue/Magpie
 
 > [!info]
-> ⭐ 16,756 · HLSL · 2026-12-05T19:54:29Z  
+> ⭐ 16,764 · HLSL · 2026-12-06T20:38:02Z  
 > [GitHub](https://github.com/Blinue/Magpie)  
 > `#图像放大算法` `#桌面应用` `#着色器滤镜` `#窗口缩放` `#anime4k` `#capture` `#cppwinrt` `#fluent-design` `#fsr` `#hlsl` `#magnifier` `#magpie` `#super-resolution` `#windows` `#xaml-islands` 
 > Magpie是一款轻量级Windows窗口放大工具，支持全屏和窗口模式缩放。内置Anime4K、FSR、CRT着色器等多种算法，基于DirectX 11渲染，界面采用WinUI设计，支持明暗主题和多显示器。主要用于解决老游戏或低DPI应用的画面放大问题，提升视觉体验。
@@ -6529,7 +6595,7 @@
 ## TGSAN/CMWTAT_Digital_Edition
 
 > [!info]
-> ⭐ 19,801 · C# · 2026-12-05T18:31:23Z  
+> ⭐ 19,803 · C# · 2026-12-06T17:30:56Z  
 > [GitHub](https://github.com/TGSAN/CMWTAT_Digital_Edition) · [Website](https://cmwtat.cloudmoe.com)  
 > `#C#开发` `#Windows激活` `#桌面应用` `#系统工具` `#activation-toolkit` `#activator` `#digital-license` `#win-10` `#win-11` `#win10` `#win11` `#windows-10` `#windows-11` 
 > 一款使用C#编写的Windows 10/11数字许可证激活工具，提供图形界面操作，可通过数字权利方式激活系统。作为开源解决方案（GPL-2.0），是GitHub上较为知名的Windows激活工具，支持快速激活和管理Windows授权状态。
@@ -6539,7 +6605,7 @@
 ## LumaTeam/Luma3DS
 
 > [!info]
-> ⭐ 6,959 · C · 2026-12-05T16:17:03Z  
+> ⭐ 6,965 · C · 2026-12-06T22:23:32Z  
 > [GitHub](https://github.com/LumaTeam/Luma3DS)  
 > `#游戏mod` `#游戏主机` `#自定义固件` `#调试工具` `#3ds` `#custom-firmware` `#homebrew` `#nintendo-3ds` 
 > Luma3DS 是一款 Nintendo 3DS 自定义固件，通过修补和重写系统核心代码实现大幅功能增强。提供 Rosalina 覆盖菜单（截图、滤镜、作弊码）、游戏 mod 支持（LayeredFS、3GX 插件、语言覆盖）及完整 GDB 调试桩，显著延长 3DS 生命周期。
@@ -6549,7 +6615,7 @@
 ## CTeX-org/lshort-zh-cn
 
 > [!info]
-> ⭐ 3,796 · TeX · 2026-12-04T18:55:47Z  
+> ⭐ 3,797 · TeX · 2026-12-06T08:41:16Z  
 > [GitHub](https://github.com/CTeX-org/lshort-zh-cn)  
 > `#LaTeX排版` `#中文本地化` `#开源教程` `#技术文档` 
 > lshort-zh-cn 是经典《Not So Short Introduction to LaTeX2ε》的中文翻译版，由 CTeX 组织维护。系统讲解 LaTeX 基础语法、文档排版、宏包使用等核心知识，提供完整源码和多种编译方式，是中文用户学习 LaTeX 的权威入门教程。
@@ -6579,7 +6645,7 @@
 ## LiteLDev/LeviLamina
 
 > [!info]
-> ⭐ 1,746 · C++ · 2026-12-05T14:15:05Z  
+> ⭐ 1,748 · C++ · 2026-12-06T14:18:16Z  
 > [GitHub](https://github.com/LiteLDev/LeviLamina) · [Website](https://levimc.org/LeviLamina/)  
 > `#C++插件系统` `#Minecraft增强` `#模块化架构` `#游戏mod开发` `#bds` `#bedrock-dedicated-server` `#liteloaderbds` `#minecraft` `#minecraft-bedrock-client` `#minecraft-bedrock-edition` `#minecraft-bedrock-mod` `#minecraft-mod` `#minecraft-server-software` 
 > LeviLamina是一款轻量级、模块化的Minecraft Bedrock Edition mod加载器，原名LiteLoaderBDS。它提供全面的API支持、强大事件系统与丰富工具接口，让开发者可使用C++轻松编写mod，无缝扩展游戏功能与玩法体验。
@@ -6599,7 +6665,7 @@
 ## ventoy/Ventoy
 
 > [!info]
-> ⭐ 81,513 · C · 2026-12-05T23:18:47Z  
+> ⭐ 81,551 · C · 2026-12-06T23:28:34Z  
 > [GitHub](https://github.com/ventoy/Ventoy) · [Website](https://www.ventoy.net)  
 > `#USB启动盘` `#多系统引导` `#开源工具` `#系统工具` `#arm64` `#auto-install` `#bootable-usb` `#bsd` `#chromeos` `#iso-files` `#legacy` `#linux` `#multiboot` `#persistence` `#secure-boot` `#uefi` `#unattended` `#unix` `#usb` `#windows` `#x86` `#x86-64` 
 > Ventoy是一款开源可启动USB制作工具，支持ISO/WIM/IMG/VHD(x)/EFI等多种镜像格式。无需反复格式化磁盘，一盘多启，可同时存放多个镜像文件并通过启动菜单自由选择。支持x86 Legacy BIOS、IA32/x64/ARM64/MIPS64EL UEFI等多种启动模式，兼容MBR和GPT分区格式。已通过1300+ ISO文件测试，覆盖distrowatch.com上90%以上的主流Linux发行版。
