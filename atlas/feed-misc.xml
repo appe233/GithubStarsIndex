@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Stars Atlas · 其他</title><link>https://stars.iblogc.com/atlas/</link><description>其他（Other）：尚未归入其他领域，或用途很杂的项目。</description><language>zh-cn</language><lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate><generator>Stars Atlas (scripts/sync_atlas.py)</generator><atom:link href="https://stars.iblogc.com/atlas/feed-misc.xml" rel="self" type="application/rss+xml" /><item><title>jonathanmuller/NoModem</title><link>https://github.com/jonathanmuller/NoModem</link><guid isPermaLink="false">stars-atlas:jonathanmuller/NoModem</guid><pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate><category>其他</category><category>HTTP 与网络工具</category><description>这个项目将5美元的ESP32-S3开发板的Wi-Fi无线电转变为4G LTE设备。通过软件定义无线电(SDR)技术实现完整的LTE协议栈，使用SoftSIM替代物理SIM卡，提供真实IP连接、UDP和TCP套接字。项目基于开源srsRAN，包含仅接收的细胞扫描器功能，为低成本物联网和移动网络实验提供了创新解决方案。
 
-★ 12.5k · C · 其他</description></item><item><title>Hicod-ghl/Astra</title><link>https://github.com/Hicod-ghl/Astra</link><guid isPermaLink="false">stars-atlas:Hicod-ghl/Astra</guid><pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate><category>其他</category><description>暂无描述。
+★ 12.6k · C · 其他</description></item><item><title>Hicod-ghl/Astra</title><link>https://github.com/Hicod-ghl/Astra</link><guid isPermaLink="false">stars-atlas:Hicod-ghl/Astra</guid><pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate><category>其他</category><description>暂无描述。
 
 ★ 79 · HTML · 其他</description></item></channel></rss>
